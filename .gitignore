@@ -1,0 +1,13 @@
+# Checkpoints and exports: hundreds of megabytes each, and reproducible from the scripts.
+clean-*/
+coarse-*/
+gate-*/
+small-*/
+student*/
+onnx/
+.venv/
+__pycache__/
+
+# Built pools, which build_data.py regenerates. The play set is hand-labelled and is kept.
+data/*.jsonl
+!data/play-eval.jsonl
