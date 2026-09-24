@@ -17,7 +17,8 @@ import json
 import random
 from pathlib import Path
 
-from catalogue import SKILLS
+import taxonomy
+from catalogue import BEYOND, SKILLS
 
 # Measured first; the rest of MASSIVE's 51 locales still benefit from the shared vocabulary.
 LOCALES = ["en", "pt", "es", "fr", "de", "ru", "zh-CN", "ja"]
@@ -25,6 +26,18 @@ LOCALES = ["en", "pt", "es", "fr", "de", "ru", "zh-CN", "ja"]
 NLLB = {"pt": "por_Latn", "es": "spa_Latn", "fr": "fra_Latn", "de": "deu_Latn",
         "ru": "rus_Cyrl", "zh-CN": "zho_Hans", "ja": "jpn_Jpan"}
 MIN_OPTIONS, MAX_OPTIONS = 3, 16
+# In the mod the skill model is only ever shown one group's skills and "nothing" (ADR 014), because
+# the first two stages have already chosen. That is where the hard confusions live (stop or wait,
+# sit or watch the sky, share a meal or hand over food), so half the pool is shaped exactly like it.
+CATEGORY_SHAPED = 0.5
+
+
+def category_options(label, rng):
+    """The options the mod would show once the cascade has picked this label's group."""
+    group = taxonomy.GROUP_OF.get(label) or rng.choice(sorted(taxonomy.GROUPS))
+    chosen = sorted(set(taxonomy.skills_in(group)) | {"NONE", label})
+    rng.shuffle(chosen)
+    return chosen
 
 
 def massive_examples(limit_per_locale):
@@ -50,6 +63,10 @@ def skill_examples(translate):
     for skill, (description, phrasings) in SKILLS.items():
         for phrasing in phrasings:
             rows.append((phrasing, "en", skill, description))
+    # Requests for what she could never do. Labelled BEYOND here for the category stage; the skill
+    # model learns them as "nothing", see build().
+    for phrasing in BEYOND:
+        rows.append((phrasing, "en", taxonomy.BEYOND, SKILLS["NONE"][0]))
     if not translate:
         return rows
 
@@ -77,12 +94,26 @@ def skill_examples(translate):
 def build(rows, out_path, seed=0):
     """Turn labelled utterances into option-matching examples."""
     rng = random.Random(seed)
-    descriptions = {label: description for _, _, label, description in rows}
+    descriptions = {label: description for _, _, label, description in rows if label != taxonomy.BEYOND}
     labels = sorted(descriptions)
     skill_labels = [label for label in labels if not label.startswith("massive:")]
 
     with open(out_path, "w", encoding="utf-8") as out:
         for text, locale, label, _ in rows:
+            origin = label
+            if label == taxonomy.BEYOND:
+                # Whatever group a request like this reaches by mistake, the answer there is nothing.
+                label = "NONE"
+            if not label.startswith("massive:") and (origin == taxonomy.BEYOND or rng.random() < CATEGORY_SHAPED):
+                chosen = category_options(label, rng)
+                out.write(json.dumps({
+                    "text": text,
+                    "locale": locale,
+                    "options": {option: descriptions[option] for option in chosen},
+                    "label": label,
+                    "origin": origin,
+                }, ensure_ascii=False) + "\n")
+                continue
             # Mostly draw distractors from the same family, sometimes mix, so the student sees both
             # "which skill is this" and "this is nothing to do with the options" cases.
             pool = skill_labels if (label in skill_labels and rng.random() < 0.8) else labels
@@ -95,6 +126,7 @@ def build(rows, out_path, seed=0):
                 "locale": locale,
                 "options": {option: descriptions[option] for option in chosen},
                 "label": label,
+                "origin": origin,
             }, ensure_ascii=False) + "\n")
     print("wrote", out_path)
 

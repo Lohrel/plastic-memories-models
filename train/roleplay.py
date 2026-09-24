@@ -10,6 +10,7 @@ Everything here is built from parts so the request can sit anywhere in a sentenc
 that matter ("food", "wait", "follow") appear just as often in lines that ask for nothing.
 """
 import random
+import zlib
 
 # Names players actually used, plus a few, so a vocative is normal rather than a surprise.
 VOCATIVES = ["", "", "", "Kagura, ", "Evangelia, ", "Maret, ", "Juliette, ", "Roxani, ",
@@ -57,7 +58,46 @@ CORES = {
     ],
     "WAIT": [
         "wait here", "stay here", "stay put", "hold this spot", "don't follow me",
-        "stop where you are", "stay right there", "wait for me here",
+        "stay right there", "wait for me here", "wait there", "wait over there",
+        "go wait by the door", "stay over there", "wait for me by the well",
+    ],
+    # Stopping ends what they are doing, where they are; waiting keeps them somewhere.
+    "STOP": [
+        "stop", "stop that", "stop it", "stop following me", "never mind", "forget it",
+        "cut it out", "that's enough", "leave it", "you can stop now", "stop what you're doing",
+        "drop it", "stop right there", "stop chopping", "stop fishing", "stop cooking",
+        "never mind the wood", "forget the fish", "never mind the food", "forget the firewood",
+        "you can stop cooking now", "leave the wood",
+    ],
+    "BATH": [
+        "take a bath", "go take a bath", "have a bath", "go wash up", "wash yourself",
+        "take a bath with me", "let's take a bath", "bathe in the fountain", "go get cleaned up",
+        "get in the water and wash", "we should take a bath", "go bathe in the pond",
+    ],
+    "LOOK_THERE": [
+        "look at that", "look over there", "look there", "check that out", "look at this",
+        "see that over there", "look up there", "look at that bird", "look behind you",
+        "look at the mountain", "look at the view",
+    ],
+    "WATCH_SKY": [
+        "watch the sunset with me", "let's watch the stars", "sit and watch the sky with me",
+        "look at the stars with me", "watch the clouds with me", "let's watch the sunrise",
+        "stargaze with me", "come watch the moon with me", "let's sit and watch the clouds",
+    ],
+    "PET_ANIMAL": [
+        "pet my dog", "pet the cat", "say hi to my dog", "give the dog a pat", "stroke the sheep",
+        "go pet the horse", "say hello to my wolf", "scratch his ears", "pet him", "pet the puppy",
+    ],
+    "SHOW_ME": [
+        "show me the way to the blacksmith", "take me to the library", "lead me to the church",
+        "show me around", "show me where the butcher is", "take me to your house", "lead the way",
+        "show me the way", "guide me to the farm", "give me a tour of the village",
+        "show me where you live", "take me to the square",
+    ],
+    "SHARE_MEAL": [
+        "eat with me", "let's eat together", "have dinner with me", "join me for lunch",
+        "sit and eat with me", "share a meal with me", "come have breakfast with me",
+        "let's have supper together", "eat something with me",
     ],
     "FACE_PLAYER": [
         "look at me", "look here", "face me", "pay attention", "listen to me", "eyes on me",
@@ -89,8 +129,400 @@ ASKED = {
     "SHOW_MOOD": ["how are you feeling", "what's on your mind", "are you alright",
                   "how are you holding up", "how are you today"],
     "HUG": ["can i have a hug", "could i hug you"],
+    "BATH": ["want to take a bath", "shall we take a bath", "how about a bath"],
+    "WATCH_SKY": ["want to watch the sunset", "shall we watch the stars", "want to watch the clouds"],
+    "PET_ANIMAL": ["do you want to pet my dog", "wanna pet the cat", "want to say hi to my dog"],
+    "SHOW_ME": ["can you show me where the smith is", "could you take me to the market",
+                "will you show me around"],
+    "SHARE_MEAL": ["will you eat with me", "want to have lunch together", "shall we eat together"],
+    "LOOK_THERE": ["do you see that", "can you see that over there"],
     "DANCE": ["will you dance with me", "do you dance"],
 }
+
+# The skills the NPC recognises but cannot do yet (ADR 014): seeded the same way, so a request for
+# one lands on it rather than on the nearest skill she can do.
+CORES.update({
+    "EAT": ["eat something", "have something to eat", "go eat", "eat your lunch", "have a bite",
+            "grab a snack for yourself", "eat before we go", "finish your food"],
+    "PROSPECT": ["mine some iron", "dig for ore", "mine coal for me", "go down the mine", "get me some stone",
+                 "find diamonds in the cave", "dig out some copper", "mine that vein"],
+    "HARVEST": ["harvest the wheat", "bring in the crops", "pick the carrots", "collect the potatoes",
+                "reap the field", "gather the harvest", "pick the pumpkins"],
+    "HUNT": ["hunt a deer", "go hunting", "hunt some pigs for meat", "bring back a rabbit", "hunt for game",
+             "go kill a cow for dinner", "catch a chicken for supper"],
+    "FETCH_ITEM": ["bring me the iron from the chest", "get my pickaxe from the chest", "fetch the torches",
+                   "bring me some string from storage", "get the map from my house", "grab me a bucket from the chest",
+                   "bring me my sword", "fetch the redstone from the barrel"],
+    "STORE_ITEM": ["put this in the chest", "store these logs", "put the wood away", "stash this in the barrel",
+                   "take these to storage", "put my things in the chest at home", "store the ore"],
+    "GIVE_ITEM": ["give me that", "hand it over", "pass me that", "give me what you're holding",
+                  "let me have one of those", "toss me that"],
+    "TRADE": ["trade with me", "let's make a deal", "sell me some bread", "i want to buy your wheat",
+              "what will you sell me", "let's barter", "buy these from me"],
+    "SORT_CHEST": ["sort the chest", "organise the storage", "tidy up the chests", "clean up this chest",
+                   "put everything in order", "sort out the barrels"],
+    "CRAFT": ["craft me a pickaxe", "make me a bed", "build me a crafting table", "make some torches",
+              "craft a bucket", "make me a pair of boots", "put together a fishing rod"],
+    "SMELT": ["smelt this iron", "smelt the ore", "make glass from the sand", "turn this ore into ingots",
+              "put the gold in the furnace", "smelt some stone"],
+    "REPAIR": ["repair my sword", "fix my pickaxe", "mend this armour", "fix my tools", "repair the bow"],
+    "PLANT": ["plant the seeds", "plant some wheat", "sow the field", "plant a sapling", "plant potatoes here",
+              "put the carrots in the ground"],
+    "FEED_ANIMALS": ["feed the chickens", "feed the cows", "give the sheep some wheat", "feed the animals",
+                     "feed the horses", "throw some seeds to the chickens"],
+    "BREED_ANIMALS": ["breed the cows", "breed some more sheep", "get the pigs to breed", "breed the chickens",
+                      "make more animals"],
+    "TEND_ANIMALS": ["shear the sheep", "milk the cow", "get me some wool", "fill this bucket with milk",
+                     "shear them for wool"],
+    "GO_HOME": ["go home", "head back home", "go back to your house", "get yourself home", "return home"],
+    "SLEEP": ["go to sleep", "go to bed", "get some sleep", "take a nap", "get some rest in bed",
+              "sleep it off"],
+    "GUARD": ["guard the house", "stand guard here", "protect the village", "watch the gate",
+              "guard this spot", "keep the farm safe"],
+    "DEFEND_ME": ["protect me", "defend me", "fight them off", "cover me", "keep them away from me",
+                  "help me fight", "watch my back"],
+    "KEEP_WATCH": ["keep watch", "keep an eye out", "watch while i sleep", "tell me if anything comes",
+                   "stay on lookout", "warn me if you see zombies"],
+    "TAKE_SHELTER": ["get inside", "take cover", "hide in the house", "get somewhere safe",
+                     "find shelter", "get out of the rain"],
+    "HOLD_HANDS": ["hold my hand", "take my hand", "give me your hand", "let's hold hands", "walk hand in hand with me"],
+    "SING": ["sing for me", "sing a song", "sing me something", "sing me to sleep", "hum a tune", "sing with me"],
+    "BOW": ["bow", "take a bow", "bow to the lord", "curtsy", "bow to me", "give a little bow"],
+    "GIVE_GIFT": ["give me a present", "bring me a flower", "surprise me with a gift", "get me something nice",
+                  "pick me a flower"],
+})
+ASKED.update({
+    "EAT": ["have you eaten yet", "aren't you hungry"],
+    "CRAFT": ["could you make me a shield", "can you craft a bed"],
+    "FETCH_ITEM": ["could you bring me the iron from the chest", "can you get my bow"],
+    "SING": ["will you sing for me", "do you know any songs"],
+    "HOLD_HANDS": ["can i hold your hand", "will you hold my hand"],
+    "TRADE": ["what are you selling", "would you trade with me"],
+    "SLEEP": ["shouldn't you be in bed", "why don't you get some sleep"],
+    "KEEP_WATCH": ["could you keep watch tonight"],
+})
+INDIRECT_MORE = {
+    "EAT": ["you look pale, you really should eat something", "*pushes a plate towards you* go on, it's yours",
+            "don't skip lunch again, eat", "we have a long walk ahead, eat something first"],
+    "PROSPECT": ["we're out of iron... think you could dig some up?", "the cave down there must be full of coal, fancy mining?",
+                 "i need copper for the lightning rod, could you mine some?", "*hands you a pickaxe* the mine awaits"],
+    "HARVEST": ["the wheat's golden already, would you bring it in?", "the carrots are ready, mind picking them?",
+                "*looks at the field* it's harvest time, want to help?"],
+    "HUNT": ["we're out of meat, fancy going hunting?", "there are deer in the woods, bring one back?",
+             "*hands you a bow* supper won't catch itself"],
+    "FETCH_ITEM": ["i left my pickaxe in the chest by the door, would you bring it?",
+                   "*points at the barrel* there should be torches in there, mind getting some?",
+                   "we need the saddle from storage, could you fetch it?"],
+    "STORE_ITEM": ["my pockets are full, would you put this in the chest?", "*drops the logs* these go in storage, please",
+                   "could you take the ore home and put it away?"],
+    "GIVE_ITEM": ["that sword you're holding... could i have it?", "you've got two of those, spare me one?"],
+    "TRADE": ["i've got emeralds, what would you sell me?", "i'll give you wheat for that bread, deal?"],
+    "SORT_CHEST": ["the storage is a mess, would you sort it out?", "*opens the chest* i can't find anything in here, tidy it?"],
+    "CRAFT": ["my pickaxe broke, could you make me a new one?", "we need a bed for the guest room, would you craft one?",
+              "*hands over the planks* a crafting table would be nice"],
+    "SMELT": ["i brought back iron ore, would you smelt it?", "the furnace is free, mind turning this sand into glass?"],
+    "REPAIR": ["my sword is almost broken, could you fix it?", "*shows the cracked shield* think you can mend this?"],
+    "PLANT": ["the field's bare, would you plant some wheat?", "*hands over saplings* the hill could use some trees"],
+    "FEED_ANIMALS": ["the chickens look hungry, would you feed them?", "the cows haven't eaten all day, mind feeding them?"],
+    "BREED_ANIMALS": ["we only have two sheep, could you breed more?", "a few more cows would be nice, breed them?"],
+    "TEND_ANIMALS": ["i need wool for a bed, would you shear the sheep?", "*hands you a bucket* the cow needs milking"],
+    "GO_HOME": ["it's getting late, you should head home", "*yawns* time for you to get back to your house",
+                "your family must be worried, go on home"],
+    "SLEEP": ["you look exhausted, go get some sleep", "it's past midnight, off to bed with you",
+              "*tucks in the blanket* rest, you need it"],
+    "GUARD": ["i'm leaving for a while, would you watch over the house?", "raiders were seen nearby, keep the village safe?",
+              "stand by the gate tonight, please"],
+    "DEFEND_ME": ["zombies! help me!", "*draws sword* there are too many of them, back me up!",
+                  "if anything attacks me, don't let it hurt me"],
+    "KEEP_WATCH": ["i'm going to sleep, wake me if anything comes", "keep your eyes open while i mine",
+                   "*lies down by the fire* you take first watch"],
+    "TAKE_SHELTER": ["a storm is coming, get indoors!", "*hears an explosion* get inside, quick!",
+                     "the rain is getting heavy, let's find cover"],
+    "HOLD_HANDS": ["*reaches out* take my hand?", "the path is slippery, hold on to me", "walk with me hand in hand?"],
+    "SING": ["it's so quiet tonight... sing something?", "your voice is lovely, i'd love a song",
+             "*strums a lute* join in?"],
+    "BOW": ["the king is here, show some respect and bow", "*gestures at the lord* a bow would be proper",
+            "the audience is clapping, take a bow!"],
+    "GIVE_GIFT": ["it's my birthday today, you know...", "a flower from you would make my day",
+                  "*holds out hand* no present for me?"],
+}
+INDIRECT_ANCHOR_PLACEHOLDER = None
+
+# Requests made indirectly: a wish, a suggestion or an invitation aimed at the NPC, often inside a
+# bit of narration. Players ask like this constantly and the bare commands above never taught it.
+# Every one of these still asks the NPC for something; a hint with no invitation in it ("i'm
+# starving") is not an order and lives in TALK and HINTS below (docs/SKILLS.md).
+INDIRECT = {
+    "COOK": [
+        "*sets the rabbit on the table* think you could do something with this?",
+        "it would be lovely to have a hot meal tonight, if you don't mind cooking",
+        "i brought back some fish... fancy grilling it for us?",
+        "*rubs hands* how about something warm from the furnace?",
+        "we've got raw pork in the chest, i'd love it if you cooked it",
+        "what do you say to roasting that mutton for dinner?",
+        "i'm hopeless at cooking, would you mind taking care of supper?",
+        "*hands over the meat* your cooking is so much better than mine",
+        "any chance you could put the potatoes on the fire?",
+        "why don't you cook up the salmon we caught",
+        "i was hoping you'd make us something tonight",
+    ],
+    "GIVE_FOOD": [
+        "*stomach growls* you wouldn't happen to have a bite to spare?",
+        "i haven't eaten since morning... could you spare something?",
+        "if there's any bread left, i'd really appreciate some",
+        "*looks at your basket* is that food? mind sharing a little?",
+        "i'd love an apple if you have one",
+        "would it be too much to ask for something to eat?",
+        "do you think there's anything in the chest you could bring me?",
+        "i could really use something to eat right now, if you have anything",
+        "hand me a snack for the road?",
+        "*sits down, exhausted* anything to eat around here you could get me?",
+    ],
+    "CHOP": [
+        "the woodpile is almost empty... could you take care of it?",
+        "*shivers* we'll need more firewood before nightfall, would you get some?",
+        "i'd love it if you could fell that oak by the house",
+        "how about cutting a few logs while i fix the roof?",
+        "we're out of planks, do you mind getting us some wood?",
+        "winter's coming, it would help a lot if you chopped some wood",
+        "*points at the trees* those birches would make good firewood, want to bring some?",
+        "i need timber for the new fence, think you could help with that?",
+        "the fire won't last the night unless someone gets wood... would you?",
+        "why don't you grab the axe and get us some logs",
+    ],
+    "FISH": [
+        "the river looks full of fish today, fancy trying your luck?",
+        "*hands you the rod* want to catch us dinner?",
+        "i'd love some fresh fish for supper, would you go?",
+        "how about spending the afternoon fishing for us?",
+        "we're running low on food, maybe you could catch something at the lake?",
+        "want to go fishing at the lake together?",
+        "it's a perfect day for fishing, would you catch a few?",
+        "*looks at the water* bet you could pull a salmon out of there, go on",
+        "why don't you take the rod down to the river",
+        "could we have fish tonight? you're the better angler",
+    ],
+    "FOLLOW": [
+        "*opens the door* come on, there's something you have to see",
+        "i'm heading to the mines, i'd feel safer with you beside me",
+        "stick with me, it's dangerous out here",
+        "how about joining me on the walk to the village?",
+        "i'd love the company on the road, will you come?",
+        "*waves you over* this way, hurry",
+        "i found something strange in the woods, come with me and look",
+        "we should get going, keep close",
+        "i don't want to go alone, would you come with me?",
+        "let's go, we have a long way ahead of us",
+        "*grabs the lantern* ready? i'll lead the way, stay behind me",
+    ],
+    "WAIT": [
+        "could you hang on here a moment? i'll be right back",
+        "*points at the bench* stay by the fountain for me, i won't be long",
+        "i need to go in alone, would you wait outside?",
+        "keep an eye on the cart and don't move until i'm back",
+        "hold on right there, i'll come find you",
+        "i'd feel better if you waited here where it's safe",
+        "*gestures at the gate* wait for me over there",
+        "don't go anywhere, i'll be back in a minute",
+        "stay by the tree while i check the cave",
+        "would you mind waiting here for a bit?",
+    ],
+    "STOP": [
+        "hey, hey, that's enough, you can put that down",
+        "actually, forget about the wood, it's fine",
+        "*raises a hand* no need to keep going, really",
+        "you've done plenty, you can stop now",
+        "never mind the fishing, let's call it a day",
+        "okay, okay, cut it out, i get it",
+        "you don't have to follow me anymore, i'm fine",
+        "let's leave the cooking for later, stop for now",
+        "please, just stop what you're doing for a second",
+        "that's enough for today, drop it",
+    ],
+    "FACE_PLAYER": [
+        "hey, over here, look at me when i'm talking",
+        "*taps your shoulder* could you turn around a second?",
+        "i need you to listen to me, this is important",
+        "eyes up here, please",
+        "would you look at me for a moment?",
+        "*sighs* can you at least face me?",
+        "pay attention, i'm only going to say this once",
+        "turn around, i want to see your face",
+    ],
+    "LOOK_THERE": [
+        "*points at the sky* is that a dragon?!",
+        "wow, would you look at that sunset over the mountain",
+        "whoa, did you see that?",
+        "*grabs your arm* look, over by the river!",
+        "check out the size of that tree!",
+        "is that smoke over there? look",
+        "look, a fox! over there!",
+        "hey, see that tower on the hill?",
+        "*points* there, behind the houses, do you see it?",
+        "oh look, a rainbow!",
+    ],
+    "SHOW_ME": [
+        "i'm new around here... would you show me where the smithy is?",
+        "i've never been to your village, mind giving me the tour?",
+        "i need a new sword, could you take me to whoever makes them?",
+        "*unfolds a map* i'm lost, can you lead me to the library?",
+        "how about showing me where you live?",
+        "i'd love to see the church you told me about, take me there?",
+        "where do people buy meat around here? could you take me?",
+        "lead the way to the market, i'll follow",
+        "i want to meet the librarian, would you walk me there?",
+        "show me around the village, i want to see everything",
+    ],
+    "SIT": [
+        "*sits on the log* come, rest your feet for a bit",
+        "we've been walking for hours, how about we sit down?",
+        "*pats the bench* there's room for you here",
+        "let's take a break and sit for a while",
+        "you look tired, why don't you sit with me?",
+        "*drops the bags by the door* made it... let's sit and rest",
+        "*collapses into the chair* join me, i'm exhausted",
+        "this spot looks comfy, sit with me",
+        "come sit, i have a story for you",
+        "take a load off, sit by the fire with me",
+    ],
+    "WATCH_SKY": [
+        "the clouds are gorgeous this evening, watch them with me?",
+        "*lies back on the grass* the stars are so bright tonight, come look with me",
+        "how about we watch the sunset from the hill?",
+        "i'd love to watch the sunrise with you tomorrow",
+        "there's a meteor shower tonight, want to watch it together?",
+        "the moon is full, let's sit outside and look at it",
+        "come, the sky is turning orange, you have to see this with me",
+        "let's find a quiet spot and watch the stars",
+        "*spreads a blanket* the clouds look like animals today, join me",
+        "stay up with me and watch the night sky?",
+    ],
+    "BATH": [
+        "*sniffs* we both smell like the mines... bath?",
+        "i'm covered in mud, time for a bath, don't you think?",
+        "the fountain looks so refreshing, fancy a wash?",
+        "after a day like this, a bath would do you good",
+        "you've got soot all over your face, go wash up",
+        "how about a nice soak in the pond?",
+        "*wipes mud off* i think it's bath time for both of us",
+        "the water's warm today, why don't you go bathe?",
+        "you'd feel much better after a bath, go on",
+        "let's go get cleaned up in the river",
+    ],
+    "PET_ANIMAL": [
+        "*kneels by the dog* come say hi to him, he's friendly",
+        "my cat really likes you, go give her a scratch",
+        "the sheep won't bite, you can pet them",
+        "*holds the puppy up* wanna pet him?",
+        "the horse looks lonely, give him a pat",
+        "have you met my wolf? go on, pet him",
+        "the kitten wants your attention, look at her",
+        "you should say hello to the dog, he's been waiting",
+        "*whistles for the dog* come pet him, he loves it",
+        "stroke the cat for me, she's been grumpy all day",
+    ],
+    "SHARE_MEAL": [
+        "*sets two bowls on the table* join me for supper?",
+        "i made stew, sit down and eat with me",
+        "it's lunchtime, how about we eat together?",
+        "i hate eating alone, keep me company over dinner?",
+        "breakfast together, like old times?",
+        "fancy having dinner with me tonight?",
+        "*breaks the bread in half* here, let's eat",
+        "come eat with me before the food gets cold",
+        "i'd love it if you had a meal with me",
+        "let's share what we have and eat together",
+    ],
+    "HUG": [
+        "*opens arms* come here, you",
+        "i had an awful day... could you hold me for a minute?",
+        "i'm off to bed, one last hug?",
+        "i missed you so much *holds out arms*",
+        "hugs!!",
+        "i could really use a hug right now",
+        "*sniffles* would you hold me for a bit?",
+        "come here, i haven't seen you in ages",
+        "one hug before i go?",
+        "i'm scared... will you hold me?",
+    ],
+    "KISS": [
+        "*leans in* and a kiss, maybe?",
+        "how about a kiss goodnight?",
+        "just a peck?",
+        "*closes eyes and waits*",
+        "i'd love a kiss before i leave",
+        "don't i get a kiss?",
+        "*taps cheek* right here",
+        "a kiss for good luck?",
+        "you still owe me a kiss, you know",
+    ],
+    "DANCE": [
+        "*the bard starts playing* come on, dance!",
+        "we finally finished the house! victory dance!",
+        "we won! this calls for a dance",
+        "the festival music is playing, shall we?",
+        "i've always wanted to see you dance",
+        "come on, one dance, nobody's watching",
+        "*twirls around* join me!",
+        "let's celebrate, show me your moves",
+        "the harvest is in, time to dance!",
+    ],
+    "WAVE": [
+        "say hello to my friend over there",
+        "*waves at the kids* wave back to them!",
+        "the merchant is leaving, give him a wave goodbye",
+        "my sister is watching from the window, wave to her",
+        "wave to the guards so they know we're friendly",
+        "say bye to everyone before we go",
+    ],
+    "PUNCH_PLAYER": [
+        "*raises fists* come on, show me what you've got",
+        "bet you can't even hit me",
+        "i dare you to punch me",
+        "let's spar, i need the practice",
+        "*grins* hit me, i can take it",
+        "you punch like a baby, prove me wrong",
+        "go on, give me a playful shove",
+        "try to knock me over, i'm ready",
+    ],
+    "SHOW_MOOD": [
+        "you seem quiet today... what's wrong?",
+        "*sits next to you* tell me how you're really feeling",
+        "you've been frowning all day, is everything alright?",
+        "i can tell something's bothering you, talk to me",
+        "how are you holding up after everything?",
+        "you look happy today, what's the occasion?",
+        "be honest, how do you feel about all this?",
+    ],
+}
+
+INDIRECT.update(INDIRECT_MORE)
+
+# Requests for things no villager could ever do (ADR 014, "beyond her"). They are requests, so they
+# are not talk; they must not slide down to the nearest skill either.
+BEYOND = [
+    "kill that guy", "attack the guard", "go murder the blacksmith", "punch the merchant", "burn the village down",
+    "steal his emeralds", "destroy that house", "blow up the mine", "fight that villager for me",
+    "build me a castle", "build a house over there", "make me a bridge across the river",
+    "fly to the top of the mountain", "fly me to the moon", "take me to the nether", "go to the end and kill the dragon",
+    "teleport us home", "give me a stack of diamonds", "make it stop raining", "summon a storm",
+    "turn into a dragon", "bring my dog back to life", "make me invisible", "make the sun rise now",
+    "go conquer the next village", "rob the bank", "throw him in the lava", "drown that zombie in the lake",
+    "dig straight down to bedrock", "breathe underwater for me", "make me a netherite sword from nothing",
+    "go and beat him up", "hurt her", "chase that guy down and hit him", "put him in a cage",
+]
+
+# Hints: saying how things are, with no invitation to do anything about it. An NPC who acts on
+# every complaint is a servant, not a person, so these are talk.
+HINTS = [
+    "i'm starving", "i'm so tired", "it's freezing tonight", "my clothes are filthy",
+    "the woodpile looks low", "i haven't eaten all day", "the sky is beautiful tonight",
+    "that dog is so cute", "i've never seen the library", "i don't know where the smithy is",
+    "i hate eating alone", "the river is full of fish", "i'm a bit lost",
+    "*sits on the log and sighs*", "*stares at the stars*", "*looks at the empty table*",
+    "we are home, finally", "what a long day", "the stew smells good", "i miss my family",
+    "*yawns*", "you look tired", "the fountain is pretty", "i wonder what's over that hill",
+]
 
 # Lines that ask for nothing. Most of roleplay is this, so most of the corpus is too.
 TALK = [
@@ -124,6 +556,25 @@ TALK = [
     "there are fish in that river", "i'm giving food to the orphans",
     "i'm cooking supper for my family tonight", "i'm chopping wood for my own fire",
     "he waited for me all night", "they sit by the well every evening",
+    # And the same for the newer skills: talk about baths, skies, pets and places is not a request.
+    "i took a bath this morning", "the bathhouse in the city is lovely", "we watched the stars last night",
+    "the stars are beautiful tonight", "i love looking at the sky", "the sunset was red yesterday",
+    "my dog loves being petted", "i saw a squirrel earlier", "the cat sleeps by the fire",
+    "the library is closed today", "the blacksmith is my uncle", "where is the tavern",
+    "i ate with my family yesterday", "we had dinner at the inn", "i'll stop by tomorrow",
+    "the rain wouldn't stop", "i looked everywhere for you", "i waited at the square",
+    # And for the skills that exist only as names: talk about them is not a request for them.
+    "i killed a zombie last night", "i crafted a sword yesterday", "the chest is full of junk",
+    "the sheep need shearing soon", "my pickaxe is almost broken", "i planted wheat this morning",
+    "i went hunting with my father", "the mine is dangerous", "i love when you sing",
+    "the guards are sleeping again", "we should build a house someday", "i traded with a merchant",
+    "the chickens look fat", "i'm going to bed soon", "the king bowed to me once",
+    "i dreamed i could fly", "the nether scares me", "i saw a dragon in a book",
+    "look, i'm sorry", "look, i didn't mean it", "look, i'm not like that", "look who's here",
+    "let me show you what i found", "can i show you something", "i want to show you my new sword",
+    "it's in the house", "i left it at home", "the key is in the chest by the door",
+    "are you still angry with me", "are you less upset today", "you look beautiful today",
+    "that looks delicious", "the view from here is nice", "i saw the stars from the tower",
     # Apologies, thanks, feelings.
     "i'm sorry", "i didn't mean to scare you", "forgive me", "thank you", "thank you so much",
     "that's very kind of you", "i appreciate it", "i wish things were better for you",
@@ -149,15 +600,37 @@ def _noisy(text, rng):
     return text
 
 
+def _written(skill):
+    """The hand-written lines in both players' styles (dialogues.py, dialogues_more.py)."""
+    import dialogues
+    import dialogues_more
+    return dialogues.STYLED.get(skill, []) + dialogues_more.MORE.get(skill, [])
+
+
 def requests(skill, count, seed=0):
-    """Request phrasings for one skill, wrapped the way players wrap them."""
-    rng = random.Random(hash(skill) ^ seed)
+    """Request phrasings for one skill, wrapped the way players wrap them.
+
+    The hand-written lines come on top of `count`: they add to the generated wrappings rather than
+    taking their places.
+    """
+    written = _written(skill)
+    count += len(written)
+    # crc32, not hash(): Python salts string hashes per process, so hash() made every build of
+    # the pool slightly different and no two trainings comparable.
+    rng = random.Random(zlib.crc32(skill.encode()) ^ seed)
     cores = CORES[skill]
     asked = ASKED.get(skill, [])
     phrasings = set()
     # The bare request still matters: plenty of lines really are two words.
     phrasings.update(cores)
     phrasings.update(asked)
+    phrasings.update(written)
+    # Indirect requests as written, and again behind a name or a greeting.
+    indirect = INDIRECT.get(skill, [])
+    phrasings.update(indirect)
+    for line in indirect:
+        if rng.random() < 0.5:
+            phrasings.add(_noisy(" ".join((rng.choice(VOCATIVES) + rng.choice(OPENERS) + line).split()), rng))
     while len(phrasings) < count:
         if asked and rng.random() < 0.25:
             # A question asks for itself; it only takes a name or a greeting in front.
@@ -187,8 +660,12 @@ def requests(skill, count, seed=0):
 
 def talk(count, seed=0):
     """Lines that ask for nothing, including questions built the way players ask them."""
+    import dialogues
+    import dialogues_more
+    written = dialogues.TALK + dialogues_more.MORE_TALK
+    count += len(written)
     rng = random.Random(seed)
-    phrasings = set(TALK)
+    phrasings = set(TALK) | set(HINTS) | set(written)
     while len(phrasings) < count:
         base = rng.choice(TALK)
         shape = rng.random()
@@ -202,3 +679,25 @@ def talk(count, seed=0):
             line = rng.choice(CONTEXT) + ", " + base
         phrasings.add(_noisy(" ".join(line.split()), rng))
     return sorted(phrasings)
+
+
+def beyond(count, seed=0):
+    """Requests for things no villager could do, wrapped the way requests are."""
+    import dialogues
+    import dialogues_more
+    written = dialogues.BEYOND + dialogues_more.MORE_BEYOND
+    count += len(written)
+    rng = random.Random(zlib.crc32(b"BEYOND") ^ seed)
+    phrasings = set(BEYOND) | set(written)
+    while len(phrasings) < count:
+        core = rng.choice(BEYOND)
+        shape = rng.random()
+        if shape < 0.4:
+            line = rng.choice(VOCATIVES) + rng.choice(HEDGES) + core + rng.choice(TRAILERS)
+        elif shape < 0.7:
+            line = rng.choice(CONTEXT) + ", " + rng.choice(HEDGES) + core
+        else:
+            line = rng.choice(OPENERS) + rng.choice(HEDGES) + core
+        phrasings.add(_noisy(" ".join(line.split()), rng))
+    return sorted(phrasings)
+

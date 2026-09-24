@@ -11,3 +11,9 @@ __pycache__/
 # Built pools, which build_data.py regenerates. The play set is hand-labelled and is kept.
 data/*.jsonl
 !data/play-eval.jsonl
+natives/
+
+# Model checkpoints and exports (hundreds of MB each; rebuilt by recipes/).
+group-*/
+route-*/
+packs*/

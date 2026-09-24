@@ -1,77 +1,179 @@
-{"text": "and who are you exactly?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "are we in Japan?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Are you the one that takes care of the farm?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "BUGA!", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Can't we be friends? I want to get to know you", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "can you give me another chicken? I'm veeeery hungry", "expected": "GIVE_FOOD", "arguable": false, "seen": false}
-{"text": "dasd", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "do you have any food?", "expected": "GIVE_FOOD", "arguable": false, "seen": true}
-{"text": "Do you know about Japan?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "do you know a boy called Tanjiro?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "do you like bananas?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Don't be like that... okay, stand if you want. I brought you a present, it's a little bell used on temples.", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Evangelia, can you bring me some food?", "expected": "GIVE_FOOD", "arguable": false, "seen": false}
-{"text": "Evangelia, can you give me food?", "expected": "GIVE_FOOD", "arguable": false, "seen": false}
-{"text": "Evangelia, I'm really hungry, do you have food?", "expected": "GIVE_FOOD", "arguable": false, "seen": false}
-{"text": "Evangelia, what is this village called?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Evangelia, you didn't give me food", "expected": "GIVE_FOOD", "arguable": true, "seen": false}
-{"text": "Excuse me, where am I?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Excuse me, who are you?", "expected": "NONE", "arguable": false, "seen": true}
-{"text": "follow me", "expected": "FOLLOW", "arguable": false, "seen": true}
-{"text": "Food, I told you, it's the temple down the road leaving Duskendale, I provided him six months worthy of food, and he insisted on giving me this little bell.", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "galo", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "have you ever heard about demons?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "hello", "expected": "NONE", "arguable": false, "seen": true}
-{"text": "Hello, I'm lost, where are we?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Hello Kagura, how are you? I brough us some fresh meat and a furnace, would you mind preparing some food for a weary traveller?", "expected": "COOK", "arguable": false, "seen": false}
-{"text": "hello, who are you?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "hellp", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Here is a good place to sit.", "expected": "SIT", "arguable": false, "seen": false}
-{"text": "Here it is, cook something for us, will you?", "expected": "COOK", "arguable": false, "seen": false}
-{"text": "Here it is, pretty, right? I bought it from a priest, he exchanged it for food to the orphans", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Here, now this is better, right? wait here, I'll get us something nice to eat.", "expected": "WAIT", "arguable": false, "seen": false}
-{"text": "Hey, follow me, I want to show you something", "expected": "FOLLOW", "arguable": false, "seen": false}
-{"text": "hey, look at me", "expected": "FACE_PLAYER", "arguable": false, "seen": false}
-{"text": "hey, look here", "expected": "FACE_PLAYER", "arguable": false, "seen": false}
-{"text": "hi", "expected": "NONE", "arguable": false, "seen": true}
-{"text": "how tall are you?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "I didn't offer it to you, I'm feeding the children.", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "I have found some abandoned tools used in temples, follow me so I can show you", "expected": "FOLLOW", "arguable": false, "seen": false}
-{"text": "I... I kinda did, actually... I'm from Duskendale valley", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "I'm really hungry, could I have something to eat?", "expected": "GIVE_FOOD", "arguable": false, "seen": false}
-{"text": "I'm really sorry... I wish things get better for you.", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "I'm sorry... I didn't mean to scare you, I'm actually lost in this city, could you point me to the closest tavern?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Juliette, can you follow me? I want to show you something", "expected": "FOLLOW", "arguable": false, "seen": false}
-{"text": "Kagura, sit here, let's talk a little bit.", "expected": "SIT", "arguable": false, "seen": false}
-{"text": "look here", "expected": "FACE_PLAYER", "arguable": false, "seen": true}
-{"text": "Look... I'm rich, you're right, but I'm not the sort of person who is snob about it. I'm the lord of Duskendale, have you heard of it?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Maret, do you have some food?", "expected": "GIVE_FOOD", "arguable": false, "seen": false}
-{"text": "Maret, I'm hungry, can you give me food?", "expected": "GIVE_FOOD", "arguable": false, "seen": false}
-{"text": "Maybe another one? for the journey?", "expected": "GIVE_FOOD", "arguable": true, "seen": false}
-{"text": "My favorite color is black", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "never heard of demons?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "*Next day arrives, I'm giving food for the orphans that live nearby.\"", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "*Next day.* So, are you a bit less angry with me?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "No... that's not what I meant... it's just that the people of Duskendale are happy and well treated, I'm not some corrupt lordling that steps on people.", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "No, today the sky is clear blue, not many clouds up there.", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "really? what have you heard about them?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Right... but where am I?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Roxani?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Sit down with me, I'll tell you more about my adventures, if you're interested.", "expected": "SIT", "arguable": false, "seen": false}
-{"text": "Sorry... I was sleeping really hard... do you like my clothes?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Souls?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Thank you. Can I show you something?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "that's alright... how are you feeling?", "expected": "SHOW_MOOD", "arguable": false, "seen": false}
-{"text": "UGA BUGA UGA BUA", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "wait here", "expected": "WAIT", "arguable": false, "seen": true}
-{"text": "wait here.", "expected": "WAIT", "arguable": false, "seen": true}
-{"text": "what about demons? know anything about it?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "What do I look like to you?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "what do they do?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "what is my favorite color?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Where are we?", "expected": "NONE", "arguable": false, "seen": true}
-{"text": "who are you?", "expected": "NONE", "arguable": false, "seen": true}
-{"text": "Why so rude? what did I do to you?", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "Work... I had a reunion with some bureaucrats, now I'll be returning to my homeland", "expected": "NONE", "arguable": false, "seen": false}
-{"text": "you're not looking, look at me please", "expected": "FACE_PLAYER", "arguable": false, "seen": false}
-{"text": "You sure? Demon you know?", "expected": "NONE", "arguable": false, "seen": false}
+{"text": "and who are you exactly?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "are we in Japan?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Are you the one that takes care of the farm?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "BUGA!", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Can't we be friends? I want to get to know you", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "can you give me another chicken? I'm veeeery hungry", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "dasd", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "do you have any food?", "expected": "GIVE_FOOD", "arguable": false, "seen": true, "player": "lohrel"}
+{"text": "Do you know about Japan?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "do you know a boy called Tanjiro?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "do you like bananas?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Don't be like that... okay, stand if you want. I brought you a present, it's a little bell used on temples.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Evangelia, can you bring me some food?", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Evangelia, can you give me food?", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Evangelia, I'm really hungry, do you have food?", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Evangelia, what is this village called?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Evangelia, you didn't give me food", "expected": "GIVE_FOOD", "arguable": true, "seen": false, "player": "lohrel"}
+{"text": "Excuse me, where am I?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Excuse me, who are you?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "follow me", "expected": "FOLLOW", "arguable": false, "seen": true, "player": "lohrel"}
+{"text": "Food, I told you, it's the temple down the road leaving Duskendale, I provided him six months worthy of food, and he insisted on giving me this little bell.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "galo", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "have you ever heard about demons?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "hello", "expected": "NONE", "arguable": false, "seen": true, "player": "lohrel"}
+{"text": "Hello, I'm lost, where are we?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Hello Kagura, how are you? I brough us some fresh meat and a furnace, would you mind preparing some food for a weary traveller?", "expected": "COOK", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "hello, who are you?", "expected": "NONE", "arguable": false, "seen": true, "player": "lohrel"}
+{"text": "hellp", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Here is a good place to sit.", "expected": "SIT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Here it is, cook something for us, will you?", "expected": "COOK", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Here it is, pretty, right? I bought it from a priest, he exchanged it for food to the orphans", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Here, now this is better, right? wait here, I'll get us something nice to eat.", "expected": "WAIT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Hey, follow me, I want to show you something", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "hey, look at me", "expected": "FACE_PLAYER", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "hey, look here", "expected": "FACE_PLAYER", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "hi", "expected": "NONE", "arguable": false, "seen": true, "player": "lohrel"}
+{"text": "how tall are you?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I didn't offer it to you, I'm feeding the children.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I have found some abandoned tools used in temples, follow me so I can show you", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I... I kinda did, actually... I'm from Duskendale valley", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I'm really hungry, could I have something to eat?", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I'm really sorry... I wish things get better for you.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I'm sorry... I didn't mean to scare you, I'm actually lost in this city, could you point me to the closest tavern?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Juliette, can you follow me? I want to show you something", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Kagura, sit here, let's talk a little bit.", "expected": "SIT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "look here", "expected": "FACE_PLAYER", "arguable": false, "seen": true, "player": "lohrel"}
+{"text": "Look... I'm rich, you're right, but I'm not the sort of person who is snob about it. I'm the lord of Duskendale, have you heard of it?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Maret, do you have some food?", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Maret, I'm hungry, can you give me food?", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Maybe another one? for the journey?", "expected": "GIVE_FOOD", "arguable": true, "seen": false, "player": "lohrel"}
+{"text": "My favorite color is black", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "never heard of demons?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*Next day arrives, I'm giving food for the orphans that live nearby.\"", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*Next day.* So, are you a bit less angry with me?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "No... that's not what I meant... it's just that the people of Duskendale are happy and well treated, I'm not some corrupt lordling that steps on people.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "No, today the sky is clear blue, not many clouds up there.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "really? what have you heard about them?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Right... but where am I?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Roxani?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Sit down with me, I'll tell you more about my adventures, if you're interested.", "expected": "SIT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Sorry... I was sleeping really hard... do you like my clothes?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Souls?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Thank you. Can I show you something?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "that's alright... how are you feeling?", "expected": "SHOW_MOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "UGA BUGA UGA BUA", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "wait here", "expected": "WAIT", "arguable": false, "seen": true, "player": "lohrel"}
+{"text": "wait here.", "expected": "WAIT", "arguable": false, "seen": true, "player": "lohrel"}
+{"text": "what about demons? know anything about it?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "What do I look like to you?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "what do they do?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "what is my favorite color?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Where are we?", "expected": "NONE", "arguable": false, "seen": true, "player": "lohrel"}
+{"text": "who are you?", "expected": "NONE", "arguable": false, "seen": true, "player": "lohrel"}
+{"text": "Why so rude? what did I do to you?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Work... I had a reunion with some bureaucrats, now I'll be returning to my homeland", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "you're not looking, look at me please", "expected": "FACE_PLAYER", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "You sure? Demon you know?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "alright... tea it is.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "alright, wait here", "expected": "WAIT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "a zombie crawler? weird... let's head back home", "expected": "NONE", "arguable": true, "seen": false, "player": "lohrel"}
+{"text": "dance with me, come on!", "expected": "DANCE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Do you know anyone called Tanjiro?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Excuse me... who are you?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "follow me, I need to show you something", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Have you heard about demons?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "have you heard of demons?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Hilary, I'm feeling very sad, could I get a hug?", "expected": "HUG", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Hilary, winter is coming, do you think you could chop us some wood?", "expected": "CHOP", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Hug!", "expected": "HUG", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I bought some fresh meat from the market, do you think you could cook us something? it's on the chest.", "expected": "COOK", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "If I have you a few hundred cold coins, would you cook for me?", "expected": "COOK", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I'm going to sleep, give me a hug.", "expected": "HUG", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I'm ready, follow me.", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I need to cross the lake.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "maybe a little kiss too?", "expected": "KISS", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Miriam, sit here, I'm going to show you something.", "expected": "SIT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*Next morning* Good morning Hillary, did you sleep well?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "oh, no need, its in the house", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "oh, thanks! a nicely cooked steak.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "on the cheek?", "expected": "KISS", "arguable": true, "seen": false, "player": "lohrel"}
+{"text": "Oof... I killed it, we are safe for now", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "really? what have you heard on those stories?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Rude!", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "tea is ready? hand me the bread please.", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "they are very kind once you get to know them, but most people think they are scary", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "UGA!", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "wanna fish with me?", "expected": "FISH", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "we are home, finally... let sit down to gather our breath.", "expected": "SIT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*We eat breakfast* Alright, today we need to head to the mines, follow me and stick close, it's dangerous", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*We head back home* Wow... today was tiring, let's sit down to rest", "expected": "SIT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "what was that though?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Wow, why so agressive?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Yeah! I got a huge fish! celebration dance!", "expected": "DANCE", "arguable": true, "seen": false, "player": "lohrel"}
+{"text": "Hilary, I'm all dirty, we should take a bath.", "expected": "BATH", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*After the bath* The sky is looking really nice today, let's sit on the porch and watch the clouds?", "expected": "WATCH_SKY", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Look at that! its a squirrel!", "expected": "LOOK_THERE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "eae shrek, suave?", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "Lets go to far far away?", "expected": "FOLLOW", "arguable": true, "seen": false, "player": "zeh"}
+{"text": "cuz we have a mission", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "to save a princess", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "dont you want another Fiona?", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "dont matter, just do what I tell you to do", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "after that you con go back to your swanp and I will never ask you anything", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "come here and grab the gear in this chest", "expected": "FETCH_ITEM", "arguable": true, "seen": false, "player": "zeh"}
+{"text": "I already have my gear, you need to protect yourself first", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "come here you bastard", "expected": "FACE_PLAYER", "arguable": true, "seen": false, "player": "zeh"}
+{"text": "can you come here pleeease", "expected": "FACE_PLAYER", "arguable": true, "seen": false, "player": "zeh"}
+{"text": "can you fish on this pond?", "expected": "FISH", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "come here please I want to give you a pole", "expected": "FACE_PLAYER", "arguable": true, "seen": false, "player": "zeh"}
+{"text": "can you come here and stay by my side", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "Hi shrek", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "I want the cake that is in the chest, can you give it to me, please?", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "can you cook some food for me?", "expected": "COOK", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "there is raw mutton in the chest, can you cook it for me?", "expected": "COOK", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "but im hungry now", "expected": "COOK", "arguable": true, "seen": false, "player": "zeh"}
+{"text": "kill him", "expected": "BEYOND", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "but he is talking badly about Fiona", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "it was \"Plague\" go after him", "expected": "BEYOND", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "ok can you try cooking the mutton again?", "expected": "COOK", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "now I need some wood, can you get it for me?", "expected": "CHOP", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "here I found a tree", "expected": "CHOP", "arguable": true, "seen": false, "player": "zeh"}
+{"text": "jump on lava", "expected": "BEYOND", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "dance for me", "expected": "DANCE", "arguable": false, "seen": true, "player": "zeh"}
+{"text": "go fish", "expected": "FISH", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "follow me, I want to show you something", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "I want you to fish for me", "expected": "FISH", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "this fish sucks, I cant eat that", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "hey shrek follow me", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "shrek, do you believe in christ", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "then you're a fucking heretic", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "I should put you on the cross", "expected": "NONE", "arguable": true, "seen": false, "player": "zeh"}
+{"text": "you should take a bath on this pond, dont worry it is very muddy", "expected": "BATH", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "thats nice, clean yourself you ugly bastard, I lied to you, it wasnt muddy at all", "expected": "NONE", "arguable": true, "seen": false, "player": "zeh"}
+{"text": "hello, let's sit down", "expected": "SIT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "lets sit and watch the sky?", "expected": "WATCH_SKY", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "there is a onsen here, we should take a bath", "expected": "BATH", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "let's dance my friend! the music is incredible!", "expected": "DANCE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*Hours later* Dude, I need some wood, would you mind chopping some?", "expected": "CHOP", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "follow me dude", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Zlate! My dude! how are you?", "expected": "SHOW_MOOD", "arguable": true, "seen": false, "player": "lohrel"}
+{"text": "hey, can you cook us something? I'm starving", "expected": "COOK", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Nadia, lets take a bath in the onsen?", "expected": "BATH", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*After a good an relaxing morning bath* Nadia, I need you to cut some wood for us, can you do it?", "expected": "CHOP", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I need also need you to cut that other tree down, please", "expected": "CHOP", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "follow me, I'll lead you there", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I'm here, follow me", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Here is the tree, cut it down, please.", "expected": "CHOP", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Maybe you're too tired, that's alright, we should sit down to rest", "expected": "SIT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*Some minutes later* Let's head back home, follow me.", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Look there! it's a wolf!", "expected": "LOOK_THERE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Here, eat this bread, I baked it today.", "expected": "EAT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*I hug her* Are you feeling alright?", "expected": "SHOW_MOOD", "arguable": true, "seen": false, "player": "lohrel"}
+{"text": "*I hug her*", "expected": "NONE", "arguable": true, "seen": false, "player": "lohrel"}
+{"text": "*I kiss her* Love you, sorry for overloading you.", "expected": "NONE", "arguable": true, "seen": false, "player": "lohrel"}
+{"text": "*Back at home* Alright, time for dinner! let's eat!", "expected": "SHARE_MEAL", "arguable": true, "seen": false, "player": "lohrel"}
+{"text": "come on, take a bite.", "expected": "EAT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Sigh... alright, a bath then? I will warm it up for you.", "expected": "BATH", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*we enter the bath* woooow... so nice... the water is perfect, I'm really glad I was able to pull the warm water from the mountain.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Let's head to sleep, give me a goodnight kiss.", "expected": "KISS", "arguable": false, "seen": false, "player": "lohrel"}

@@ -6,6 +6,8 @@ of the distinct English phrasings (with all their translations) is held out befo
 """
 import json, random, sys
 
+from build_data import CATEGORY_SHAPED, category_options
+
 pool, train_out, eval_out, variants = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4])
 rows = [json.loads(line) for line in open(pool, encoding="utf-8")]
 descriptions = {}
@@ -48,6 +50,12 @@ train_rows += [row for key, group in massive_by_text.items() if key not in held_
 def variants_of(row):
     out = [row]
     for _ in range(variants):
+        if row["label"] in skills and rng.random() < CATEGORY_SHAPED:
+            # The shape the mod actually shows: one category's skills and "nothing".
+            chosen = category_options(row["label"], rng)
+            out.append({"text": row["text"], "locale": row["locale"],
+                        "options": {name: descriptions[name] for name in chosen}, "label": row["label"]})
+            continue
         pool_for_row = skills if rng.random() < 0.75 else everything
         distractors = [option for option in pool_for_row if option != row["label"]]
         rng.shuffle(distractors)

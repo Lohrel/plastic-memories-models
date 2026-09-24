@@ -20,8 +20,12 @@ from catalogue import SKILLS
 MAX_LEN, HEAD_MAX_LEN, SLOTS = 320, 220, 16
 INSTRUCTIONS = "What is the player asking for?"
 # What the mod offers a well-liked NPC: everything it can run, plus "nothing was asked for".
-OFFERED = ["GIVE_FOOD", "COOK", "CHOP", "FISH", "FOLLOW", "WAIT", "FACE_PLAYER",
-           "WAVE", "SHOW_MOOD", "HUG", "SIT", "DANCE", "KISS", "PUNCH_PLAYER", "NONE"]
+# Every skill the mod can run, in DecisionOptions' priority order.
+IMPLEMENTED = ["GIVE_FOOD", "COOK", "CHOP", "FISH", "FOLLOW", "WAIT", "STOP", "FACE_PLAYER",
+               "LOOK_THERE", "SHOW_ME", "WAVE", "SHOW_MOOD", "HUG", "SIT", "DANCE", "KISS",
+               "PUNCH_PLAYER", "SHARE_MEAL", "WATCH_SKY", "PET_ANIMAL", "BATH"]
+# A single-stage engine has fifteen slots and "nothing", so the end of the order misses out.
+OFFERED = IMPLEMENTED[:15] + ["NONE"]
 
 
 def main():
