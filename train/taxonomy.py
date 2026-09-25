@@ -11,20 +11,21 @@ mod answers it in character as beyond her for now.
 
 # Stage 1. TALKING and BEYOND end the cascade: nothing is asked for, or nothing she could ever do.
 CATEGORIES = {
-    "WORK": "the player wants work done: food and cooking, gathering, fetching or putting away "
+    "WORK": "the player asks her to do work: food and eating, gathering, fetching or putting away "
             "items, crafting, farming and animals",
-    "COMPANY": "the player wants the villager to come, go somewhere, stay, stop, rest, look at "
+    "COMPANY": "the player asks her to come along, go somewhere, stay, stop, rest, look at "
                "something, or keep them safe",
-    "AFFECTION": "the player wants affection or play: a hug, a kiss, a dance, a song, a greeting, "
-                 "a playful shove, petting an animal, a gift, or to hear how she feels",
-    "TALKING": "the player is talking, asking about the world, or saying nothing in particular",
-    "BEYOND": "the player wants something no villager could do: attack or kill someone, build, "
+    "AFFECTION": "the player asks her for affection or play, or gives it for her to return: a hug, a "
+                 "kiss, a dance, a song, a greeting, a playful shove, petting an animal, a gift",
+    "TALKING": "nothing is asked of her: the player is talking, asking questions, or telling what they "
+               "themselves are doing or will do",
+    "BEYOND": "the player asks her for something no villager could do: attack or kill someone, build, "
               "fly, travel to other worlds, or make things appear",
 }
 
 # Stage 2, per category.
 GROUPS = {
-    "FOOD": ("WORK", "food: cooking, eating, handing over food, sharing a meal"),
+    "FOOD": ("WORK", "food: cooking, handing the player food, or her eating, alone or with the player"),
     "GATHERING": ("WORK", "gathering: wood, fish, ore, crops, hunting"),
     "ITEMS": ("WORK", "items: fetching something from a chest, putting things away, giving, trading, "
                       "sorting"),
@@ -36,12 +37,12 @@ GROUPS = {
     "PROTECTION": ("COMPANY", "protection: guard a place, defend the player, keep watch, take shelter"),
     "TOUCH": ("AFFECTION", "touch: a hug, a kiss, holding hands, petting an animal"),
     "PLAY": ("AFFECTION", "play: dance, sing, wave, bow, a playful shove"),
-    "FEELINGS": ("AFFECTION", "feelings: how she feels, a gift"),
+    "GIFTS": ("AFFECTION", "gifts: she gives the player a gift"),
 }
 
 # Stage 3: which group each skill lives in. Built skills are marked in the mod, not here.
 GROUP_OF = {
-    "COOK": "FOOD", "GIVE_FOOD": "FOOD", "SHARE_MEAL": "FOOD", "EAT": "FOOD",
+    "COOK": "FOOD", "GIVE_FOOD": "FOOD", "EAT": "FOOD",
     "CHOP": "GATHERING", "FISH": "GATHERING", "PROSPECT": "GATHERING", "HARVEST": "GATHERING",
     "HUNT": "GATHERING",
     "FETCH_ITEM": "ITEMS", "STORE_ITEM": "ITEMS", "GIVE_ITEM": "ITEMS", "TRADE": "ITEMS",
@@ -55,7 +56,7 @@ GROUP_OF = {
     "TAKE_SHELTER": "PROTECTION",
     "HUG": "TOUCH", "KISS": "TOUCH", "HOLD_HANDS": "TOUCH", "PET_ANIMAL": "TOUCH",
     "DANCE": "PLAY", "SING": "PLAY", "WAVE": "PLAY", "BOW": "PLAY", "PUNCH_PLAYER": "PLAY",
-    "SHOW_MOOD": "FEELINGS", "GIVE_GIFT": "FEELINGS",
+    "GIVE_GIFT": "GIFTS",
 }
 
 NONE = "NONE"

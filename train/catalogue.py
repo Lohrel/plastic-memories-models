@@ -7,6 +7,7 @@ The phrasings come from roleplay.py, which builds them the way players write: a 
 reason, and the request somewhere among it. Scoring against real chat logs (data/play-eval.jsonl)
 is what showed the old bare-command seeds were the problem, so that is the number to watch.
 """
+import dialogues_actor
 import roleplay
 
 # How many phrasings each kind of skill is worth. Talk dominates because two thirds of what players
@@ -17,9 +18,12 @@ TALK = 500
 
 SKILLS = {
     "COOK": ("cook raw food at a furnace and bring the cooked meal to the player", roleplay.requests("COOK", PER_SKILL)),
-    "GIVE_FOOD": ("give the player food, fetching it from a nearby chest if they carry none", roleplay.requests("GIVE_FOOD", PER_SKILL)),
-    "SHARE_MEAL": ("sit down and eat a meal together with the player", roleplay.requests("SHARE_MEAL", PER_SKILL)),
-    "EAT": ("eat something herself", roleplay.requests("EAT", PER_SKILL)),
+    "GIVE_FOOD": ("give the player food for the player to eat, fetching it from a nearby chest if they carry none",
+                  roleplay.requests("GIVE_FOOD", PER_SKILL)),
+    # Sharing a meal is her eating with the player: one skill (2026-09-25 wording study).
+    "EAT": ("eat something herself, alone or together with the player",
+            roleplay.requests("EAT", PER_SKILL) + roleplay.requests("SHARE_MEAL", PER_SKILL)
+            + dialogues_actor.asked_lines("EAT")),
     "CHOP": ("cut down trees, gather wood or logs", roleplay.requests("CHOP", PER_SKILL)),
     "FISH": ("catch fish at a river or lake", roleplay.requests("FISH", PER_SKILL)),
     "PROSPECT": ("mine for ore, stone or coal", roleplay.requests("PROSPECT", PER_SKILL)),
@@ -52,8 +56,8 @@ SKILLS = {
     "DEFEND_ME": ("fight off whatever attacks the player", roleplay.requests("DEFEND_ME", PER_SKILL)),
     "KEEP_WATCH": ("keep watch while the player rests, and warn them of danger", roleplay.requests("KEEP_WATCH", PER_SKILL)),
     "TAKE_SHELTER": ("get indoors or somewhere safe", roleplay.requests("TAKE_SHELTER", PER_SKILL)),
-    "HUG": ("hug the player", roleplay.requests("HUG", PER_SKILL)),
-    "KISS": ("kiss the player", roleplay.requests("KISS", PER_SKILL)),
+    "HUG": ("hug the player, or hug them back", roleplay.requests("HUG", PER_SKILL)),
+    "KISS": ("kiss the player, or kiss them back", roleplay.requests("KISS", PER_SKILL)),
     "HOLD_HANDS": ("hold the player's hand", roleplay.requests("HOLD_HANDS", PER_SKILL)),
     "PET_ANIMAL": ("pet or stroke an animal, a dog, a cat", roleplay.requests("PET_ANIMAL", PER_SKILL)),
     "DANCE": ("dance, celebrate", roleplay.requests("DANCE", PER_SKILL)),
@@ -61,10 +65,17 @@ SKILLS = {
     "WAVE": ("wave or greet the player", roleplay.requests("WAVE", PER_SKILL)),
     "BOW": ("bow to the player, or curtsy", roleplay.requests("BOW", PER_SKILL)),
     "PUNCH_PLAYER": ("hit or punch the player who asked", roleplay.requests("PUNCH_PLAYER", PER_SKILL)),
-    "SHOW_MOOD": ("say plainly how they feel right now", roleplay.requests("SHOW_MOOD", PER_SKILL)),
     "GIVE_GIFT": ("give the player a gift, such as a flower", roleplay.requests("GIVE_GIFT", PER_SKILL)),
-    "NONE": ("no work is being asked for: greetings, small talk, questions, or the player describing their own actions", roleplay.talk(TALK)),
+    # "How are you?" is conversation: the reply answers it (SHOW_MOOD folded in, 2026-09-25).
+    "NONE": ("nothing is asked of her: greetings, small talk, questions, or the player telling what they "
+             "themselves are doing or will do",
+             roleplay.talk(TALK) + roleplay.requests("SHOW_MOOD", PER_SKILL) + dialogues_actor.own_lines()),
 }
+
+# Who acts (dialogues_actor.py): each activity asked of her, beside the player's own plans in NONE.
+for _skill in dialogues_actor.ACTIVITIES:
+    if _skill in SKILLS and _skill != "EAT":
+        SKILLS[_skill] = (SKILLS[_skill][0], SKILLS[_skill][1] + dialogues_actor.asked_lines(_skill))
 
 # Requests for what no villager could do. Not a skill: the category stage's way out (ADR 014).
 BEYOND = roleplay.beyond(PER_SKILL)

@@ -26,6 +26,7 @@ STAGE2 = (224, 128, 6)
 STAGE3 = (MAX_LEN, HEAD_MAX_LEN, 16)
 ROUTE = (352, 272, 16)
 NOTHING = {"NONE": SKILLS["NONE"][0]}
+FOLDED = {skill: into for skill, into in {"SHARE_MEAL": "EAT", "SHOW_MOOD": "NONE"}.items() if skill not in SKILLS}
 
 
 def probabilities(session, tokenizer, text, options, shape):
@@ -162,7 +163,8 @@ def main():
     tally = collections.defaultdict(lambda: [0, 0])
     wrong = []
     for row in rows:
-        expected = row["expected"]
+        # Skills folded into others since the play set was labelled (2026-09-25 wording study).
+        expected = FOLDED.get(row["expected"], row["expected"])
         category, group, answer = cascade.decide(row["text"])
         right = answer == expected or (expected == taxonomy.BEYOND and answer == "NONE")
         buckets = ["all", "player " + row.get("player", "lohrel"),
