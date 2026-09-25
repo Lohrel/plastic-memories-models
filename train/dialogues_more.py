@@ -834,6 +834,7 @@ MORE.update({
         "Could you protect the crops from the zombies?",
         "keep this place safe",
         "Guard the village, Jonah.",
+        "watch my stuff",
     ],
     "DEFEND_ME": [
         "*backs away* Help! It's coming at me!",
@@ -843,7 +844,6 @@ MORE.update({
         "Could you fight off the spiders?",
         "back me up",
         "Would you keep the zombies away from me?",
-        "yo help",
         "*draws sword* There are too many! Help me!",
         "defend me",
         "Hana, don't let the skeletons get me!",
@@ -855,7 +855,6 @@ MORE.update({
         "Would you watch my back in the nether?",
         "kill the zombies",
         "*shield up* Stay close and protect me.",
-        "help me",
         "Could you keep the wolves off me?",
         "fight for me",
         "Jonah, they're attacking! Help!",
@@ -882,7 +881,6 @@ MORE.update({
         "*yawns* Wake me if the raiders come.",
         "stay awake and watch",
         "Could you keep watch from the tower?",
-        "watch my stuff",
         "Keep watch, Jonah.",
     ],
     "TAKE_SHELTER": [
@@ -1284,6 +1282,8 @@ MORE_TALK = [
     "never mind lol",
     "wait",
     "clean up",
+    "yo help",
+    "help me",
 ]
 
 # A last handful of talk, to clear 30% more lines than the v11 run.

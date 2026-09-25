@@ -246,6 +246,30 @@ watching the sky together WATCH_SKY ("look at the stars with me"), a gesture of 
 and LOOK_THERE/FACE_PLAYER confusions of the held-out set come from wording and contrast, not from
 lines under the wrong label: none was found.
 
+## PROTECTION: GUARD, DEFEND_ME, KEEP_WATCH, TAKE_SHELTER (2026-09-25)
+
+Read: 688 lines. GUARD 172 (60 written), DEFEND_ME 172 (58), KEEP_WATCH 172 (60), TAKE_SHELTER 172
+(56). The play set has none of these skills.
+
+### Applied
+
+- A bare "help me" or "yo help" is nothing asked, as "me ajuda" was decided: any help, not a fight.
+  With danger named it stays DEFEND_ME ("zombies! help!", "Kagura, help me, they're attacking!").
+- Watching over a thing or a place is GUARD, not KEEP_WATCH (her staying alert and warning the
+  player while they rest): "watch my stuff", "Miriam, keep an eye on the door tonight".
+- Verified in the built catalogue.
+
+### Not applied, told to the user
+
+"Only when said in so many words" (rule 7) is not extended to DEFEND_ME, though fighting is
+dangerous: defending happens in emergencies, and "*screams* Creeper! Help!" has to work.
+
+### Fine
+
+Standing guard over a place is GUARD, fighting off what attacks the player DEFEND_ME ("back me up",
+"cover me", "watch my back"), keeping watch while the player rests KEEP_WATCH, getting indoors
+TAKE_SHELTER, gestures and scenes included.
+
 ## Generator fixes (step 4)
 
 Counted across the whole catalogue:

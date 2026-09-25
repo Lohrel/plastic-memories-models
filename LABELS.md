@@ -79,3 +79,5 @@ The option wording the models read is in PROMPTS.md.
 | let's head home together | FOLLOW | 2 (GO_HOME is on her own) |
 | clean up | NONE | 12 (a bath or tidying a chest: she asks) |
 | look | LOOK_THERE | 1 ("look!" at something; "look at me" is FACE_PLAYER) |
+| help me | NONE | 10 (any help; "zombies! help!" is DEFEND_ME) |
+| watch my stuff | GUARD | 1 (watching over a thing or a place) |

@@ -748,6 +748,7 @@ LOHREL = {
         "love, watch over the house for me",
         "can you stand guard at the entrance?",
         "guard this spot, don't let anyone in",
+        "Miriam, keep an eye on the door tonight",
     ],
     "DEFEND_ME": [
         "Nadia, protect me!",
@@ -787,7 +788,6 @@ LOHREL = {
         "Sora, watch the road for bandits",
         "Juliette, look out while I sleep",
         "Zlate, dude, keep watch",
-        "Miriam, keep an eye on the door tonight",
         "*Too tired* keep watch for me, please",
         "love, tell me if you hear anything",
         "keep watch while I chop wood",
