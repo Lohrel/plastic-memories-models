@@ -99,9 +99,11 @@ the 48-token cap. This version is 149 (the planned one is 153), every option und
 
 Moving HARVEST from GATHERING to FARM changes a group in the mod (SkillGroup) as well as here.
 
-## Open questions (labelling rules, step 2)
+## Decided with the user (2026-09-25)
 
-- **A hint about her** ("aren't you hungry?", "you look tired") is labelled EAT or SLEEP in places, while
-  a hint about the player ("I'm starving") is NONE. One rule for both?
-- **A suggestion** ("you should eat", "you should rest"): a request, as the planned data treats it?
-- **Killing monsters** ("kill that zombie!"): DEFEND_ME, not BEYOND (G4)?
+- A hint about a need ("I'm starving") asks nothing; her reply asks what the player wants, something
+  quick or cooking (a change to the mod's direction for "nothing asked", not to the models).
+- A suggestion ("you should eat") is a request.
+- Killing monsters is DEFEND_ME; only harming a person is beyond her.
+
+The full rules are in LABELS.md.
