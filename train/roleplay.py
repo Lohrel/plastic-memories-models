@@ -249,7 +249,7 @@ INDIRECT_MORE = {
              "*strums a lute* join in?"],
     "BOW": ["the king is here, show some respect and bow", "*gestures at the lord* a bow would be proper",
             "the audience is clapping, take a bow!"],
-    "GIVE_GIFT": ["it's my birthday today, you know...", "a flower from you would make my day",
+    "GIVE_GIFT": ["a flower from you would make my day",
                   "*holds out hand* no present for me?"],
 }
 INDIRECT_ANCHOR_PLACEHOLDER = None
@@ -602,6 +602,7 @@ TALK = [
     "leave it",
     "forget it",
     "never mind",
+    "it's my birthday today, you know...",
 ]
 
 

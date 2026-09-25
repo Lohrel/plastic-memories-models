@@ -306,6 +306,18 @@ Read: 552 lines of DANCE, SING, PUNCH_PLAYER, and WAVE's 172 and BOW's 172.
   one ("wave at the player"); the mod still says "wave or greet the player", so the contract test
   fails until the mod takes the v15 wording.
 
+## GIFTS: GIVE_GIFT (2026-09-25)
+
+Read: 172 lines (58 written).
+
+- "it's my birthday today, you know..." (a generator indirect line, with its wrappings) is a hint
+  with no ask (rule 9): nothing asked. "*My birthday* where's my present?", "It's our anniversary...
+  anything for me?" ask, and stay.
+- Flowers, left open from ITEMS, are consistent: what she already carries is GIVE_ITEM ("give me one
+  of your flowers", "one of those flowers you're carrying"), a present is GIVE_GIFT ("give me a
+  flower", "pick me a flower", "give me a flower from the garden"), as the descriptions say.
+- Fine: presents asked in every form, gestures included ("*holds out hand* gift?").
+
 ## Generator fixes (step 4)
 
 Counted across the whole catalogue:
