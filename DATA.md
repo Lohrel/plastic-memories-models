@@ -22,7 +22,8 @@ are in RESULTS.md; full reports per model in benchmarks/.
    For the skill model, most examples show exactly what the mod shows, the line's group and
    "nothing"; the rest show random others. A NONE line is shown beside the group it tempts
    (`mine_negatives.py`).
-4. **Split.** A fifth of the distinct English lines, with all their translations, is held out.
+4. **Split.** A fifth of the distinct lines is held out, per language: translations of a held-out
+   English line can sit in training (a leak, see the review below).
 5. **Stages.** `build_gate_data.py` and `build_route_data.py` relabel the pool for the gate (5
    categories) and the router (12 groups, talk, beyond her), repeating our own rows five times
    against MASSIVE's once.
@@ -63,6 +64,35 @@ Measured on the v14 pool (137,192 rows):
   only in hand-written lines; generated lines carry them from v15.
 - **Options had no word for who acts** (fixed with v15's wording, ADR 023): every request read "the
   player wants ...", and only the last stage's NONE covered the player's own doings.
+
+### Independent review of the planned changes (2026-09-25)
+
+Corrections to the audit above, and what else it found. Nothing below is fixed yet.
+
+- **Play's misses are mostly requests read as nothing, not talk read as requests.** Of the shipped
+  models' 9 misses on the play set, 6 are requests taken for talk (3 at the gate, 3 by the router's
+  second opinion) and 2 talk taken for requests. The planned talk weighting (gate and router talk from
+  11% to 18%) and talk hard negatives all push towards "nothing": the wrong way for the main error. The
+  play set's own talk share (~47%) cannot be reached by repetition (our 1,129 talk lines would need
+  ×28); generating more talk is the tool, if wanted.
+- **Most mined hard negatives are noise.** Only 25% of talk lines have a tempting group above 1% for
+  the router; the rest are near-zero argmaxes, which the plan would repeat in every variant, losing
+  variety. A floor (≥ 5%) and a mix with random groups are needed.
+- **Asterisk narration translates badly.** Lines with asterisks lose most of their content in
+  translation 12.6% of the time (plain lines 2.3%); Japanese turns asterisks into ♪; 1,055 translated
+  rows collide with another label's text ("ich habe nicht geschlafen." under 6 skills). Narration
+  should be translated in pieces and bad translations dropped.
+- **The split leaks across languages.** It holds out by text in each language separately: every
+  held-out English line has a translation in training. The held-out scores (0.936, 0.975) are
+  inflated, and step 4 above was wrong.
+- **Two play lines marked unseen are in the training data** (from before this branch): "My favorite
+  color is black" and "Evangelia, what is this village called?".
+- **Six of the generated scenes copy play lines' own scenes** ("*Days later*", "*Back at home*", ...).
+- **EAT has twice the lines of the skills it is confused with** (374, from the SHARE_MEAL fold).
+- **Label nits:** "stop following me" (STOP) vs "don't follow me" (WAIT); "give me one of your flowers"
+  (GIVE_ITEM) vs "give me a flower" (GIFT); generated contradictions ("come with me, i'll wait here").
+- **Adding scenes shifted the random stream,** so every generated line changed: one version could not
+  tell which change did what.
 
 Ideas not taken yet: hard negatives mined for requests too (the router's runner-up group); a
 bi-encoder (options embedded once, as CLM does) to fold three models into one, which may lose fine
