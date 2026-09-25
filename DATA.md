@@ -48,19 +48,19 @@ Measured on the v14 pool (137,192 rows):
   English lines × 8 languages. English lines average 7.8 words, as the play set does.
 - **Talk underweighted at the first two stages.** Our own requests were repeated five times, our own
   talk once: the gate's pool was 89% requests (WORK 159,040, COMPANY 109,040, AFFECTION 72,240) and
-  11% talk (42,832), where play is half talk. The router's pool the same. Fixed in v16.
+  11% talk (42,832), where play is half talk. The router's pool the same. To be fixed in v15.
 - **Hard negatives missing for talk.** A NONE line shown with a group was shown with a random one, so
   "I'll wash up in the river" met BATH about one time in twelve. The model rarely had to refuse the
-  skill a line looks like, which is the mistake play showed. Fixed in v16 (mined).
-- **Only half the skill examples looked like the mod's options.** Raised to 70% in v16.
+  skill a line looks like, which is the mistake play showed. To be fixed in v15 (mined).
+- **Only half the skill examples looked like the mod's options.** To be raised to 70% in v15.
 - **No sentence under two labels**; the near-identical pairs across labels are minimal pairs, which
   help. The confusions are in what the options mean, not in contradictory data.
 - **Held-out confusions (v14):** skills within the right group 0.936, router 0.975. Most confused:
   FOLLOW/WAIT/STOP, SIT → SLEEP, LOOK_THERE ↔ FACE_PLAYER, GIVE_FOOD → EAT, hugs, kisses and
-  sharing read as nothing. Contrast pairs for each in v16.
+  sharing read as nothing. Contrast pairs for each planned for v15.
 - **Generated reasons are few and generic** (14, used for every skill: "take a seat, look at the state
   of me"). Harmless: they teach that a reason says nothing. The player's own asterisk scenes were
-  only in hand-written lines; generated lines carry them from v16.
+  only in hand-written lines; generated lines carry them from v15.
 - **Options had no word for who acts** (fixed with v15's wording, ADR 023): every request read "the
   player wants ...", and only the last stage's NONE covered the player's own doings.
 
@@ -75,8 +75,7 @@ distinctions; more phrasings per language for German and Russian.
 | v12 | +30% hand-written lines (dialogues_more.py) | 0.938 on 146 lines |
 | v13 | +10 CHOP "cut it down", +10 FOLLOW home | not shipped: the skills model lost two of Zeh's lines |
 | v14 | +20 lines per skill in the user's style, 39 talk contrasts (dialogues_lohrel.py) | 0.950 on 179 (was 0.911); shipped with the old gate |
-| v15 | who-acts wording; actor pairs (dialogues_actor.py); SHOW_MOOD folded into NONE, SHARE_MEAL into EAT | see RESULTS.md; its pool still had one talk line close to the bath play line |
-| v16 | talk weighted like requests; mined hard negatives; 70% mod-shaped; contrast pairs (dialogues_contrast.py); scenes; gift wording | see RESULTS.md |
+| v15 | planned, not trained: who-acts wording; actor pairs (dialogues_actor.py); SHOW_MOOD folded into NONE, SHARE_MEAL into EAT; talk weighted like requests; mined hard negatives; 70% mod-shaped; contrast pairs (dialogues_contrast.py); scenes; gift wording. Under review line by line before any training (a first run was stopped unfinished). | |
 
 ## Measuring a model
 
