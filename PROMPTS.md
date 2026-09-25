@@ -7,18 +7,23 @@ shipped v14 wording. Nothing here is trained yet: changes are proposed for appro
 
 ## Token budget
 
-Each stage packs its question and options into a fixed head: every option is cut at 48 tokens, and if
-all of them overrun the head, every one is cut to an equal share. Measured with mmBERT's tokenizer:
+Each stage packs its question and options into a fixed head. An option is rendered "NAME:
+description" with one marker token before it, and cut at 48 tokens; the options together get the
+head less 16 tokens, and past that every one is cut to an equal share, silently. `test_budget.py`
+measures this the way Laya's `build_sequence` does and fails when a stage overflows.
 
-| stage | head | shipped | planned | margin (planned) |
-| --- | --- | --- | --- | --- |
-| gate, 5 options | 176 | 134 | 153 | 23 (the question needs ~10; room for ~7 more) |
-| router, 14 options | 272 | 208 | 224 | 48 |
-| skills, one group + nothing (worst: GOING) | 220 | 74 | 78 | 142 |
-| skills, two groups + nothing (worst: FOOD+GOING) | 220 | 120 | 125 | 95 |
+| stage | head | room for options | shipped (v14) | v15 as approved first | v15 now |
+| --- | --- | --- | --- | --- | --- |
+| gate, 5 options | 176 | 160 | 146 | 161: over (the gate is retired, ADR 024) | not trained |
+| router, 14 options | 272 | 256 | 243 | **274: over**, every option cut to 18 tokens | 244 |
+| skills, worst two groups + nothing | 220 | 204 | | 168 | 168 |
 
-Nothing is cut today. The gate is the tight one: any wording added there must stay within about 7
-tokens.
+**Correction (2026-09-25).** The first version of this table counted the descriptions alone, without
+the option names and markers, and put the approved router wording at 224 of 272. It was 274 of 256:
+trained on, the router would have seen "TALKING: nothing is asked of her: chatting, greetings,
+questions about her" and lost the rest, the who-acts part. Found when a wording change was measured
+again; nothing had been trained on it. The router wording was then shortened, with the user's
+approval: a group's description no longer repeats its name, which is shown before it.
 
 ## Stage 1, the gate
 
@@ -73,6 +78,8 @@ carrying".
 
 ## Proposed wording
 
+*Superseded in part: see "The wording now" below, and the budget correction above.*
+
 For approval. The gate's wording is written to its budget: a first draft that simply added the fixes
 came to 172 of 176 tokens, which would have cut every gate option to 32 tokens, and AFFECTION alone hit
 the 48-token cap. This version is 149 (the planned one is 153), every option under 48.
@@ -98,6 +105,30 @@ the 48-token cap. This version is 149 (the planned one is 153), every option und
 | NONE | nothing is asked of her: greetings, small talk, questions about her or the world, hints, or the player telling what they themselves are doing or will do |
 
 Moving HARVEST from GATHERING to FARM changes a group in the mod (SkillGroup) as well as here.
+
+## The wording now (2026-09-25, after the data review)
+
+Approved by the user in two changes. Chopping, mining and hunting start only when said (LABELS.md rule
+7), so the wording no longer invites "get me some wood" as chopping; and the router's wording was cut
+to fit its budget (see the correction above). Group descriptions no longer repeat the group's name.
+
+| where | now |
+| --- | --- |
+| CHOP | cut down trees for their wood |
+| FOOD | cooking, handing the player food, or her eating, alone or with the player |
+| GATHERING | chopping trees, fishing, mining, hunting |
+| ITEMS | fetching from storage, putting things away, handing over what she carries, trading, sorting |
+| CRAFTING | making, smelting or repairing an item |
+| FARM | crops and animals: harvesting, planting, feeding, breeding, shearing or milking |
+| GOING | follow, wait, stop what she is doing, lead the way, go home on her own |
+| ATTENTION | look at the player, or at something they point out |
+| RESTING | sit, sleep, bathe, watch the sky |
+| PROTECTION | guard a place, defend the player, keep watch, take shelter |
+| TOUCH | a hug, a kiss, holding hands, petting an animal |
+| PLAY | dance, sing, a playful shove (waving and bowing come from her reply, ADR 024) |
+| GIFTS | she gives the player a gift |
+| TALKING | nothing is asked of her: chat, greetings, hints, questions about her or the world, or the player's own doings and plans |
+| BEYOND | unchanged |
 
 ## Decided with the user (2026-09-25)
 

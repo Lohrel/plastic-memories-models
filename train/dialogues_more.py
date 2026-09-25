@@ -53,6 +53,7 @@ MORE = {
         "*sits heavily* Anything in the pantry you could bring me, Jonah?",
         "i need food for the trip, got some?",
         "Could you get me a cooked chicken from the barrel?",
+     "go get pork", "get me rabbit meat", "bring back meat",
     ],
     "SHARE_MEAL": [
         "*pulls out a chair* Join me? There's plenty of stew.",
@@ -106,29 +107,16 @@ MORE = {
     ],
     # Work, gathering
     "CHOP": [
-        "*kicks the empty log rack* We're out. Would you take care of that?",
         "cut some spruce pls",
-        "Pim, the new barn needs timber. Could you head into the woods?",
         "chop chop lol, need logs",
-        "Our fire's down to embers and the woodpile is gone...",
         "fell that big oak",
-        "Would you gather some birch wood for the new bed frames?",
-        "go get wood",
-        "*hands over the axe* The forest is right there, if you don't mind.",
-        "need like a stack of logs",
         "Hana, would you cut some firewood before the snow comes?",
         "chop down those trees by the river",
-        "I'm building a boat, could you bring me some logs?",
         "yo axe time",
-        "*shivers* A fire would be lovely... if only we had wood.",
         "go cut trees for the house",
         "Could you clear those trees blocking the path and keep the wood?",
-        "wood pls",
-        "We need dark oak for the door, would you find some?",
-        "get jungle wood from the edge of the forest",
         "*points at the grove* Those birches, would you chop a few?",
         "chop wood for the forge",
-        "The furnace needs fuel. Some logs would help, Jonah.",
         "*knocks on the bark* Oak's good. Fell it for me?",
         "*pats the trunk* this one. cut it down",
         "Found a good birch, would you cut it down for me?",
@@ -165,26 +153,20 @@ MORE = {
         "The market wants cod. Would you catch a few?",
     ],
     "PROSPECT": [
-        "*holds up an empty ingot* We need more iron. The cave?",
         "go mining",
         "Pim, would you dig for coal? The forge is cold.",
         "mine diamonds lol",
         "The mountain has copper veins, could you mine some?",
-        "get stone for the wall",
         "Could you mine some lapis for the enchanting table?",
         "yo dig for ore",
-        "*hands over a torch* The mine is dark, but there's gold down there.",
         "need iron, go dig",
-        "Hana, would you bring up some coal from the tunnels?",
         "mine that iron vein",
         "I need emeralds from the mountain, think you could mine them?",
         "dig dig",
-        "*sketches a map* The ore is here, would you go get it?",
         "mine quartz pls",
         "Would you go down and mine obsidian? Be careful.",
         "dig out some cobblestone",
         "*the pickaxe is sharp* Time to mine, Jonah, if you would.",
-        "get redstone",
         "Could you mine some deepslate for the floor?",
         "go mine gold",
         "We're low on coal for the winter, would you mine some?",
@@ -217,27 +199,19 @@ MORE = {
     "HUNT": [
         "*checks the empty larder* No meat. Would you go hunting?",
         "go hunt",
-        "Pim, the deer are back in the meadow. Supper?",
         "hunt pigs",
         "Could you hunt some rabbits for the stew?",
-        "bring back meat",
         "Would you take the bow and hunt something?",
         "yo hunt chickens",
-        "*sharpens the knife* The forest is full of game.",
         "hunt a cow",
         "Hana, would you hunt for our dinner?",
         "need meat, go hunt",
         "The wolves took our sheep, could you hunt some more meat?",
         "hunting time",
-        "*points at the hill* Boar tracks. Think you could get one?",
-        "go get pork",
         "Would you hunt a few chickens before dark?",
         "hunt something for the feast",
-        "*hands over arrows* Bring back something good.",
-        "get me rabbit meat",
         "Could you hunt a deer for the winter stores?",
         "we need beef, hunt",
-        "The larder is bare, Jonah. The woods await.",
     ],
     # Work, items
     "FETCH_ITEM": [
@@ -264,6 +238,7 @@ MORE = {
         "Could you get the diamonds from storage?",
         "grab me some wool from the chest",
         "The lead is in the barn chest, Jonah, would you fetch it?",
+     "get stone for the wall", "get redstone", "Hana, would you bring up some coal from the tunnels?", "*sketches a map* The ore is here, would you go get it?", "*holds up an empty ingot* We need more iron. The cave?", "wood pls", "need like a stack of logs", "go get wood", "get jungle wood from the edge of the forest", "Would you gather some birch wood for the new bed frames?", "We need dark oak for the door, would you find some?", "The furnace needs fuel. Some logs would help, Jonah.", "Pim, the new barn needs timber. Could you head into the woods?", "I'm building a boat, could you bring me some logs?", "*kicks the empty log rack* We're out. Would you take care of that?",
     ],
     "STORE_ITEM": [
         "*unloads the cart* All of this goes to storage, please.",
@@ -1232,6 +1207,12 @@ MORE_BEYOND = [
 
 # Talk, second batch: small talk, narration, and request words used in passing.
 MORE_TALK = [
+    # Handing her a tool, or asking for animals, is not asking her to chop, mine or hunt
+    # (LABELS.md rule 7).
+    "*hands over a torch* The mine is dark, but there's gold down there.",
+    # Handing her a tool, or asking for animals, is not asking her to chop, mine or hunt
+    # (LABELS.md rule 7).
+    "*hands over the axe* The forest is right there, if you don't mind.",
     # A hint, not a request (LABELS.md rule 9), moved from a skill in the 2026-09-25 review.
     "*collapses on the bench* I'd kill for an apple right now.",
     # A hint, not a request (LABELS.md rule 9), moved from a skill in the 2026-09-25 review.
@@ -1283,6 +1264,13 @@ MORE_TALK = [
     "*looks at the sky* Looks like rain.", "Do you sing?",
     "i ate too much cake", "Everyone was dancing at the wedding.", "that castle looks old",
     "*sits by the window* I love the sound of rain.", "Have you been to the city?",
+    "The larder is bare, Jonah. The woods await.",
+    "Pim, the deer are back in the meadow. Supper?",
+    "*sharpens the knife* The forest is full of game.",
+    "*points at the hill* Boar tracks. Think you could get one?",
+    "*hands over arrows* Bring back something good.",
+    "Our fire's down to embers and the woodpile is gone...",
+    "*shivers* A fire would be lovely... if only we had wood.",
 ]
 
 # A last handful of talk, to clear 30% more lines than the v11 run.

@@ -26,7 +26,7 @@ SKILLS = {
     "EAT": ("eat something herself, alone or together with the player",
             roleplay.requests("EAT", PER_SKILL // 3) + roleplay.requests("SHARE_MEAL", PER_SKILL // 3)
             + dialogues_actor.asked_lines("EAT")),
-    "CHOP": ("cut down trees, gather wood or logs", roleplay.requests("CHOP", PER_SKILL)),
+    "CHOP": ("cut down trees for their wood", roleplay.requests("CHOP", PER_SKILL)),
     "FISH": ("catch fish at a river or lake", roleplay.requests("FISH", PER_SKILL)),
     "PROSPECT": ("mine for ore, stone or coal", roleplay.requests("PROSPECT", PER_SKILL)),
     "HARVEST": ("harvest ripe crops, such as wheat or carrots", roleplay.requests("HARVEST", PER_SKILL)),

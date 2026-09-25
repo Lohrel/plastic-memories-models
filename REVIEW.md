@@ -57,6 +57,68 @@ The rest reads right: requests in every form (orders, questions, wishes, "you kn
 together is the skill (rule 2), suggestions are requests (rule 3, "you should eat"), GIVE_FOOD's
 food is for the player and EAT's for her, and "*hands her a plate* this one's yours, eat up" is EAT.
 
+## GATHERING: CHOP, FISH, PROSPECT, HUNT (2026-09-25)
+
+Read: 769 lines. CHOP 199 (96 written), FISH 190 (88), PROSPECT 190 (82), HUNT 190 (80).
+
+### Decided with the user
+
+- **Chopping, mining and hunting start only when asked in so many words** (LABELS.md rule 7): they
+  can be dangerous, so no reading between the lines. What else asks for a material is FETCH_ITEM (she
+  looks in storage), for food GIVE_FOOD (she looks in the kitchen); pointing at game or a tree asks
+  nothing. When storage has none, the player asks her to chop or mine.
+- **No trading for now.** "quanto custa isso" (how much is this?) is nothing asked.
+- **"me ajuda" (help me)** is nothing asked: any help, not a fight.
+
+### Applied
+
+- 65 lines relabelled, each by hand: 40 to FETCH_ITEM ("get me some logs", "wood pls", "go get wood
+  from the forest", "get redstone", "pega umas madeiras ai"), 6 to GIVE_FOOD ("bring back meat", "go
+  get pork", "get me some mutton from the sheep"), 19 to nothing asked (the three hints; "the forest
+  is full of game"; "*hands over the axe* The forest is right there"; "there are deer in the woods,
+  bring one back?"; "go get a cow for dinner", an animal with no hunting said). Generator cores moved
+  with them, so their wrappings follow.
+- **A bug in the first move, caught by the independent review:** ten lines were added to roleplay.py
+  as repeated `"FETCH_ITEM":` keys in dicts that already had one; Python keeps only the last, and a
+  later `.update()` replaced it, so the ten were silently dropped. My check had compared the source
+  text, not what the code builds. Fixed: the ten are in the existing lists, every data file is
+  scanned for duplicate keys (none), and all 65 lines were looked up in the built catalogue under
+  their planned labels.
+- CHOP had 3 direct cores left, HUNT 4: direct ones added ("fell that tree", "cut some logs for me",
+  "chop down the oak by the house", "hunt some rabbits", "kill a pig for meat"), none close to a play
+  line. Every CHOP, PROSPECT and HUNT line, English and Portuguese, now says chop/cut/fell,
+  mine/dig or hunt/kill.
+- The who-acts activity "gather some logs" (CHOP) is now "cut some logs".
+- "is anything biting today" is a question (rule 10): talk, no longer FISH. "see if anything is
+  biting" asks her to try, and stays FISH.
+- The play set follows the rule: "now I need some wood, can you get it for me?" (Zeh) is FETCH_ITEM,
+  was CHOP; "here I found a tree" (Zeh) is nothing asked and scored, was an arguable CHOP.
+
+Sizes now (English): CHOP 181, PROSPECT 182, HUNT 179, FISH 190, FETCH_ITEM 198, GIVE_FOOD 180.
+
+### The wording follows the rule (approved)
+
+CHOP read "cut down trees, gather wood or logs" and GATHERING "gathering: wood, fish, ore, hunting":
+both invited "get me some wood". Now CHOP "cut down trees for their wood", GATHERING "chopping trees,
+fishing, mining, hunting". Measuring this found the router's approved wording over its token budget
+(PROMPTS.md, correction); the router wording was shortened with the user's approval, and
+`test_budget.py` now fails on any overflow.
+
+TRADE stays a recognised skill that is not built: asked to trade, she says she cannot for now.
+
+Left for the ITEMS review: FETCH_ITEM reads "from a chest or storage" and GIVE_FOOD "fetched from a
+nearby chest", while their lines now include "go get wood from the forest" and "get us meat from the
+forest"; the wording should say what she does (looks in storage, in the kitchen) without narrowing
+what the player may say.
+
+Left for the PLAY review: WAVE and BOW are still skills of PLAY in the data, while PLAY's wording no
+longer names them (they come from her reply, ADR 024); their lines are relabelled there.
+
+### Fine
+
+The rest reads right: requests in every form, together is the skill, suggestions are requests, and
+the players' own terse lines ("yo axe time", "dig dig", "hunting time").
+
 ## Generator fixes (step 4)
 
 Counted across the whole catalogue:

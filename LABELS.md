@@ -19,8 +19,17 @@ The option wording the models read is in PROMPTS.md.
 6. **One line, two asks: the one she would do now.** "Wait here, I'll get us something" is WAIT (the
    rest is his own plan). "Come here for a hug" is HUG (coming over is part of the hug).
 
-7. **Food asked for is GIVE_FOOD, wherever it is.** "Get me the golden carrot from the chest" is
-   GIVE_FOOD, not FETCH_ITEM: she brings it for the player to eat. *(Review, 2026-09-25.)*
+7. **Things asked for are fetched; chopping, mining and hunting only when said.** Food asked for is
+   GIVE_FOOD, wherever it is ("get me the golden carrot from the chest", "get me rabbit meat"): she
+   looks in the kitchen. Materials asked for are FETCH_ITEM, wherever they are ("get me some logs",
+   "go get wood from the forest", "get redstone"): she looks in storage. CHOP, PROSPECT and HUNT, which
+   can be dangerous, start only when asked in so many words: chop, cut, fell, "take the axe"; mine,
+   dig, "go down the mine"; hunt, kill an animal. Pointing at game or a tree, or handing her a tool, is
+   not asking ("the forest is full of game", "*hands you a pickaxe* the mine awaits"): nothing asked.
+   Meat named is food ("get me some mutton", GIVE_FOOD); an animal or game named without "hunt" is
+   not ("there are deer in the woods, bring one back?", "go get a cow for dinner"): nothing asked.
+   When storage has none, the player can ask her to chop or mine.
+   *(Decided by the user, review of 2026-09-25.)*
 
 ## Nothing asked of her: NONE
 
@@ -59,3 +68,8 @@ The option wording the models read is in PROMPTS.md.
 | hello Nadia! | NONE | 12 (WAVE is a wave asked for: "wave at me") |
 | is there anything to eat around here? | NONE | 10 (she answers from what her kitchen holds) |
 | get me the golden carrot from the chest | GIVE_FOOD | 7 |
+| now I need some wood, can you get it for me? | FETCH_ITEM | 7 (asks for wood; chopping is not said) |
+| here I found a tree | NONE | 7, 12 (pointing at a tree is not asking) |
+| the forest is full of game | NONE | 7 |
+| quanto custa isso (how much is this?) | NONE | 10 (no trading for now) |
+| me ajuda (help me) | NONE | 10 (any help; DEFEND_ME needs a fight) |

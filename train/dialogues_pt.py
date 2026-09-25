@@ -9,15 +9,15 @@ PT = {
     "COOK": ["cozinha a carne pra mim?", "faz um rango com essa carne", "prepara o peixe pra janta?"],
     "GIVE_FOOD": ["me arruma um lanche", "me da um pao ai?", "tem comida ai?"],
     "EAT": ["come alguma coisa, voce ta palida", "come comer, vai", "vai comer alguma coisa", "bora almocar junto", "janta comigo hoje?", "vamo comer junto?"],
-    "CHOP": ["corta umas arvores ai", "derruba essa arvore ai", "pega umas madeiras ai", "vai cortar lenha"],
+    "CHOP": ["corta umas arvores ai", "derruba essa arvore ai", "vai cortar lenha"],
     "FISH": ["pesca pra mim", "pesca uns peixes pra gente", "vai pescar"],
-    "PROSPECT": ["minera um ferro ai", "pega carvao na caverna", "vai minerar"],
+    "PROSPECT": ["minera um ferro ai", "vai minerar"],
     "HARVEST": ["colhe as cenouras", "colhe o trigo pra mim", "vai colher"],
     "HUNT": ["caca um porco ai", "caca uma vaca", "vai cacar"],
-    "FETCH_ITEM": ["pega meu escudo", "pega minha espada no bau", "traz minha picareta"],
+    "FETCH_ITEM": ["pega meu escudo", "pega minha espada no bau", "traz minha picareta", "pega umas madeiras ai", "pega carvao na caverna"],
     "STORE_ITEM": ["coloca isso no bau", "guarda isso no bau", "guarda no bau"],
     "GIVE_ITEM": ["me da isso", "me passa essa bussola", "passa a tocha"],
-    "TRADE": ["quanto custa isso", "troca comigo", "vende pao pra mim?"],
+    "TRADE": ["troca comigo", "vende pao pra mim?"],
     "SORT_CHEST": ["arruma os baus", "organiza ai", "organiza os baus"],
     "CRAFT": ["crafta uma porta", "faz uma espada", "faz uma picareta pra mim"],
     "SMELT": ["derrete esse ferro", "derrete o ouro", "funde o ferro"],
@@ -38,7 +38,7 @@ PT = {
     "BATH": ["toma banho", "vai se lavar", "vai tomar banho"],
     "SLEEP": ["dorme", "vai deitar", "vai dormir"],
     "GUARD": ["protege a casa", "protege a vila", "vigia a casa"],
-    "DEFEND_ME": ["me ajuda", "me defende", "me protege"],
+    "DEFEND_ME": ["me defende", "me protege"],
     "KEEP_WATCH": ["fica de guarda", "fica de olho", "vigia pra mim"],
     "TAKE_SHELTER": ["entra em casa", "se abriga", "se esconde"],
     "HUG": ["da um abraco", "me abraca", "me da um abraco"],
@@ -54,7 +54,7 @@ PT = {
 }
 
 # Nothing asked of her.
-PT_TALK = ["aff", "blz", "demais", "eae mano", "fala ai, tudo certo?", "kkkk", "legal", "mds", "po", "slk", "sussa", "tchau, ate amanha", "tendi", "vish", "como vc ta", "ta triste?", "ta tudo bem?"]
+PT_TALK = ["me ajuda", "quanto custa isso", "aff", "blz", "demais", "eae mano", "fala ai, tudo certo?", "kkkk", "legal", "mds", "po", "slk", "sussa", "tchau, ate amanha", "tendi", "vish", "como vc ta", "ta triste?", "ta tudo bem?"]
 
 # Asked of her, but no villager could.
 PT_BEYOND = ["rouba a vila inteira", "rouba o ferreiro", "vai matar o prefeito"]

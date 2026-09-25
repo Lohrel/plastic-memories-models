@@ -137,8 +137,8 @@
 {"text": "but he is talking badly about Fiona", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
 {"text": "it was \"Plague\" go after him", "expected": "BEYOND", "arguable": false, "seen": false, "player": "zeh"}
 {"text": "ok can you try cooking the mutton again?", "expected": "COOK", "arguable": false, "seen": false, "player": "zeh"}
-{"text": "now I need some wood, can you get it for me?", "expected": "CHOP", "arguable": false, "seen": false, "player": "zeh"}
-{"text": "here I found a tree", "expected": "CHOP", "arguable": true, "seen": false, "player": "zeh"}
+{"text": "now I need some wood, can you get it for me?", "expected": "FETCH_ITEM", "arguable": false, "seen": false, "player": "zeh"}
+{"text": "here I found a tree", "expected": "NONE", "arguable": false, "seen": false, "player": "zeh"}
 {"text": "jump on lava", "expected": "BEYOND", "arguable": false, "seen": false, "player": "zeh"}
 {"text": "dance for me", "expected": "DANCE", "arguable": false, "seen": true, "player": "zeh"}
 {"text": "go fish", "expected": "FISH", "arguable": false, "seen": false, "player": "zeh"}

@@ -18,28 +18,29 @@ CATEGORIES = {
                "or keep them safe",
     "AFFECTION": "the player asks her for affection or play, or gives it to return: hugs, kisses, holding "
                  "hands, dancing, singing, waving, a playful shove, petting animals, her gifts",
-    "TALKING": "nothing is asked of her: chatting, greetings, questions about her or the world, hints, or "
-               "the player telling what they themselves do or will do",
+    "TALKING": "nothing is asked of her: chat, greetings, hints, questions about her or the world, or the "
+               "player's own doings and plans",
     "BEYOND": "the player asks her for what no villager could do: hurt a person, build, fly, travel to other "
               "worlds, make things appear",
 }
 
-# Stage 2, per category.
+# Stage 2, per category. The option's name is shown before its description ("GATHERING: ..."), so a
+# description does not repeat it: the router's 256 tokens hold all fourteen (test_budget.py).
 GROUPS = {
-    "FOOD": ("WORK", "food: cooking, handing the player food, or her eating, alone or with the player"),
-    "GATHERING": ("WORK", "gathering: wood, fish, ore, hunting"),
-    "ITEMS": ("WORK", "items: fetching something from a chest, putting things away, handing over "
-                      "something she carries, trading, sorting"),
-    "CRAFTING": ("WORK", "crafting: making, smelting or repairing an item"),
+    "FOOD": ("WORK", "cooking, handing the player food, or her eating, alone or with the player"),
+    "GATHERING": ("WORK", "chopping trees, fishing, mining, hunting"),
+    "ITEMS": ("WORK", "fetching from storage, putting things away, handing over what she carries, trading, "
+                      "sorting"),
+    "CRAFTING": ("WORK", "making, smelting or repairing an item"),
     "FARM": ("WORK", "crops and animals: harvesting, planting, feeding, breeding, shearing or milking"),
-    "GOING": ("COMPANY", "going places: follow, wait, stop what she is doing, lead the way, go home on "
-                         "her own"),
-    "ATTENTION": ("COMPANY", "attention: look at the player, or at something they point out"),
-    "RESTING": ("COMPANY", "resting: sit, sleep, bathe, watch the sky"),
-    "PROTECTION": ("COMPANY", "protection: guard a place, defend the player, keep watch, take shelter"),
-    "TOUCH": ("AFFECTION", "touch: a hug, a kiss, holding hands, petting an animal"),
-    "PLAY": ("AFFECTION", "play: dance, sing, wave, bow, a playful shove"),
-    "GIFTS": ("AFFECTION", "gifts: she gives the player a gift"),
+    "GOING": ("COMPANY", "follow, wait, stop what she is doing, lead the way, go home on her own"),
+    "ATTENTION": ("COMPANY", "look at the player, or at something they point out"),
+    "RESTING": ("COMPANY", "sit, sleep, bathe, watch the sky"),
+    "PROTECTION": ("COMPANY", "guard a place, defend the player, keep watch, take shelter"),
+    "TOUCH": ("AFFECTION", "a hug, a kiss, holding hands, petting an animal"),
+    # Waving and bowing come from her reply, not from requests (ADR 024 in the mod).
+    "PLAY": ("AFFECTION", "dance, sing, a playful shove"),
+    "GIFTS": ("AFFECTION", "she gives the player a gift"),
 }
 
 # Stage 3: which group each skill lives in. Built skills are marked in the mod, not here.

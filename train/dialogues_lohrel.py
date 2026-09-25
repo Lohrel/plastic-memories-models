@@ -62,6 +62,7 @@ LOHREL = {
         "Miriam, can you give me an apple? just one",
         "any chance you have something for me to eat?",
         "Nadia, bring me food from the kitchen, please",
+        "Sora, get us meat from the forest?",
     ],
     "SHARE_MEAL": [
         "Nadia, let's have dinner together?",
@@ -112,19 +113,15 @@ LOHREL = {
     "CHOP": [
         "Nadia, the nights are getting cold, cut us some wood?",
         "*Next morning* we're out of logs, can you cut some trees?",
-        "Hilary, would you mind gathering some wood? the fireplace is empty",
         "dude, cut down that oak for me?",
         "love, we need planks for the new room, can you chop some logs?",
         "that birch, fell it for me please",
-        "Kagura, would you fetch firewood from the grove?",
         "*The house is cold* can you cut some wood, please?",
         "Evangelia, fell a couple of trees for the fence?",
         "we need logs for the boat, can you chop some?",
-        "Maret, go get wood from the forest?",
         "my friend, would you cut this spruce down for me?",
         "Sora, I need some wood for the forge, can you chop?",
         "*Points at the grove* those trees, cut a few please",
-        "can you gather some logs before it rains?",
         "Juliette, chop wood for the fireplace, will you?",
         "Zlate, dude, go chop some trees, I'll pay you in bread",
         "Miriam, cut down the tree blocking the path and keep the wood",
@@ -162,7 +159,6 @@ LOHREL = {
         "we need coal for winter, can you mine some?",
         "Kagura, would you mind digging for gold in the river cave?",
         "*Deep in the mine* mine that vein for me?",
-        "Evangelia, go get some cobblestone from the quarry?",
         "can you mine some iron ore? my pickaxe broke",
         "Maret, dig out some stone for the tower",
         "my friend, mine diamonds with me tonight?",
@@ -172,7 +168,6 @@ LOHREL = {
         "Miriam, dig through the hill for iron?",
         "*The forge is empty* could you mine us some ore?",
         "love, mine a few stacks of stone, please",
-        "would you go to the mines and bring back coal?",
         "hey, dig for ore while I build the rails",
     ],
     "HARVEST": [
@@ -203,14 +198,12 @@ LOHREL = {
         "Hilary, we need meat, would you go hunting?",
         "dude, let's go hunt some boar",
         "love, could you hunt something for dinner?",
-        "Kagura, bring back some game from the forest?",
         "we're out of meat, can you hunt a pig or two?",
         "*Winter* hunt some meat before the snow gets deeper?",
         "Evangelia, go hunting with your bow?",
         "can you hunt chickens for the stew?",
         "Maret, hunt some rabbits in the meadow",
         "my friend, go hunting with me tomorrow?",
-        "Sora, get us meat from the forest?",
         "Juliette, would you hunt a deer for the feast?",
         "Zlate, dude, hunt some cows for leather",
         "Miriam, hunt something, we're hungry",
@@ -241,6 +234,7 @@ LOHREL = {
         "love, go get the bread from the kitchen chest?",
         "can you bring the potions from the chest by the bed?",
         "hey, fetch my shield, it's in the big chest",
+     "would you go to the mines and bring back coal?", "Evangelia, go get some cobblestone from the quarry?", "can you gather some logs before it rains?", "Maret, go get wood from the forest?", "Kagura, would you fetch firewood from the grove?", "Hilary, would you mind gathering some wood? the fireplace is empty",
     ],
     "STORE_ITEM": [
         "Nadia, put these logs in the chest, please",
@@ -1071,6 +1065,9 @@ LOHREL = {
 
 # Nothing asked: his own plans, what he says while a task is going, reactions and thanks.
 LOHREL_TALK = [
+    # Handing her a tool, or asking for animals, is not asking her to chop, mine or hunt
+    # (LABELS.md rule 7).
+    "Kagura, bring back some game from the forest?",
     # A hint, not a request (LABELS.md rule 9), moved from a skill in the 2026-09-25 review.
     "Sora, I need food before we go to the mines",
     "*I head to the river to wash the dirt off*",

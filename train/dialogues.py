@@ -31,6 +31,7 @@ STYLED = {
         "any carrots left? pass me one",
         "Tavi, I've been walking since dawn, is there anything to eat in the house?",
         "fetch me a steak from the barrel real quick",
+     "get me some mutton from the sheep",
     ],
     "SHARE_MEAL": [
         "*sets two plates down* Bia, come eat with me, it's no fun alone.",
@@ -56,15 +57,11 @@ STYLED = {
     ],
     # Work, gathering
     "CHOP": [
-        "winter's close, Wren. We'll need a lot more logs.",
         "chop that birch for me",
         "yo we need planks, go cut some trees",
         "*looks at the empty woodpile* Would you take the axe out for a while?",
-        "get me like 20 logs",
-        "Boris, the fireplace is almost out of wood, could you fix that?",
         "cut down the oak near the house, it's blocking the view",
         "need wood for the bridge, go chop",
-        "*Next morning* Lena, would you mind gathering some firewood before breakfast?",
     ],
     "FISH": [
         "the lake is full of salmon today, go catch some",
@@ -83,8 +80,6 @@ STYLED = {
         "Tobias, the cave by the hill has coal, would you dig some out?",
         "go mine stone, need it for the wall",
         "*hands over a pickaxe* The copper won't mine itself.",
-        "get me redstone from the cave",
-        "I need gold for the clock, think you could find some?",
         "dig some iron pls",
         "Aiko, would you help me mine the ore vein we found yesterday?",
     ],
@@ -101,13 +96,9 @@ STYLED = {
     ],
     "HUNT": [
         "we're out of meat, go hunt a pig",
-        "*spots a deer* Nico, think you could catch that for supper?",
         "hunt some chickens",
-        "The forest is full of rabbits, bring one back?",
-        "go get a cow for dinner",
         "hunt for game pls we starving",
         "Could you go hunting with the bow tomorrow morning?",
-        "get me some mutton from the sheep",
         "yo hunt that boar",
     ],
     # Work, items
@@ -121,6 +112,7 @@ STYLED = {
         "fetch me some string from the chest",
         "go get the armor out of the big chest",
         "Could you bring the buckets? They're in the barn chest.",
+     "get me redstone from the cave", "I need gold for the clock, think you could find some?", "get me like 20 logs", "Boris, the fireplace is almost out of wood, could you fix that?", "*Next morning* Lena, would you mind gathering some firewood before breakfast?",
     ],
     "STORE_ITEM": [
         "*drops a pile of logs* put these in the chest, would you?",
@@ -575,6 +567,10 @@ TALK = [
     "my dog loves you lol",
     "Aiko, do you ever get lonely here?",
     "i almost died to a creeper earlier",
+    "go get a cow for dinner",
+    "The forest is full of rabbits, bring one back?",
+    "*spots a deer* Nico, think you could catch that for supper?",
+    "winter's close, Wren. We'll need a lot more logs.",
 ]
 
 

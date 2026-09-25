@@ -11,7 +11,7 @@ the lesson carries over to it from the other activities is what the play set the
 # Activities, as a verb phrase the player could use of themselves or ask her to do.
 ACTIVITIES = {
     "BATH": ["wash up in the river", "bathe in the hot spring", "get clean in the lake"],
-    "CHOP": ["chop some wood", "cut down that oak", "gather some logs"],
+    "CHOP": ["chop some wood", "cut down that oak", "cut some logs"],
     "FISH": ["fish in the stream", "catch some trout", "fish off the dock"],
     "COOK": ["cook the chicken", "roast some meat", "make dinner"],
     "EAT": ["eat something", "have a bite", "eat the bread"],
