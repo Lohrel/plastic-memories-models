@@ -226,7 +226,7 @@ STYLED = {
         "get the rabbits to have babies",
         "breed some wolves for me",
         "Could you grow the herd a bit?",
-        "more pigs pls",
+        "breed more pigs pls",
     ],
     "TEND_ANIMALS": [
         "shear the sheep, i need wool",

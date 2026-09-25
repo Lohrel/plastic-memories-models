@@ -163,6 +163,34 @@ storage needs sorting, Jonah."). GIVE_ITEM asks for what she carries or holds.
 - Left for the GIFTS review: "Juliette, give me one of your flowers?" is GIVE_ITEM, "give me a
   flower" GIVE_GIFT.
 
+## FARM: HARVEST, PLANT, FEED_ANIMALS, BREED_ANIMALS, TEND_ANIMALS (2026-09-25)
+
+Read: 950 lines. HARVEST 190 (80 written), PLANT 190 (77), FEED_ANIMALS 190 (76), BREED_ANIMALS 172
+(59), TEND_ANIMALS 190 (75).
+
+### Applied
+
+- Materials asked for are FETCH_ITEM, food GIVE_FOOD (rule 7), wherever they are: "get the pumpkins"
+  (was HARVEST); "get me some wool" (a generator core, with its wrappings), "get me wool", "wool pls"
+  (were TEND_ANIMALS); "get milk", "Miriam, get some milk", "I need a bucket of milk for the cake,
+  could you?" (were TEND_ANIMALS) to GIVE_FOOD. Lines naming the animal or the act stay: "get me a
+  bucket of milk from the cow", "yo get wool from the sheep", "*holds out a bucket* Milk, please."
+- The who-acts activity "get some wool" (TEND_ANIMALS) is now "shear the lambs".
+- Bare hints with no ask (rule 9): "*looks at the empty pen* It's too quiet here.", "*smiles* Baby
+  animals would cheer everyone up." (were BREED_ANIMALS) are nothing asked.
+- Checked in the built catalogue: each line under its planned label, no duplicate keys, no text
+  under two labels, every list otherwise unchanged; misindented lists left by the mover reflowed.
+- From the independent review: "milk" alone reads as the drink as much as the act, reworded "go milk";
+  "more pigs pls" and "more animals" name animals without the act, reworded "breed more pigs pls",
+  "breed more animals". "*points at the garden* Flowers would be nice there." points, and stays PLANT.
+
+### Fine
+
+Harvesting, planting, feeding, breeding and tending lines ask in every form, and a line that points
+at her or comes with a gesture is a request, as decided ("The farm is ready for harvest, Jonah.",
+"*hands over a bag of seeds* The field's ploughed. Sow them?"). "get the wheat in" is the harvest
+idiom and stays HARVEST.
+
 ## Generator fixes (step 4)
 
 Counted across the whole catalogue:

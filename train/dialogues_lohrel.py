@@ -64,6 +64,7 @@ LOHREL = {
         "Nadia, bring me food from the kitchen, please",
         "Sora, get us meat from the forest?",
         "love, go get the bread from the kitchen chest?",
+        "Miriam, get some milk",
     ],
     "SHARE_MEAL": [
         "Nadia, let's have dinner together?",
@@ -475,7 +476,6 @@ LOHREL = {
         "Sora, can you shear the sheep?",
         "Juliette, milk the goats?",
         "Zlate, dude, shear the sheep",
-        "Miriam, get some milk",
         "*We need wool for beds* shear the sheep?",
         "love, milk the cow?",
         "can you shear all the sheep in the pen?",

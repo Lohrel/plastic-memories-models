@@ -33,7 +33,7 @@ ACTIVITIES = {
     "PET_ANIMAL": ["pet the dog", "pet the cat", "stroke the horse"],
     "GO_HOME": ["head home", "go back home", "go home early"],
     "TRADE": ["trade with the merchant", "sell the wheat", "buy some bread"],
-    "TEND_ANIMALS": ["shear the sheep", "milk the cow", "get some wool"],
+    "TEND_ANIMALS": ["shear the sheep", "milk the cow", "shear the lambs"],
 }
 
 # The player's own plan: nothing asked of her.
