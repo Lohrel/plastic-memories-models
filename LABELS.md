@@ -77,3 +77,5 @@ The option wording the models read is in PROMPTS.md.
 | never mind | NONE | 12 (STOP would end her task; "never mind the wood" is STOP) |
 | wait for me at home | GO_HOME | 6 (she goes home first) |
 | let's head home together | FOLLOW | 2 (GO_HOME is on her own) |
+| clean up | NONE | 12 (a bath or tidying a chest: she asks) |
+| look | LOOK_THERE | 1 ("look!" at something; "look at me" is FACE_PLAYER) |

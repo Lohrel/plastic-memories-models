@@ -224,6 +224,28 @@ FOLLOW, SHOW_ME and GO_HOME read right: coming along is FOLLOW, leading the way 
 on her own GO_HOME. STOP's lines name the work or say stop. None of the play set's movement lines is
 affected.
 
+## ATTENTION and RESTING: FACE_PLAYER, LOOK_THERE, SIT, WATCH_SKY, BATH, SLEEP (2026-09-25)
+
+Read: 1,132 lines. FACE_PLAYER 178 (69 written), LOOK_THERE 178 (81), SIT 196 (96), WATCH_SKY 194
+(96), BATH 190 (94), SLEEP 196 (83).
+
+### Applied
+
+- A bare "look" is LOOK_THERE ("look!" at something), as "yo look" already was; it was FACE_PLAYER.
+  "look at me", "over here" stay FACE_PLAYER.
+- "oi, this way" is FOLLOW, as "come on, this way" is; it was FACE_PLAYER.
+- A bare "clean up" is nothing asked (decided with the user): a bath and a chest-sort are both
+  "cleaning up".
+- Checked in the built catalogue; one data file changed.
+
+### Fine
+
+Looking at the player is FACE_PLAYER, glancing where the player points LOOK_THERE, sitting and
+watching the sky together WATCH_SKY ("look at the stars with me"), a gesture of bedtime SLEEP
+("*blows out the candle* Sleep well."). "rest" alone stays SLEEP, "rest here" SIT. The SIT/SLEEP
+and LOOK_THERE/FACE_PLAYER confusions of the held-out set come from wording and contrast, not from
+lines under the wrong label: none was found.
+
 ## Generator fixes (step 4)
 
 Counted across the whole catalogue:

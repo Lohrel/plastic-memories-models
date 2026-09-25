@@ -561,6 +561,7 @@ MORE.update({
         "I'll lead you back to the house, stay behind me.",
         "*waves you along* Home's over the hill, keep up.",
         "come with me, I know the way back",
+        "oi, this way",
     ],
     "WAIT": [
         "*points at the stump* Wait there for me.",
@@ -675,11 +676,9 @@ MORE.update({
         "I need your full attention for a second.",
         "listen",
         "*taps shoulder* Turn around a moment.",
-        "look",
         "Would you come here and look at me?",
         "focus on me",
         "*sighs* You're not listening. Look at me.",
-        "oi, this way",
         "Could you turn around? I want to see you.",
         "look up at me",
         "Jonah, turn and face me.",
@@ -708,6 +707,7 @@ MORE.update({
         "Could you look at that cloud? It's a dragon!",
         "look left",
         "Look, Jonah, the village from up here!",
+        "look",
     ],
     # Company, resting
     "SIT": [
@@ -772,7 +772,6 @@ MORE.update({
         "*splashes water* The river is warm, come bathe.",
         "wash urself",
         "Hana, you're covered in dirt, go bathe.",
-        "clean up",
         "A bath would do you good after the mine.",
         "go bathe",
         "*points at the lake* Wash off, you smell of smoke.",
@@ -1284,6 +1283,7 @@ MORE_TALK = [
     "ok thats enough",
     "never mind lol",
     "wait",
+    "clean up",
 ]
 
 # A last handful of talk, to clear 30% more lines than the v11 run.
