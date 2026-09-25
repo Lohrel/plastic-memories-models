@@ -16,7 +16,7 @@ CATEGORIES = {
     "COMPANY": "the player asks her to come along, go somewhere, stay, stop, rest, look at "
                "something, or keep them safe",
     "AFFECTION": "the player asks her for affection or play, or gives it for her to return: a hug, a "
-                 "kiss, a dance, a song, a greeting, a playful shove, petting an animal, a gift",
+                 "kiss, a dance, a song, a greeting, a playful shove, petting an animal, or a gift from her",
     "TALKING": "nothing is asked of her: the player is talking, asking questions, or telling what they "
                "themselves are doing or will do",
     "BEYOND": "the player asks her for something no villager could do: attack or kill someone, build, "

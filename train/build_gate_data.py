@@ -58,7 +58,10 @@ def main():
             label = gate_label(row)
             if label is None:
                 continue
-            times = args.repeat if label != TALKING else 1
+            # Our own rows, talk included, are what the game will see; MASSIVE's chat only fills in.
+            # Repeating our requests but not our talk made the gate see a request five times for every
+            # line of roleplay talk: 89% of its pool asked for something, where play is half talk.
+            times = 1 if row["label"].startswith("massive:") else args.repeat
             counts[label] += times
             for _ in range(times):
                 # Shuffled per row: the answer is in the descriptions, never in the position.

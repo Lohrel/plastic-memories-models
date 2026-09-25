@@ -52,7 +52,7 @@ def variants_of(row):
     for _ in range(variants):
         if row["label"] in skills and rng.random() < CATEGORY_SHAPED:
             # The shape the mod actually shows: one category's skills and "nothing".
-            chosen = category_options(row["label"], rng)
+            chosen = category_options(row["label"], rng, row.get("tempts"))
             out.append({"text": row["text"], "locale": row["locale"],
                         "options": {name: descriptions[name] for name in chosen}, "label": row["label"]})
             continue

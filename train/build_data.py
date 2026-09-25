@@ -28,13 +28,21 @@ NLLB = {"pt": "por_Latn", "es": "spa_Latn", "fr": "fra_Latn", "de": "deu_Latn",
 MIN_OPTIONS, MAX_OPTIONS = 3, 16
 # In the mod the skill model is only ever shown one group's skills and "nothing" (ADR 014), because
 # the first two stages have already chosen. That is where the hard confusions live (stop or wait,
-# sit or watch the sky, share a meal or hand over food), so half the pool is shaped exactly like it.
-CATEGORY_SHAPED = 0.5
+# sit or watch the sky, hand over food or eat it), so most of the pool (70%, up from half in v16)
+# is shaped exactly like it.
+CATEGORY_SHAPED = 0.7
+# The group each line that asks nothing is drawn to (mine_negatives.py), by text; translations are
+# added as they are made, so a line keeps its hard negatives in every language.
+TEMPTS = {}
 
 
-def category_options(label, rng):
-    """The options the mod would show once the cascade has picked this label's group."""
-    group = taxonomy.GROUP_OF.get(label) or rng.choice(sorted(taxonomy.GROUPS))
+def category_options(label, rng, tempts=None):
+    """The options the mod would show once the cascade has picked this label's group.
+
+    A line that asks nothing is shown beside the group it tempts (mine_negatives.py), where one is
+    known: "I'll wash up" next to BATH is the lesson, next to COOK it is none.
+    """
+    group = taxonomy.GROUP_OF.get(label) or tempts or rng.choice(sorted(taxonomy.GROUPS))
     chosen = sorted(set(taxonomy.skills_in(group)) | {"NONE", label})
     rng.shuffle(chosen)
     return chosen
@@ -87,6 +95,8 @@ def skill_examples(translate):
                                            forced_bos_token_id=tok.convert_tokens_to_ids(code))
             for (source, skill, description), translated in zip(batch, tok.batch_decode(generated, skip_special_tokens=True)):
                 rows.append((translated, locale, skill, description))
+                if source in TEMPTS:
+                    TEMPTS.setdefault(translated, TEMPTS[source])
         print("translated into", locale, flush=True)
     return rows
 
@@ -104,14 +114,16 @@ def build(rows, out_path, seed=0):
             if label == taxonomy.BEYOND:
                 # Whatever group a request like this reaches by mistake, the answer there is nothing.
                 label = "NONE"
+            tempts = TEMPTS.get(text) if label == "NONE" else None
             if not label.startswith("massive:") and (origin == taxonomy.BEYOND or rng.random() < CATEGORY_SHAPED):
-                chosen = category_options(label, rng)
+                chosen = category_options(label, rng, tempts)
                 out.write(json.dumps({
                     "text": text,
                     "locale": locale,
                     "options": {option: descriptions[option] for option in chosen},
                     "label": label,
                     "origin": origin,
+                    "tempts": tempts,
                 }, ensure_ascii=False) + "\n")
                 continue
             # Mostly draw distractors from the same family, sometimes mix, so the student sees both
@@ -127,6 +139,7 @@ def build(rows, out_path, seed=0):
                 "options": {option: descriptions[option] for option in chosen},
                 "label": label,
                 "origin": origin,
+                "tempts": tempts,
             }, ensure_ascii=False) + "\n")
     print("wrote", out_path)
 
@@ -136,7 +149,11 @@ if __name__ == "__main__":
     parser.add_argument("--massive-per-locale", type=int, default=4000)
     parser.add_argument("--no-translate", action="store_true")
     parser.add_argument("--out", default="data/pool.jsonl")
+    parser.add_argument("--tempts", help="mine_negatives.py's output: talk lines shown beside the group they tempt")
     args = parser.parse_args()
+    if args.tempts:
+        with open(args.tempts, encoding="utf-8") as mined:
+            TEMPTS.update(json.load(mined))
 
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     rows = skill_examples(not args.no_translate)

@@ -41,7 +41,8 @@ def main():
             route = route_of(row)
             if route is None:
                 continue
-            for _ in range(1 if route == "TALKING" else args.repeat):
+            # As in the gate's pool: our own talk counts as much as our requests; MASSIVE only fills in.
+            for _ in range(1 if row["label"].startswith("massive:") else args.repeat):
                 names = list(ROUTES)
                 rng.shuffle(names)
                 counts[route] = counts.get(route, 0) + 1

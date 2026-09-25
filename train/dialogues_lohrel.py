@@ -1072,7 +1072,7 @@ LOHREL = {
 
 # Nothing asked: his own plans, what he says while a task is going, reactions and thanks.
 LOHREL_TALK = [
-    "I'm going to take a bath, I'm all muddy",
+    "*I head to the river to wash the dirt off*",
     "*I wash my hands* phew, that was dirty work",
     "I'm going to sleep now",
     "I'll go chop some wood myself",

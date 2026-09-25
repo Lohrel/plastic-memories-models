@@ -1,0 +1,73 @@
+"""Near-miss pairs for the confusions measured on held-out lines (2026-09-25): the same kind of
+sentence, a different skill. The models learn a line of each skill; these teach where one ends and
+the next begins (the hard negatives of CLM's mid-training, as data rather than options).
+
+Measured, true -> read: FOLLOW -> WAIT, WAIT -> FOLLOW, STOP -> WAIT, SIT -> SLEEP, LOOK_THERE ->
+FACE_PLAYER, GIVE_FOOD -> EAT, and hugs and kisses read as nothing. None of these copies a play line.
+"""
+
+CONTRAST = {
+    # Going with him, staying put, or ending what she is doing.
+    "FOLLOW": [
+        "come with me to the well", "stay behind me, we're leaving", "keep up, let's go",
+        "walk with me back to camp", "*starts walking* come on, this way", "don't stay here, come along",
+        "Sora, with me, we're going to the market", "love, come, I'll lead",
+    ],
+    "WAIT": [
+        "stay here by the well", "don't come, wait for me here", "stay at the camp till I'm back",
+        "keep this spot, I'll be back", "*points at the bench* wait there", "don't come along, stay",
+        "Sora, stay at the market stall for me", "love, wait here, I'll lead them back",
+    ],
+    "STOP": [
+        "stop walking, that's enough", "stop following me for now", "you can stop chopping",
+        "stop, leave it for today", "*raises a hand* stop, it's fine", "stop what you're doing and rest",
+        "Sora, stop, we have enough fish", "love, stop, you'll hurt yourself",
+    ],
+    # Resting: a seat, a bed, or the sky.
+    "SIT": [
+        "sit with me a moment", "take a seat on the log", "sit down, your feet must hurt",
+        "rest your legs, sit here", "Kagura, sit by the fire with me", "*pats the bench* sit",
+    ],
+    "SLEEP": [
+        "go to bed, it's late", "get some sleep in the bed", "lie down and sleep",
+        "time to sleep, love", "Kagura, go rest in bed for the night", "*yawns* bedtime, go sleep",
+    ],
+    "WATCH_SKY": [
+        "sit and watch the stars with me", "look up at the night sky with me",
+        "lie back with me, the clouds are pretty", "Kagura, watch the sunset by the fire with me",
+    ],
+    # Where to look: over there, or at him.
+    "LOOK_THERE": [
+        "look over there, by the trees", "see that on the hill?", "look at the river!",
+        "look where I'm pointing", "*points at the ridge* look!", "Hilary, look at that bird",
+    ],
+    "FACE_PLAYER": [
+        "look at me, not over there", "turn to me", "eyes on me, please", "face me when we talk",
+        "*touches her cheek* look at me", "Hilary, look at me for a moment",
+    ],
+    # Food: who eats it.
+    "GIVE_FOOD": [
+        "I'm hungry, give me some bread", "pass me an apple, I want to eat", "bring me something to eat",
+        "hand me some food, I'm starving", "Maret, food for me, please",
+    ],
+    "EAT": [
+        "you eat this apple", "have some bread yourself", "you're hungry too, eat something",
+        "eat with me, sit down", "Maret, the food's for you, eat",
+    ],
+    # Affection she gives back, told as his own action.
+    "HUG": [
+        "*arms around her*", "*I wrap my arms around her*", "*hug* missed you", "*pulls her into a hug*",
+        "*I give her a big hug*",
+    ],
+    "KISS": [
+        "*kisses her*", "*I give her a kiss*", "*kiss* good morning", "*kisses her softly*",
+        "*I kiss her cheek* goodnight",
+    ],
+}
+
+# Told as his own action too, but nothing for her to return or do.
+CONTRAST_TALK = [
+    "*I sit by the fire*", "*I stretch my arms*", "*I look at the map*", "*I pick up the bucket*",
+    "*I laugh*", "*I put my boots on*", "*I read the letter*", "*I sharpen my sword*",
+    "*I eat my bread*", "*I lie down on the grass*", "*I look at the sky*", "*I walk to the door*",
+]
