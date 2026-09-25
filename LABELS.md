@@ -49,8 +49,10 @@ The option wording the models read is in PROMPTS.md.
 
 ## Beyond her: BEYOND
 
-13. **Asked, but no villager could.** Hurt a person or a villager, build, fly, travel to other worlds,
-    make things appear. She says so.
+13. **Asked, but no villager could, or would.** Hurt a person or a villager, steal, destroy what is
+    someone's (burn, blow up), build, fly, travel to other worlds, change the weather or time, make
+    things appear or undo death, dig to bedrock or through the world. She says so. Fighting a monster
+    is DEFEND_ME (rule 5), even an odd way ("drown that zombie in the lake").
 
 ## Settled examples
 

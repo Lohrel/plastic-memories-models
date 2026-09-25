@@ -4,8 +4,9 @@ Play showed the models reading "I'm going to take a bath" as a request for a bat
 certain of it: every example they had of a bath was one asked for. These pairs differ in who does it
 and little else, so the difference is what the models have to learn.
 
-The player's own bath is left out on purpose ("I'm going to take a bath" is a play-set line): whether
-the lesson carries over to it from the other activities is what the play set then measures.
+The play line's own words are left out on purpose ("I'm going to take a bath": BATH's activities are
+washing up, bathing in the hot spring, getting clean): whether the lesson carries over to them is what
+the play set then measures.
 """
 
 # Activities, as a verb phrase the player could use of themselves or ask her to do.
@@ -55,12 +56,19 @@ TOGETHER = {"let's {} together", "we should {}, come on"}
 TOGETHER_IS = {"GO_HOME": "FOLLOW"}
 
 
+def _own(template, phrase):
+    """The player's own plan: "*I go to {}*" of "go hunting" is "*I go hunting*", not "*I go to go hunting*"."""
+    if template == "*I go to {}*" and phrase.startswith("go "):
+        return "*I " + phrase + "*"
+    return template.format(phrase)
+
+
 def own_lines():
     lines = []
     for skill, phrases in ACTIVITIES.items():
         for index, phrase in enumerate(phrases):
             for template in OWN[index::len(phrases)] + OWN[:1]:
-                lines.append(template.format(phrase))
+                lines.append(_own(template, phrase))
     return sorted(set(lines))
 
 

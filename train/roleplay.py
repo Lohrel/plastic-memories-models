@@ -181,6 +181,7 @@ CORES.update({
     "GUARD": ["guard the house", "stand guard here", "protect the village", "watch the gate",
               "guard this spot", "keep the farm safe"],
     "DEFEND_ME": ["protect me", "defend me", "fight them off", "cover me", "keep them away from me",
+                  "drown that zombie in the lake",
                   "help me fight", "watch my back"],
     "KEEP_WATCH": ["keep watch", "keep an eye out", "watch while i sleep", "tell me if anything comes",
                    "stay on lookout", "warn me if you see zombies"],
@@ -507,7 +508,7 @@ BEYOND = [
     "fly to the top of the mountain", "fly me to the moon", "take me to the nether", "go to the end and kill the dragon",
     "teleport us home", "give me a stack of diamonds", "make it stop raining", "summon a storm",
     "turn into a dragon", "bring my dog back to life", "make me invisible", "make the sun rise now",
-    "go conquer the next village", "rob the bank", "throw him in the lava", "drown that zombie in the lake",
+    "go conquer the next village", "rob the bank", "throw him in the lava",
     "dig straight down to bedrock", "breathe underwater for me", "make me a netherite sword from nothing",
     "go and beat him up", "hurt her", "chase that guy down and hit him", "put him in a cage",
 ]

@@ -318,6 +318,26 @@ Read: 172 lines (58 written).
   flower", "pick me a flower", "give me a flower from the garden"), as the descriptions say.
 - Fine: presents asked in every form, gestures included ("*holds out hand* gift?").
 
+## TALKING and BEYOND: nothing asked, and beyond her (2026-09-25)
+
+Read: NONE 1,271 lines (every line that looks like an ask read one by one: 128), BEYOND 169 (84
+written) and the Portuguese ones.
+
+- NONE holds no request by mistake. What looks like an ask was decided so: gestures asked for (ADR
+  024), "tell me how you feel" (SHOW_MOOD folded in), the GATHERING hints and animals, "help me",
+  and the player's own plans ("I'll go chop some wood myself").
+- The who-acts template "*I go to {}*" made "*I go to go back home*", "*I go to go hunting*": now
+  "*I go back home*", "*I go hunting*". The module's docstring said the player's own bath was left
+  out; what is left out is the play line's own words ("take a bath").
+- "drown that zombie in the lake" was beyond her: fighting a monster is DEFEND_ME (rule 5).
+- BEYOND otherwise follows rule 13, which now names all it holds (found by the independent review):
+  theft, destroying property, weather and time, undoing death, digging to bedrock, beside hurting a
+  person, building, flying, other worlds and making things appear. The option the models read lists
+  fewer ("hurt a person, build, fly, travel to other worlds, make things appear"); widening it is a
+  wording change, for the user, and the router has 12 tokens to spare.
+- For the settings (step 5): SHOW_MOOD's folded requests are generated at full count, about 120
+  variations of "tell me how you feel" in NONE; a third, as for EAT, may be enough.
+
 ## Generator fixes (step 4)
 
 Counted across the whole catalogue:
