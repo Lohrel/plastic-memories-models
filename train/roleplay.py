@@ -10,6 +10,7 @@ Everything here is built from parts so the request can sit anywhere in a sentenc
 that matter ("food", "wait", "follow") appear just as often in lines that ask for nothing.
 """
 import random
+import re
 import zlib
 
 # Names players actually used, plus a few, so a vocative is normal rather than a surprise.
@@ -617,6 +618,64 @@ SCENES = [
 SCENE_SHARE = 0.12
 
 
+# A request word goes before a verb: "would you let's eat together", "can you you can stop now" are
+# not things anybody says. "please" still goes before "let's" and "don't".
+NO_HEDGE = {"let's", "lets", "we", "you", "i", "eyes", "never", "don't"}
+PLEASE_BEFORE = {"let's", "lets", "don't"}
+# Tasks she does away from the player, who can wait for her: "come with me, i'll wait here" is not.
+AWAY = {"COOK", "CHOP", "FISH", "PROSPECT", "HUNT", "FETCH_ITEM", "STORE_ITEM", "TRADE", "SORT_CHEST",
+        "CRAFT", "SMELT", "REPAIR", "HARVEST", "PLANT", "FEED_ANIMALS", "BREED_ANIMALS", "TEND_ANIMALS",
+        "GUARD", "BEYOND"}
+# Reasons that would contradict the request: "sit down, we should get moving", "protect the village,
+# we should get moving".
+HURRY = {"we should get moving", "the others are waiting", "i have a long way to go"}
+AT_LEISURE = {"SIT", "SLEEP", "WATCH_SKY", "BATH", "DANCE", "SING", "PET_ANIMAL", "EAT", "SHARE_MEAL"}
+STAYING = {"WAIT", "GUARD", "KEEP_WATCH", "TAKE_SHELTER"}
+# Request words already in the line, which a "would you?" at the end would repeat; the questions among
+# them are what may end in "?".
+QUESTION = re.compile(r"\b(would|will|can|could) you\b|you think you could")
+ASKING = re.compile(QUESTION.pattern + r"|i need you to")
+
+
+def _hedge(rng, core):
+    """A request word for this core, or none when it does not fit before it."""
+    hedge = rng.choice(HEDGES)
+    first = core.split()[0].lower()
+    if first in NO_HEDGE and not (hedge == "please " and first in PLEASE_BEFORE):
+        return ""
+    return hedge
+
+
+def _trailer(rng, skill, before, core):
+    """An ending for the line so far, or none when it would say something twice or contradict it."""
+    trailer = rng.choice(TRAILERS)
+    said = before.lower()
+    takes_no_request = core.split()[0].lower() in NO_HEDGE
+    if trailer == " for me" and (takes_no_request or re.search(r"\b(me|us)\b", core.lower())):
+        return ""
+    if "please" in trailer and "please" in said:
+        return ""
+    if trailer == ", would you?" and (takes_no_request or ASKING.search(said)):
+        return ""
+    if trailer == ", i'll wait here" and (skill not in AWAY or any(reason in said for reason in HURRY)):
+        return ""
+    if trailer == "? i'm exhausted" and not QUESTION.search(said):
+        # an order stays an order: "hunt some pigs, i'm exhausted", not "hunt some pigs? i'm exhausted"
+        return ", i'm exhausted"
+    return trailer
+
+
+def _reason(rng, skill):
+    """A reason that does not contradict what is asked."""
+    def fits(reason):
+        if reason in HURRY and skill in AT_LEISURE | STAYING:
+            return False
+        if reason == "i brought you something" and skill.startswith("GIVE_"):
+            return False
+        return not (reason == "i want to show you something" and skill in {"WAIT", "GO_HOME", "SLEEP"})
+    return rng.choice([reason for reason in CONTEXT if fits(reason)])
+
+
 def _with_scene(text):
     """Now and then a scene first. Drawn from the line itself, not the shared random stream, so adding
     scenes leaves every other generated line as it was: versions stay comparable."""
@@ -699,19 +758,21 @@ def requests(skill, count, seed=0):
         core = rng.choice(cores)
         shape = rng.random()
         if shape < 0.30:
-            line = rng.choice(VOCATIVES) + rng.choice(HEDGES) + core + rng.choice(TRAILERS)
+            line = rng.choice(VOCATIVES) + _hedge(rng, core) + core
+            line += _trailer(rng, skill, line, core)
         elif shape < 0.55:
-            line = rng.choice(OPENERS) + rng.choice(HEDGES) + core + rng.choice(TRAILERS)
+            line = rng.choice(OPENERS) + _hedge(rng, core) + core
+            line += _trailer(rng, skill, line, core)
         elif shape < 0.75:
             # The request after the reason for it, which is the commonest shape in play.
-            line = rng.choice(CONTEXT) + ", " + rng.choice(HEDGES) + core
+            line = _reason(rng, skill) + ", " + _hedge(rng, core) + core
         elif shape < 0.90:
             # And the reason after the request.
-            line = rng.choice(HEDGES) + core + ", " + rng.choice(CONTEXT)
+            line = _hedge(rng, core) + core + ", " + _reason(rng, skill)
         else:
             # Greeting, small talk, then the request: the shape that was missed entirely.
-            line = (rng.choice(VOCATIVES) + rng.choice(OPENERS) + rng.choice(CONTEXT) + ". "
-                    + rng.choice(HEDGES) + core + rng.choice(TRAILERS))
+            line = rng.choice(VOCATIVES) + rng.choice(OPENERS) + _reason(rng, skill) + ". " + _hedge(rng, core) + core
+            line += _trailer(rng, skill, line, core)
         phrasings.add(_with_scene(_noisy(" ".join(line.split()), rng)))
     return sorted(phrasings)
 
@@ -754,11 +815,12 @@ def beyond(count, seed=0):
         core = rng.choice(BEYOND)
         shape = rng.random()
         if shape < 0.4:
-            line = rng.choice(VOCATIVES) + rng.choice(HEDGES) + core + rng.choice(TRAILERS)
+            line = rng.choice(VOCATIVES) + _hedge(rng, core) + core
+            line += _trailer(rng, "BEYOND", line, core)
         elif shape < 0.7:
-            line = rng.choice(CONTEXT) + ", " + rng.choice(HEDGES) + core
+            line = _reason(rng, "BEYOND") + ", " + _hedge(rng, core) + core
         else:
-            line = rng.choice(OPENERS) + rng.choice(HEDGES) + core
+            line = rng.choice(OPENERS) + _hedge(rng, core) + core
         phrasings.add(_with_scene(_noisy(" ".join(line.split()), rng)))
     return sorted(phrasings)
 

@@ -340,6 +340,26 @@ written) and the Portuguese ones.
 
 ## Generator fixes (step 4)
 
+**Done (2026-09-25).** `roleplay.py` now leaves a piece out when it does not fit, so every line stays
+whole: a request word only goes before a verb (`_hedge`: not before "let's", "you", "we", "i",
+"eyes", "never", "don't", except "please let's" / "please don't"); an ending is dropped when it would
+say something twice (" for me" after a "me" or "us" in the request, a second "please", a second
+"would you?") or contradict the ask (`_trailer`: "i'll wait here" only for tasks she does away from
+the player); a reason is drawn from those that fit (`_reason`: no hurry for resting and leisure, no
+"i brought you something" when asking her to give, no "i want to show you something" with WAIT,
+GO_HOME, SLEEP). Measured on the 5,056 generated lines: 300 broken before (126 request word before
+"let's"/"you", 85 "me ... for me", 29 "please" twice, 60 "would you" twice), 0 now. test_roleplay.py
+checks the generated lines (people's own lines read as written).
+
+The independent review found more, fixed the same way: "would you?" after "do you think you could" or
+"i need you to"; endings after a core that takes no request word ("let's make a deal, would you?");
+hurried reasons with staying put (WAIT, GUARD, KEEP_WATCH, TAKE_SHELTER), or before "i'll wait here";
+"i'll wait here" with GO_HOME and GIVE_FOOD, which she does not go off to do; "? i'm exhausted"
+turning an order into a question ("hunt some pigs, i'm exhausted" now). The shape mix held: lines with
+a request word 0.69 to 0.67, a trailer 0.40 to 0.35, a reason 0.37.
+
+The findings as they were:
+
 Counted across the whole catalogue:
 
 - **"would you let's eat together"**: a hedge put before a "let's" core. 56 lines (TRADE 15,
