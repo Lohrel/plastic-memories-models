@@ -63,9 +63,9 @@ CORES = {
     ],
     # Stopping ends what they are doing, where they are; waiting keeps them somewhere.
     "STOP": [
-        "stop", "stop that", "stop it", "stop following me", "never mind", "forget it",
-        "cut it out", "that's enough", "leave it", "you can stop now", "stop what you're doing",
-        "drop it", "stop right there", "stop chopping", "stop fishing", "stop cooking",
+        "stop", "stop that", "stop it", "stop following me",
+        "cut it out", "you can stop now", "stop what you're doing",
+        "stop right there", "stop chopping", "stop fishing", "stop cooking",
         "never mind the wood", "forget the fish", "never mind the food", "forget the firewood",
         "you can stop cooking now", "leave the wood",
     ],
@@ -595,6 +595,11 @@ TALK = [
     "that's not what i meant", "you sure?", "wait, what?",
     # Noise. A player leaning on the keyboard is not asking for anything.
     "asdf", "qwerty", "kjhkjh", "aaaa", "lol", "xd", "...", "wooo", "heh",
+    "drop it",
+    "that's enough",
+    "leave it",
+    "forget it",
+    "never mind",
 ]
 
 

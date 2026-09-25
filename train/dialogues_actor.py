@@ -49,6 +49,11 @@ ASKED = [
 
 NAMES = ["Nadia", "Hilary", "Kagura", "Sora", "Maret", "Zlate", "Miriam"]
 
+# Asked along, some activities become another skill: going home together is the player leading her
+# home, FOLLOW; GO_HOME is her going home on her own (LABELS.md).
+TOGETHER = {"let's {} together", "we should {}, come on"}
+TOGETHER_IS = {"GO_HOME": "FOLLOW"}
+
 
 def own_lines():
     lines = []
@@ -59,12 +64,27 @@ def own_lines():
     return sorted(set(lines))
 
 
+def _keeps(template, source, moved_here):
+    """Whether this asked template is made for this activity skill here.
+
+    @param moved_here the activity belongs to another skill, and only its "together" lines come here
+    """
+    together = template in TOGETHER
+    if moved_here:
+        return together
+    return not (together and source in TOGETHER_IS)
+
+
 def asked_lines(skill):
     lines = []
-    for index, phrase in enumerate(ACTIVITIES.get(skill, [])):
-        for number, template in enumerate(ASKED):
-            line = template.format(phrase)
-            if (index + number) % 3 == 0:
-                line = NAMES[(index + number) % len(NAMES)] + ", " + line
-            lines.append(line)
+    moved_from = [other for other, becomes in TOGETHER_IS.items() if becomes == skill]
+    for source, moved_here in [(skill, False)] + [(other, True) for other in moved_from]:
+        for index, phrase in enumerate(ACTIVITIES.get(source, [])):
+            for number, template in enumerate(ASKED):
+                if not _keeps(template, source, moved_here):
+                    continue
+                line = template.format(phrase)
+                if (index + number) % 3 == 0:
+                    line = NAMES[(index + number) % len(NAMES)] + ", " + line
+                lines.append(line)
     return sorted(set(lines))

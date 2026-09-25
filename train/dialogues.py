@@ -255,7 +255,6 @@ STYLED = {
     "WAIT": [
         "wait for me by the fountain",
         "*points at the bench* Stay there until I come back.",
-        "yo hold up a sec",
         "Tavi, hold on at the gate, I'll be quick.",
         "don't leave the bridge until i'm back",
         "don't move, i'll be right back",
@@ -272,7 +271,6 @@ STYLED = {
         "stop following me pls",
         "quit it",
         "that's enough fishing for today",
-        "leave it, it's fine",
     ],
     "SHOW_ME": [
         "where's the blacksmith? take me there",
@@ -575,6 +573,8 @@ TALK = [
     "winter's close, Wren. We'll need a lot more logs.",
     "i've got emeralds, what do you sell?",
     "how much for the saddle",
+    "leave it, it's fine",
+    "yo hold up a sec",
 ]
 
 

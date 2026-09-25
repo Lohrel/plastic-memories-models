@@ -191,6 +191,39 @@ at her or comes with a gesture is a request, as decided ("The farm is ready for 
 "*hands over a bag of seeds* The field's ploughed. Sow them?"). "get the wheat in" is the harvest
 idiom and stays HARVEST.
 
+## GOING: FOLLOW, WAIT, STOP, SHOW_ME, GO_HOME (2026-09-25)
+
+Read: 912 lines. FOLLOW 190 (90 written), WAIT 180 (81), STOP 180 (87), SHOW_ME 172 (75), GO_HOME
+190 (77).
+
+### Decided with the user
+
+- **A bare "wait" or "hold up" is conversation** ("wait, what?"), nothing asked; with a place it is
+  WAIT ("wait here", "hold on right there").
+- **A bare "never mind", "forget it", "leave it", "that's enough", "drop it" is conversation** too:
+  STOP would end whatever task she is on. Naming the work or saying stop keeps it STOP ("never mind
+  the wood", "that's enough fishing", "forget it, stop").
+- **"stop following me" is STOP, "don't follow me" WAIT**, as they were: "stop ..." is always STOP.
+- **"wait for me at home" is GO_HOME** (rule 6: she goes home first).
+- "cut it out", "quit it", "knock it off" say stop in so many words and stay STOP.
+
+### Applied
+
+- Eleven lines relabelled as decided ("drop it" in two files), with the generator cores among them.
+- **Going home together is FOLLOW** (LABELS.md's settled "let's head back home, follow me"): the
+  who-acts templates made six GO_HOME lines like "let's head home together"; `dialogues_actor.py`
+  now sends GO_HOME's "together" lines to FOLLOW (test_actor.py). No other skill's lines changed.
+- Checked in the built catalogue: every line under its planned label, no duplicate keys, no text
+  under two labels.
+- The mover used for all these moves put a moved line before a "]" that begins its own line, which
+  made the misindented `"...",],` lines; fixed and tried on a sample file.
+
+### Fine
+
+FOLLOW, SHOW_ME and GO_HOME read right: coming along is FOLLOW, leading the way SHOW_ME, going home
+on her own GO_HOME. STOP's lines name the work or say stop. None of the play set's movement lines is
+affected.
+
 ## Generator fixes (step 4)
 
 Counted across the whole catalogue:
@@ -199,5 +232,7 @@ Counted across the whole catalogue:
   WATCH_SKY 13, DANCE 13, EAT 8, HOLD_HANDS 5, BATH 2).
 - **"bring me some food for me"**: the " for me" trailer after a core that already has "me". 95 lines.
 - **"please ... please", "will you ..., would you?"**: doubled politeness. 64 lines.
+- **Doubled or contradicting wrappings of STOP and WAIT**: "can you you can stop cooking now", "will
+  you stop cooking, i'll wait here", "wait for me by the well, i'll wait here".
 - **Reasons that contradict the request**: "i brought you something, could you get me something to
   eat"; "roast this meat, we should get moving". Few; the reasons list needs a look.

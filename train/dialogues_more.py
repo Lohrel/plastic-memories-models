@@ -564,7 +564,6 @@ MORE.update({
     ],
     "WAIT": [
         "*points at the stump* Wait there for me.",
-        "wait",
         "Pim, would you stay by the cart until I'm back?",
         "stay here pls",
         "Could you wait at the crossroads?",
@@ -572,7 +571,6 @@ MORE.update({
         "Would you wait by the door? I won't be long.",
         "yo stay",
         "*raises a hand* Stay right there, don't follow.",
-        "wait for me at home",
         "Hana, would you wait near the fountain?",
         "stay by the horses",
         "I need to go in alone. Wait outside for me?",
@@ -593,19 +591,16 @@ MORE.update({
         "Pim, you can stop following me now.",
         "stop that",
         "Could you stop? That's plenty.",
-        "ok thats enough",
         "Would you put that down? We're done.",
         "yo cut it",
         "*sighs* Forget it, stop what you're doing.",
         "stop chopping",
         "Hana, stop, it's fine, really.",
-        "never mind lol",
         "You don't have to keep going. Stop.",
         "knock it off",
         "*laughs* Okay, okay, stop, that's enough fish!",
         "stop cooking",
         "Would you stop for now? We'll finish tomorrow.",
-        "drop it",
         "*shakes head* No need anymore, you can stop.",
         "stop following",
         "Could you stop mining? We have enough.",
@@ -661,6 +656,7 @@ MORE.update({
         "Could you go home for tonight?",
         "go rest at home",
         "Go home, Jonah. You've done enough.",
+        "wait for me at home",
     ],
     # Company, attention
     "FACE_PLAYER": [
@@ -1284,6 +1280,10 @@ MORE_TALK = [
     "I need the map, it's in the chest at home.",
     "*smiles* Baby animals would cheer everyone up.",
     "*looks at the empty pen* It's too quiet here.",
+    "drop it",
+    "ok thats enough",
+    "never mind lol",
+    "wait",
 ]
 
 # A last handful of talk, to clear 30% more lines than the v11 run.

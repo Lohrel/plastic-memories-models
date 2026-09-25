@@ -75,7 +75,7 @@ SKILLS = {
 }
 
 # Who acts (dialogues_actor.py): each activity asked of her, beside the player's own plans in NONE.
-for _skill in dialogues_actor.ACTIVITIES:
+for _skill in dict.fromkeys(list(dialogues_actor.ACTIVITIES) + list(dialogues_actor.TOGETHER_IS.values())):
     if _skill in SKILLS and _skill != "EAT":
         SKILLS[_skill] = (SKILLS[_skill][0], SKILLS[_skill][1] + dialogues_actor.asked_lines(_skill))
 

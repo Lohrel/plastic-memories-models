@@ -73,3 +73,7 @@ The option wording the models read is in PROMPTS.md.
 | the forest is full of game | NONE | 7 |
 | quanto custa isso (how much is this?) | NONE | 10 (no trading for now) |
 | me ajuda (help me) | NONE | 10 (any help; DEFEND_ME needs a fight) |
+| wait | NONE | 12 (a bare "wait" is conversation; "wait here" is WAIT) |
+| never mind | NONE | 12 (STOP would end her task; "never mind the wood" is STOP) |
+| wait for me at home | GO_HOME | 6 (she goes home first) |
+| let's head home together | FOLLOW | 2 (GO_HOME is on her own) |
