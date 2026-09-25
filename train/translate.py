@@ -11,9 +11,11 @@ import re
 
 NARRATION = re.compile(r"\*([^*]+)\*")
 # Characters of translation per character of English below which the line was plainly cut short.
-# Chinese and Japanese say the same in far fewer characters.
-FLOOR = {"zh-CN": 0.2, "ja": 0.2}
-DEFAULT_FLOOR = 0.45
+FLOOR = 0.45
+# Chinese and Japanese write a word in one or two characters ("A while later", 稍后): there, characters
+# per English word.
+DENSE = {"zh-CN", "ja"}
+DENSE_FLOOR = 0.5
 CEILING = 3.0
 
 
@@ -43,9 +45,15 @@ def assemble(parts, translations):
 
 
 def _junk(text):
-    """What NLLB writes when it has nothing: nothing, a dash of dialogue, music notes for asterisks."""
+    """What NLLB writes when it has nothing: nothing, a run of dialogue dashes, music notes for asterisks."""
     text = text.strip()
-    return not text or bool(re.match(r"^-\s", text)) or "♪" in text
+    return not text or text.count(" - ") >= 2 or "♪" in text
+
+
+def _clean(text):
+    """NLLB learnt from subtitles and lyrics: it often puts a dialogue dash before a good translation,
+    and in Japanese wraps narration in music notes."""
+    return re.sub(r"^\s*-\s+", "", text.replace("♪", " ")).strip()
 
 
 def _variety(text):
@@ -61,13 +69,17 @@ def lost(source, translated, locale):
     if not text:
         return True
     # Short commands grow ("sit", "Setzen Sie sich"): the ceiling has slack in characters.
-    if len(text) < FLOOR.get(locale, DEFAULT_FLOOR) * len(english) or len(text) > CEILING * len(english) + 12:
+    floor = DENSE_FLOOR * len(english.split()) if locale in DENSE else FLOOR * len(english)
+    if len(text) < floor or len(text) > CEILING * len(english) + 12:
         return True
     return _variety(text) < 0.4 <= _variety(english)
 
 
 def translate_lines(lines, locale, translate_batch):
     """Each line translated piece by piece; None where the translation lost a piece or the line.
+
+    Each piece is checked on its own as well: "*By the campfire* hey take cover" came back with the
+    scene whole and the request as "Desculpa." (sorry), long enough overall to pass.
 
     Leading punctuation (", good morning" after a narration) stays as it was and is not translated.
 
@@ -81,12 +93,16 @@ def translate_lines(lines, locale, translate_batch):
     out = []
     for line in lines:
         parts = pieces(line)
-        done = []
+        done, broken = [], False
         for _, text in parts:
             lead, core = split_lead(text)
-            done.append(lead + translated[core] if core else lead)
+            if not core:
+                done.append(lead)
+                continue
+            piece = _clean(translated[core])
+            broken = broken or lost(core, piece, locale)
+            done.append(lead + piece)
         whole = assemble(parts, done)
-        broken = any(_junk(piece) for piece, (_, text) in zip(done, parts) if split_lead(text)[1])
         out.append(None if broken or lost(line, whole, locale) else whole)
     return out
 

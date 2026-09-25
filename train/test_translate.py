@@ -30,6 +30,12 @@ def test_a_translation_that_lost_the_line_is_caught():
     assert lost("can you roast it on the furnace?", "", "ja")
 
 
+def test_chinese_and_japanese_are_measured_against_english_words():
+    assert not lost("A while later", "稍后", "zh-CN")
+    assert not lost("After the battle", "戦後", "ja")
+    assert lost("could you bring me the iron from the chest, please", "铁", "zh-CN")
+
+
 def test_a_translation_that_rambles_is_caught():
     assert lost("hug me", "abrace-me abrace-me abrace-me abrace-me abrace-me abrace-me", "pt")
     assert not lost("no no no no no no", "não não não não não não", "pt")
@@ -51,6 +57,24 @@ def test_punctuation_stays_where_it_was():
     assert parts == [(True, "kiss"), (False, ", good morning")]
     canned = {"kiss": "beijo", "good morning": "bom dia"}
     assert translate_lines(["*kiss*, good morning"], "pt", lambda texts: [canned[t] for t in texts]) == ["*beijo*, bom dia"]
+
+
+def test_a_subtitle_dash_is_removed_not_dropped():
+    canned = {"A while later": "Um tempo depois", "hey, collect the potatoes": "- Ei, colete as batatas."}
+    assert translate_lines(["*A while later* hey, collect the potatoes"], "pt",
+                           lambda texts: [canned[t] for t in texts]) == ["*Um tempo depois* Ei, colete as batatas."]
+
+
+def test_music_notes_around_a_piece_are_removed():
+    canned = {"At the market": "♪市場へ♪", "hey, please come along": "♪ お願いして来い"}
+    assert translate_lines(["*At the market* hey, please come along"], "ja",
+                           lambda texts: [canned[t] for t in texts]) == ["*市場へ* お願いして来い"]
+
+
+def test_a_piece_cut_short_loses_the_line():
+    canned = {"By the campfire": "Pelo fogo de acampamento", "hey take cover, please": "- Desculpa."}
+    assert translate_lines(["*By the campfire* hey take cover, please"], "pt",
+                           lambda texts: [canned[t] for t in texts]) == [None]
 
 
 def test_a_lost_piece_loses_the_line():

@@ -114,6 +114,27 @@ Ideas not taken yet: hard negatives mined for requests too (the router's runner-
 bi-encoder (options embedded once, as CLM does) to fold three models into one, which may lose fine
 distinctions; more phrasings per language for German and Russian.
 
+### Narration translation, measured (2026-09-25)
+
+All 1,295 English lines with asterisks, translated by NLLB-200 (600M) the old way (whole line) and the
+new way (`translate.py`: pieces, then checks). The new way keeps the asterisks in every line it keeps.
+
+| language | old: asterisks kept | old: music notes | new: lines dropped |
+| --- | --- | --- | --- |
+| pt | 153 (12%) | 1 | 19 (1.5%) |
+| es | 586 (45%) | 0 | 6 |
+| fr | 116 (9%) | 12 | 13 |
+| de | 347 (27%) | 0 | 9 |
+| ru | 778 (60%) | 0 | 21 |
+| zh-CN | 6 (0.5%) | 0 | 5 |
+| ja | 12 (1%) | 414 (32%) | 20 |
+
+Found while measuring, and fixed: NLLB puts a subtitle dash before good Portuguese translations ("- Coletem
+as batatas.") and music notes around Japanese narration, which are now stripped rather than the line
+dropped; Chinese and Japanese are measured in characters per English word ("A while later", 稍后).
+Left as NLLB's limit: words it does not know ("curtsy" as カッシー) and names it swaps ("Evangelia" as
+ジュリア). A larger NLLB (1.3B) may do better; not tried.
+
 ## What changed, version by version
 
 | version | data change | result on the play set |
