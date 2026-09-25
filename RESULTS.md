@@ -8,8 +8,12 @@ same size. "Held-out" is the built pool's held-out phrasings.
 
 | date | pipeline | lines | all | lohrel | zeh | talk | request | unseen | notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-09-25 | hybrid: coarse-v8 + route-v4 + clean-56m-v14 | 179 | pending | | | | | | +20 lines per skill in the user's style (dialogues_lohrel.py) and his play's contrasts |
-| 2026-09-25 | hybrid: coarse-v7 + route-v2 + clean-56m-v12 (shipped) | 179 | 0.899 | 0.887 | 0.964 | 0.917 | 0.880 | | baseline after 17 more playtest lines; "*I hug her*" and "*I kiss her*" relabelled HUG and KISS (the user's intent) |
+| 2026-09-25 | same, in the mod (HybridPlayParityTest) | 179 | 0.950 | 0.954 | 0.929 | 0.976 | 0.924 | | the shipped v12 reads 0.911 there |
+| 2026-09-25 | hybrid: coarse-v7 + route-v4 + clean-56m-v14 | 179 | 0.944 | 0.947 | 0.929 | 0.964 | 0.924 | 0.940 | **shipped**: the old gate with the new router and skills; still missed: "I'm going to take a bath" → BATH, "you should eat too" → talk, "Love you! *kiss*" → talk |
+| 2026-09-25 | hybrid: coarse-v8 + route-v4 + clean-56m-v14 | 179 | 0.933 | 0.940 | 0.893 | 0.952 | 0.913 | 0.929 | all new; gate v8 loses "follow me dude" and others |
+| 2026-09-25 | hybrid: coarse-v8 + route-v2 + clean-56m-v14 | 179 | 0.894 | 0.894 | 0.893 | 0.893 | 0.891 | 0.887 | |
+| 2026-09-25 | hybrid: coarse-v8 + route-v4 + clean-56m-v12 | 179 | 0.899 | 0.901 | 0.893 | 0.929 | 0.870 | 0.893 | |
+| 2026-09-25 | hybrid: coarse-v7 + route-v2 + clean-56m-v12 (shipped until v14) | 179 | 0.899 | 0.887 | 0.964 | 0.917 | 0.880 | | baseline after 17 more playtest lines; "*I hug her*" and "*I kiss her*" relabelled HUG and KISS (the user's intent) |
 | 2026-09-25 | hybrid: coarse-v7 + route-v3 + clean-56m-v12 | 160 | 0.938 | 0.932 | 0.964 | 0.937 | 0.936 | 0.933 | router v3 alone: +1 line |
 | 2026-09-25 | hybrid: coarse-v7 + route-v3 + clean-56m-v13 | 160 | 0.931 | 0.939 | 0.893 | 0.937 | 0.923 | 0.926 | skills v13 loses two of Zeh's lines: not shipped |
 | 2026-09-25 | hybrid: coarse-v7 + route-v2 + clean-56m-v13 | 160 | 0.925 | 0.932 | 0.893 | 0.949 | 0.897 | 0.919 | |
