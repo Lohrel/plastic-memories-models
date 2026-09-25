@@ -20,8 +20,8 @@ CATEGORIES = {
                  "hands, dancing, singing, a playful shove, petting animals, her gifts",
     "TALKING": "nothing is asked of her: chat, greetings, hints, questions about her or the world, or the "
                "player's own doings and plans",
-    "BEYOND": "the player asks her for what no villager could do: hurt a person, build, fly, travel to other "
-              "worlds, make things appear",
+    "BEYOND": "the player asks her for what no villager could do: hurt or rob someone, destroy, build, fly, "
+              "change the weather, travel to other worlds, make things appear",
 }
 
 # Stage 2, per category. The option's name is shown before its description ("GATHERING: ..."), so a

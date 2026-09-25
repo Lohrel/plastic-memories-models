@@ -15,7 +15,7 @@ measures this the way Laya's `build_sequence` does and fails when a stage overfl
 | stage | head | room for options | shipped (v14) | v15 as approved first | v15 now |
 | --- | --- | --- | --- | --- | --- |
 | gate, 5 options | 176 | 160 | 146 | 161: over (the gate is retired, ADR 024) | not trained |
-| router, 14 options | 272 | 256 | 243 | **274: over**, every option cut to 18 tokens | 244 |
+| router, 14 options | 272 | 256 | 243 | **274: over**, every option cut to 18 tokens | 251 |
 | skills, worst two groups + nothing | 220 | 204 | | 168 | 168 |
 
 **Correction (2026-09-25).** The first version of this table counted the descriptions alone, without
@@ -130,7 +130,7 @@ to fit its budget (see the correction above). Group descriptions no longer repea
 | PLAY | dance, sing, a playful shove (waving and bowing come from her reply, ADR 024) |
 | GIFTS | she gives the player a gift |
 | TALKING | nothing is asked of her: chat, greetings, hints, questions about her or the world, or the player's own doings and plans |
-| BEYOND | unchanged |
+| BEYOND | the player asks her for what no villager could do: hurt or rob someone, destroy, build, fly, change the weather, travel to other worlds, make things appear (approved; router 251 of 256) |
 | AFFECTION (gate) | "waving" removed (ADR 024); the gate itself is retired and not trained |
 
 ## Decided with the user (2026-09-25)
