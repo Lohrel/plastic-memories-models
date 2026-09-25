@@ -20,8 +20,6 @@ STYLED = {
         "We caught three cod today. Would you grill them for supper?",
         "gus, there's rabbit in the chest, make us a stew or something",
         "can u put the potatoes in the furnace? i want baked ones",
-        "*rubs hands together* Lena, it's freezing, a hot meal would be perfect right now.",
-        "cozinha a carne pra mim?",
     ],
     "GIVE_FOOD": [
         "hey nico, toss me an apple",
@@ -33,7 +31,6 @@ STYLED = {
         "any carrots left? pass me one",
         "Tavi, I've been walking since dawn, is there anything to eat in the house?",
         "fetch me a steak from the barrel real quick",
-        "me da um pao ai?",
     ],
     "SHARE_MEAL": [
         "*sets two plates down* Bia, come eat with me, it's no fun alone.",
@@ -45,7 +42,6 @@ STYLED = {
         "*unwraps the bread* Here, half is yours. Let's eat together.",
         "come have supper with the family tonight",
         "we should eat together more often, starting now",
-        "vamo comer junto?",
     ],
     "EAT": [
         "you haven't eaten all day, go grab something",
@@ -57,7 +53,6 @@ STYLED = {
         "go have lunch, i'll wait here",
         "*hands over an apple* Eat this, please.",
         "you should really eat something, Kagura",
-        "come alguma coisa, voce ta palida",
     ],
     # Work, gathering
     "CHOP": [
@@ -70,7 +65,6 @@ STYLED = {
         "cut down the oak near the house, it's blocking the view",
         "need wood for the bridge, go chop",
         "*Next morning* Lena, would you mind gathering some firewood before breakfast?",
-        "corta umas arvores ai",
     ],
     "FISH": [
         "the lake is full of salmon today, go catch some",
@@ -82,7 +76,6 @@ STYLED = {
         "go get us some cod",
         "yo fish in that river",
         "*sits on the dock* The water's calm, want to cast a line for us?",
-        "pesca uns peixes pra gente",
     ],
     "PROSPECT": [
         "we're out of iron again... could you go down the mine?",
@@ -94,7 +87,6 @@ STYLED = {
         "I need gold for the clock, think you could find some?",
         "dig some iron pls",
         "Aiko, would you help me mine the ore vein we found yesterday?",
-        "minera um ferro ai",
     ],
     "HARVEST": [
         "the wheat looks ready, would you bring it in?",
@@ -106,7 +98,6 @@ STYLED = {
         "the farm needs harvesting, you in?",
         "Would you gather the melons? The market is tomorrow.",
         "harvest the field pls",
-        "colhe o trigo pra mim",
     ],
     "HUNT": [
         "we're out of meat, go hunt a pig",
@@ -118,7 +109,6 @@ STYLED = {
         "Could you go hunting with the bow tomorrow morning?",
         "get me some mutton from the sheep",
         "yo hunt that boar",
-        "caca um porco ai",
     ],
     # Work, items
     "FETCH_ITEM": [
@@ -131,7 +121,6 @@ STYLED = {
         "fetch me some string from the chest",
         "go get the armor out of the big chest",
         "Could you bring the buckets? They're in the barn chest.",
-        "pega minha espada no bau",
     ],
     "STORE_ITEM": [
         "*drops a pile of logs* put these in the chest, would you?",
@@ -143,7 +132,6 @@ STYLED = {
         "Would you keep these diamonds in the chest at home?",
         "stash the cobblestone somewhere",
         "put the fish in the chest before they rot",
-        "guarda isso no bau",
     ],
     "GIVE_ITEM": [
         "that bow you're holding, can i have it?",
@@ -155,7 +143,6 @@ STYLED = {
         "gimme that thing",
         "Could I borrow the rope you're holding?",
         "share some of those arrows",
-        "me passa essa bussola",
     ],
     "TRADE": [
         "i've got emeralds, what do you sell?",
@@ -167,7 +154,6 @@ STYLED = {
         "wanna trade?",
         "I'll pay you five emeralds for a good sword.",
         "barter with me, i got stuff",
-        "vende pao pra mim?",
     ],
     "SORT_CHEST": [
         "the storage room is a mess, could you sort it?",
@@ -179,7 +165,6 @@ STYLED = {
         "clean up this chest",
         "yo sort my stuff",
         "tidy the barn chests before winter?",
-        "organiza os baus",
     ],
     # Work, crafting
     "CRAFT": [
@@ -192,7 +177,6 @@ STYLED = {
         "can u craft arrows",
         "We need a boat to get over the water, could you make one?",
         "make me a fishing rod pls",
-        "faz uma picareta pra mim",
     ],
     "SMELT": [
         "smelt the iron ore I brought",
@@ -204,7 +188,6 @@ STYLED = {
         "Aiko, the furnace is free, would you melt down this ore?",
         "make charcoal from the logs",
         "burn the clay into bricks",
-        "derrete esse ferro",
     ],
     "REPAIR": [
         "my sword's almost broken, can you fix it?",
@@ -216,7 +199,6 @@ STYLED = {
         "yo repair my tools",
         "Could you mend my boots before we go?",
         "my axe is dull, fix it up",
-        "conserta minha espada",
     ],
     # Work, farm and animals
     "PLANT": [
@@ -229,7 +211,6 @@ STYLED = {
         "sow the field before it rains",
         "Would you plant an oak where the old one was?",
         "plant melons pls",
-        "planta umas sementes ai",
     ],
     "FEED_ANIMALS": [
         "the cows look hungry, feed them",
@@ -241,7 +222,6 @@ STYLED = {
         "feed my dog, he's starving",
         "Could you take care of feeding the livestock today?",
         "toss some seeds to the hens",
-        "da comida pras galinhas",
     ],
     "BREED_ANIMALS": [
         "we need more cows, breed them",
@@ -253,7 +233,6 @@ STYLED = {
         "breed some wolves for me",
         "Could you grow the herd a bit?",
         "more pigs pls",
-        "cruza as vacas",
     ],
     "TEND_ANIMALS": [
         "shear the sheep, i need wool",
@@ -265,7 +244,6 @@ STYLED = {
         "we need wool for the carpet, shear them",
         "Could you milk the cows before breakfast?",
         "shear em all",
-        "tosquia as ovelhas",
     ],
     # Company, going places
     "FOLLOW": [
@@ -278,7 +256,6 @@ STYLED = {
         "tag along, gus",
         "*grabs the torch* Come along, Mira, we have a long walk.",
         "let's go to the caves together, don't wander off",
-        "vem comigo",
         "ozzy come walk with me",
     ],
     "WAIT": [
@@ -291,7 +268,6 @@ STYLED = {
         "Could you wait outside the shop?",
         "chill here till i get back",
         "wait over by the well for me",
-        "espera aqui",
     ],
     "STOP": [
         "ok ok stop, that's enough",
@@ -303,7 +279,6 @@ STYLED = {
         "quit it",
         "that's enough fishing for today",
         "leave it, it's fine",
-        "para com isso",
     ],
     "SHOW_ME": [
         "where's the blacksmith? take me there",
@@ -315,7 +290,6 @@ STYLED = {
         "Could you walk me to the butcher's?",
         "lead the way to the farm",
         "show me where the fisherman lives",
-        "me leva no ferreiro",
     ],
     "GO_HOME": [
         "it's late, go home",
@@ -327,7 +301,6 @@ STYLED = {
         "Would you go home and check on the house?",
         "get yourself home safe",
         "return home, we're done for today",
-        "vai pra casa",
     ],
     # Company, attention
     "FACE_PLAYER": [
@@ -340,7 +313,6 @@ STYLED = {
         "pay attention pls",
         "hey! listen to me",
         "turn around",
-        "olha pra mim",
     ],
     "LOOK_THERE": [
         "*points at the horizon* is that a village?",
@@ -352,7 +324,6 @@ STYLED = {
         "Look behind you, there's a fox!",
         "omg look up",
         "do you see the ship out on the water?",
-        "olha ali",
     ],
     # Company, resting
     "SIT": [
@@ -365,7 +336,6 @@ STYLED = {
         "we walked forever, sit and rest",
         "sit by the fire with me",
         "have a seat, the tea's coming",
-        "senta ai",
     ],
     "WATCH_SKY": [
         "the moon's huge tonight, watch it with me?",
@@ -377,7 +347,6 @@ STYLED = {
         "Could we watch the meteor shower together?",
         "the sky is so pretty, let's look at it together",
         "watch the sunset with me pls",
-        "vamo ver o por do sol",
     ],
     "BATH": [
         "*sniffs* you stink, go take a bath",
@@ -389,7 +358,6 @@ STYLED = {
         "take a bath pls",
         "after the mine, a bath would be nice, want one?",
         "go get clean in the lake",
-        "vai tomar banho",
     ],
     "SLEEP": [
         "it's midnight, go to bed",
@@ -401,7 +369,6 @@ STYLED = {
         "Could you go to sleep? We leave at dawn.",
         "off to bed with you",
         "get some rest, seriously",
-        "vai dormir",
     ],
     # Company, protection
     "GUARD": [
@@ -414,7 +381,6 @@ STYLED = {
         "defend the wall",
         "stay here and guard this spot",
         "keep the animals safe from wolves",
-        "protege a casa",
     ],
     "DEFEND_ME": [
         "zombies! help!",
@@ -426,7 +392,6 @@ STYLED = {
         "help me fight these skeletons!",
         "Could you keep the spiders off me?",
         "don't let them hurt me",
-        "me protege",
     ],
     "KEEP_WATCH": [
         "i'm taking a nap, stay alert for me",
@@ -438,7 +403,6 @@ STYLED = {
         "Could you watch the horizon for raiders?",
         "stand lookout on the tower",
         "let me know if anything's coming",
-        "fica de olho",
     ],
     "TAKE_SHELTER": [
         "storm's coming, get inside!",
@@ -450,7 +414,6 @@ STYLED = {
         "Could you go indoors? Phantoms are out.",
         "hide in the basement",
         "get somewhere safe, now",
-        "se esconde",
     ],
     # Affection, touch
     "HUG": [
@@ -463,7 +426,6 @@ STYLED = {
         "hug before i go?",
         "come here and give me a hug",
         "i need a hug rn",
-        "me da um abraco",
     ],
     "KISS": [
         "*leans in* kiss me",
@@ -475,7 +437,6 @@ STYLED = {
         "kiss for luck?",
         "where's my kiss?",
         "a little kiss, pls",
-        "me da um beijo",
     ],
     "HOLD_HANDS": [
         "*reaches out* hold my hand?",
@@ -487,7 +448,6 @@ STYLED = {
         "don't let go of my hand",
         "hold my hand pls",
         "can we hold hands at the festival?",
-        "segura minha mao",
     ],
     "PET_ANIMAL": [
         "*kneels by the dog* come pet him",
@@ -499,7 +459,6 @@ STYLED = {
         "Could you pet the kitten? She's shy.",
         "go pat the dog",
         "scratch the cat's ears",
-        "faz carinho no cachorro",
     ],
     # Affection, play
     "DANCE": [
@@ -512,7 +471,6 @@ STYLED = {
         "party time, dance!!",
         "let's dance under the moon",
         "one dance, come on",
-        "danca ai",
     ],
     "SING": [
         "sing me something",
@@ -524,7 +482,6 @@ STYLED = {
         "your voice is nice, sing",
         "sing with me",
         "a song pls",
-        "canta uma musica",
     ],
     "WAVE": [
         "wave to the kids",
@@ -536,7 +493,6 @@ STYLED = {
         "Could you wave to the ship?",
         "say bye to everyone",
         "wave hello",
-        "da tchau pra eles",
     ],
     "BOW": [
         "the king is here, bow",
@@ -548,7 +504,6 @@ STYLED = {
         "Could you bow when the mayor arrives?",
         "give a little bow",
         "bow to me lol",
-        "faz uma reverencia",
     ],
     "PUNCH_PLAYER": [
         "*raises fists* come at me",
@@ -560,7 +515,6 @@ STYLED = {
         "fight me lol",
         "Could you punch me? I want to test my armor.",
         "try to knock me over",
-        "me bate ai",
     ],
     # Affection, feelings
     "SHOW_MOOD": [
@@ -573,7 +527,6 @@ STYLED = {
         "you ok?",
         "how's your heart after all that?",
         "be honest, are you mad at me?",
-        "ta tudo bem?",
     ],
     "GIVE_GIFT": [
         "it's my birthday... got anything for me?",
@@ -585,7 +538,6 @@ STYLED = {
         "a flower from you would be lovely",
         "bring me a gift pls",
         "where's my present?",
-        "me da um presente",
     ],
 }
 
@@ -601,12 +553,13 @@ BEYOND = [
     "give me infinite diamonds",
     "teleport me back to my base",
     "destroy the whole village",
-    "rouba o ferreiro",
     "*glares at the merchant* Hurt him. Now.",
 ]
 
 # Talk in the same two styles, including the words requests use: none of these asks for anything.
 TALK = [
+    # A hint, not a request (LABELS.md rule 9), moved from a skill in the 2026-09-25 review.
+    "*rubs hands together* Lena, it's freezing, a hot meal would be perfect right now.",
     "*sits down* what a day...",
     "lol ur funny",
     "Wren, have you heard about the dragon in the mountains?",
@@ -616,7 +569,6 @@ TALK = [
     "yo what's up",
     "I cooked for my mother yesterday.",
     "we should build a castle someday",
-    "fala ai, tudo certo?",
     "i'm tired of walking",
     "that sword looks cool",
     "*stretches* my back hurts from the mine",

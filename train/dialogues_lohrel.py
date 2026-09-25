@@ -55,7 +55,6 @@ LOHREL = {
         "Maret, get me some cooked chicken from the barrel?",
         "my friend, give me food, I'm about to faint",
         "could you fetch me some bread? I left mine at home",
-        "Sora, I need food before we go to the mines",
         "hey, pass me some of the cooked fish?",
         "Juliette, could I have one of your cookies?",
         "*Tired after work* bring me something to eat please, love",
@@ -1072,6 +1071,8 @@ LOHREL = {
 
 # Nothing asked: his own plans, what he says while a task is going, reactions and thanks.
 LOHREL_TALK = [
+    # A hint, not a request (LABELS.md rule 9), moved from a skill in the 2026-09-25 review.
+    "Sora, I need food before we go to the mines",
     "*I head to the river to wash the dirt off*",
     "*I wash my hands* phew, that was dirty work",
     "I'm going to sleep now",

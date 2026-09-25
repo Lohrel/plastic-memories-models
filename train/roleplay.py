@@ -118,8 +118,7 @@ CORES = {
 # Requests already shaped as questions. These take no hedge: "can you do you have any food" is not
 # something anybody says.
 ASKED = {
-    "GIVE_FOOD": ["do you have any food", "have you got anything to eat",
-                  "is there anything to eat around here", "could i have something to eat",
+    "GIVE_FOOD": ["do you have any food", "have you got anything to eat", "could i have something to eat",
                   "any chance of some food"],
     "COOK": ["could you cook something", "any chance of a hot meal",
              "is there anything you could cook"],
@@ -192,7 +191,6 @@ CORES.update({
                   "pick me a flower"],
 })
 ASKED.update({
-    "EAT": ["have you eaten yet", "aren't you hungry"],
     "CRAFT": ["could you make me a shield", "can you craft a bed"],
     "FETCH_ITEM": ["could you bring me the iron from the chest", "can you get my bow"],
     "SING": ["will you sing for me", "do you know any songs"],
@@ -526,6 +524,9 @@ HINTS = [
 
 # Lines that ask for nothing. Most of roleplay is this, so most of the corpus is too.
 TALK = [
+    # Questions about her or the world, not requests (LABELS.md rule 10; she answers from what she
+    # knows, ADR 025 in the mod). Were EAT and GIVE_FOOD questions until the 2026-09-25 review.
+    "have you eaten yet", "aren't you hungry", "is there anything to eat around here",
     # Greetings and farewells: the commonest thing anyone types, and the easiest to mistake.
     "hello", "hi", "hey", "hello there", "good morning", "good evening", "greetings",
     "hi again", "morning", "evening", "goodbye", "see you later",

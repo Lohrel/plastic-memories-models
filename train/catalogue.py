@@ -20,9 +20,11 @@ SKILLS = {
     "COOK": ("cook raw food at a furnace and bring the cooked meal to the player", roleplay.requests("COOK", PER_SKILL)),
     "GIVE_FOOD": ("give the player food for the player to eat, fetched from a nearby chest if the player carries none",
                   roleplay.requests("GIVE_FOOD", PER_SKILL)),
-    # Sharing a meal is her eating with the player: one skill (2026-09-25 wording study).
+    # Sharing a meal is her eating with the player: one skill (2026-09-25 wording study). Two skills'
+    # hand-written lines, so a third of the usual wrappings each keeps it near its neighbours' size
+    # (208 lines; 374 at full count, beside COOK's 190 and GIVE_FOOD's 175, which it was confused with).
     "EAT": ("eat something herself, alone or together with the player",
-            roleplay.requests("EAT", PER_SKILL) + roleplay.requests("SHARE_MEAL", PER_SKILL)
+            roleplay.requests("EAT", PER_SKILL // 3) + roleplay.requests("SHARE_MEAL", PER_SKILL // 3)
             + dialogues_actor.asked_lines("EAT")),
     "CHOP": ("cut down trees, gather wood or logs", roleplay.requests("CHOP", PER_SKILL)),
     "FISH": ("catch fish at a river or lake", roleplay.requests("FISH", PER_SKILL)),

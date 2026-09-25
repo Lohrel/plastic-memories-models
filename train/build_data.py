@@ -17,6 +17,7 @@ import json
 import random
 from pathlib import Path
 
+import dialogues_pt
 import roleplay
 import taxonomy
 import translate
@@ -98,6 +99,12 @@ def skill_examples(with_translations):
     # model learns them as "nothing", see build().
     english += [(phrasing, taxonomy.BEYOND, SKILLS["NONE"][0]) for phrasing in BEYOND]
     rows = [(text, "en", label, description, text, text in written) for text, label, description in english]
+    # Written in Portuguese already: added as it is, never translated.
+    native = [(line, skill) for skill, lines in dialogues_pt.PT.items() for line in lines]
+    native += [(line, "NONE") for line in dialogues_pt.PT_TALK]
+    native += [(line, taxonomy.BEYOND) for line in dialogues_pt.PT_BEYOND]
+    rows += [(line, "pt", label, SKILLS["NONE" if label == taxonomy.BEYOND else label][0], line, True)
+             for line, label in native]
     if not with_translations:
         return rows
 
