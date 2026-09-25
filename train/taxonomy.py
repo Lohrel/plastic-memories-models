@@ -11,27 +11,29 @@ mod answers it in character as beyond her for now.
 
 # Stage 1. TALKING and BEYOND end the cascade: nothing is asked for, or nothing she could ever do.
 CATEGORIES = {
-    "WORK": "the player asks her to do work: food and eating, gathering, fetching or putting away "
-            "items, crafting, farming and animals",
-    "COMPANY": "the player asks her to come along, go somewhere, stay, stop, rest, look at "
-               "something, or keep them safe",
-    "AFFECTION": "the player asks her for affection or play, or gives it for her to return: a hug, a "
-                 "kiss, a dance, a song, a greeting, a playful shove, petting an animal, or a gift from her",
-    "TALKING": "nothing is asked of her: the player is talking, asking questions, or telling what they "
-               "themselves are doing or will do",
-    "BEYOND": "the player asks her for something no villager could do: attack or kill someone, build, "
-              "fly, travel to other worlds, or make things appear",
+    # Written to the gate's token budget (PROMPTS.md): 149 of 176, every option under 48.
+    "WORK": "the player asks her to work: food and eating, gathering, fetching or storing items, crafting, "
+            "farming, animals",
+    "COMPANY": "the player asks her to come along, go somewhere, stay, stop, rest, bathe, look at something, "
+               "or keep them safe",
+    "AFFECTION": "the player asks her for affection or play, or gives it to return: hugs, kisses, holding "
+                 "hands, dancing, singing, waving, a playful shove, petting animals, her gifts",
+    "TALKING": "nothing is asked of her: chatting, greetings, questions about her or the world, hints, or "
+               "the player telling what they themselves do or will do",
+    "BEYOND": "the player asks her for what no villager could do: hurt a person, build, fly, travel to other "
+              "worlds, make things appear",
 }
 
 # Stage 2, per category.
 GROUPS = {
     "FOOD": ("WORK", "food: cooking, handing the player food, or her eating, alone or with the player"),
-    "GATHERING": ("WORK", "gathering: wood, fish, ore, crops, hunting"),
-    "ITEMS": ("WORK", "items: fetching something from a chest, putting things away, giving, trading, "
-                      "sorting"),
+    "GATHERING": ("WORK", "gathering: wood, fish, ore, hunting"),
+    "ITEMS": ("WORK", "items: fetching something from a chest, putting things away, handing over "
+                      "something she carries, trading, sorting"),
     "CRAFTING": ("WORK", "crafting: making, smelting or repairing an item"),
-    "FARM": ("WORK", "farm and animals: planting, feeding, breeding, shearing or milking"),
-    "GOING": ("COMPANY", "going places: follow, wait, stop, lead the way, go home"),
+    "FARM": ("WORK", "crops and animals: harvesting, planting, feeding, breeding, shearing or milking"),
+    "GOING": ("COMPANY", "going places: follow, wait, stop what she is doing, lead the way, go home on "
+                         "her own"),
     "ATTENTION": ("COMPANY", "attention: look at the player, or at something they point out"),
     "RESTING": ("COMPANY", "resting: sit, sleep, bathe, watch the sky"),
     "PROTECTION": ("COMPANY", "protection: guard a place, defend the player, keep watch, take shelter"),
@@ -43,12 +45,11 @@ GROUPS = {
 # Stage 3: which group each skill lives in. Built skills are marked in the mod, not here.
 GROUP_OF = {
     "COOK": "FOOD", "GIVE_FOOD": "FOOD", "EAT": "FOOD",
-    "CHOP": "GATHERING", "FISH": "GATHERING", "PROSPECT": "GATHERING", "HARVEST": "GATHERING",
-    "HUNT": "GATHERING",
+    "CHOP": "GATHERING", "FISH": "GATHERING", "PROSPECT": "GATHERING", "HUNT": "GATHERING",
     "FETCH_ITEM": "ITEMS", "STORE_ITEM": "ITEMS", "GIVE_ITEM": "ITEMS", "TRADE": "ITEMS",
     "SORT_CHEST": "ITEMS",
     "CRAFT": "CRAFTING", "SMELT": "CRAFTING", "REPAIR": "CRAFTING",
-    "PLANT": "FARM", "FEED_ANIMALS": "FARM", "BREED_ANIMALS": "FARM", "TEND_ANIMALS": "FARM",
+    "HARVEST": "FARM", "PLANT": "FARM", "FEED_ANIMALS": "FARM", "BREED_ANIMALS": "FARM", "TEND_ANIMALS": "FARM",
     "FOLLOW": "GOING", "WAIT": "GOING", "STOP": "GOING", "SHOW_ME": "GOING", "GO_HOME": "GOING",
     "FACE_PLAYER": "ATTENTION", "LOOK_THERE": "ATTENTION",
     "SIT": "RESTING", "WATCH_SKY": "RESTING", "BATH": "RESTING", "SLEEP": "RESTING",

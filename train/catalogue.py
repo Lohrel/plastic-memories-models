@@ -18,7 +18,7 @@ TALK = 500
 
 SKILLS = {
     "COOK": ("cook raw food at a furnace and bring the cooked meal to the player", roleplay.requests("COOK", PER_SKILL)),
-    "GIVE_FOOD": ("give the player food for the player to eat, fetching it from a nearby chest if they carry none",
+    "GIVE_FOOD": ("give the player food for the player to eat, fetched from a nearby chest if the player carries none",
                   roleplay.requests("GIVE_FOOD", PER_SKILL)),
     # Sharing a meal is her eating with the player: one skill (2026-09-25 wording study).
     "EAT": ("eat something herself, alone or together with the player",
@@ -27,11 +27,11 @@ SKILLS = {
     "CHOP": ("cut down trees, gather wood or logs", roleplay.requests("CHOP", PER_SKILL)),
     "FISH": ("catch fish at a river or lake", roleplay.requests("FISH", PER_SKILL)),
     "PROSPECT": ("mine for ore, stone or coal", roleplay.requests("PROSPECT", PER_SKILL)),
-    "HARVEST": ("farm: harvest crops, wheat, or replant a field", roleplay.requests("HARVEST", PER_SKILL)),
+    "HARVEST": ("harvest ripe crops, such as wheat or carrots", roleplay.requests("HARVEST", PER_SKILL)),
     "HUNT": ("hunt animals for meat", roleplay.requests("HUNT", PER_SKILL)),
     "FETCH_ITEM": ("bring the player a particular item from a chest or storage", roleplay.requests("FETCH_ITEM", PER_SKILL)),
     "STORE_ITEM": ("put items away in a chest", roleplay.requests("STORE_ITEM", PER_SKILL)),
-    "GIVE_ITEM": ("give the player something they are carrying", roleplay.requests("GIVE_ITEM", PER_SKILL)),
+    "GIVE_ITEM": ("give the player something from her own pack", roleplay.requests("GIVE_ITEM", PER_SKILL)),
     "TRADE": ("buy or sell goods, barter, do business", roleplay.requests("TRADE", PER_SKILL)),
     "SORT_CHEST": ("sort or tidy up a chest", roleplay.requests("SORT_CHEST", PER_SKILL)),
     "CRAFT": ("craft or make an item", roleplay.requests("CRAFT", PER_SKILL)),
@@ -43,9 +43,9 @@ SKILLS = {
     "TEND_ANIMALS": ("shear sheep or milk cows", roleplay.requests("TEND_ANIMALS", PER_SKILL)),
     "FOLLOW": ("come along with the player, follow them", roleplay.requests("FOLLOW", PER_SKILL)),
     "WAIT": ("go and wait in a spot, here or over there, and stay until told otherwise", roleplay.requests("WAIT", PER_SKILL)),
-    "STOP": ("stop whatever you are doing right now", roleplay.requests("STOP", PER_SKILL)),
+    "STOP": ("stop whatever is being done right now", roleplay.requests("STOP", PER_SKILL)),
     "SHOW_ME": ("show the player the way somewhere, lead them to a place", roleplay.requests("SHOW_ME", PER_SKILL)),
-    "GO_HOME": ("go back home", roleplay.requests("GO_HOME", PER_SKILL)),
+    "GO_HOME": ("go back home on her own", roleplay.requests("GO_HOME", PER_SKILL)),
     "FACE_PLAYER": ("turn to face the player, pay attention", roleplay.requests("FACE_PLAYER", PER_SKILL)),
     "LOOK_THERE": ("look at what the player is pointing at", roleplay.requests("LOOK_THERE", PER_SKILL)),
     "SIT": ("sit down, take a seat", roleplay.requests("SIT", PER_SKILL)),
@@ -58,17 +58,17 @@ SKILLS = {
     "TAKE_SHELTER": ("get indoors or somewhere safe", roleplay.requests("TAKE_SHELTER", PER_SKILL)),
     "HUG": ("hug the player, or hug them back", roleplay.requests("HUG", PER_SKILL)),
     "KISS": ("kiss the player, or kiss them back", roleplay.requests("KISS", PER_SKILL)),
-    "HOLD_HANDS": ("hold the player's hand", roleplay.requests("HOLD_HANDS", PER_SKILL)),
+    "HOLD_HANDS": ("hold the player's hand, or take the hand they offer", roleplay.requests("HOLD_HANDS", PER_SKILL)),
     "PET_ANIMAL": ("pet or stroke an animal, a dog, a cat", roleplay.requests("PET_ANIMAL", PER_SKILL)),
     "DANCE": ("dance, celebrate", roleplay.requests("DANCE", PER_SKILL)),
     "SING": ("sing a song", roleplay.requests("SING", PER_SKILL)),
-    "WAVE": ("wave or greet the player", roleplay.requests("WAVE", PER_SKILL)),
+    "WAVE": ("wave at the player", roleplay.requests("WAVE", PER_SKILL)),
     "BOW": ("bow to the player, or curtsy", roleplay.requests("BOW", PER_SKILL)),
     "PUNCH_PLAYER": ("hit or punch the player who asked", roleplay.requests("PUNCH_PLAYER", PER_SKILL)),
     "GIVE_GIFT": ("give the player a gift, such as a flower", roleplay.requests("GIVE_GIFT", PER_SKILL)),
     # "How are you?" is conversation: the reply answers it (SHOW_MOOD folded in, 2026-09-25).
-    "NONE": ("nothing is asked of her: greetings, small talk, questions, or the player telling what they "
-             "themselves are doing or will do",
+    "NONE": ("nothing is asked of her: greetings, small talk, questions about her or the world, hints, or "
+             "the player telling what they themselves are doing or will do",
              roleplay.talk(TALK) + roleplay.requests("SHOW_MOOD", PER_SKILL) + dialogues_actor.own_lines()),
 }
 
