@@ -31,7 +31,7 @@ STYLED = {
         "any carrots left? pass me one",
         "Tavi, I've been walking since dawn, is there anything to eat in the house?",
         "fetch me a steak from the barrel real quick",
-     "get me some mutton from the sheep",
+        "get me some mutton from the sheep",
     ],
     "SHARE_MEAL": [
         "*sets two plates down* Bia, come eat with me, it's no fun alone.",
@@ -112,7 +112,11 @@ STYLED = {
         "fetch me some string from the chest",
         "go get the armor out of the big chest",
         "Could you bring the buckets? They're in the barn chest.",
-     "get me redstone from the cave", "I need gold for the clock, think you could find some?", "get me like 20 logs", "Boris, the fireplace is almost out of wood, could you fix that?", "*Next morning* Lena, would you mind gathering some firewood before breakfast?",
+        "get me redstone from the cave",
+        "I need gold for the clock, think you could find some?",
+        "get me like 20 logs",
+        "Boris, the fireplace is almost out of wood, could you fix that?",
+        "*Next morning* Lena, would you mind gathering some firewood before breakfast?",
     ],
     "STORE_ITEM": [
         "*drops a pile of logs* put these in the chest, would you?",
@@ -137,12 +141,10 @@ STYLED = {
         "share some of those arrows",
     ],
     "TRADE": [
-        "i've got emeralds, what do you sell?",
         "trade me some bread for this wheat?",
         "Would you sell me that enchanted book?",
         "let's make a deal, my iron for your leather",
         "*jingles a pouch* I'm buying, if you're selling.",
-        "how much for the saddle",
         "wanna trade?",
         "I'll pay you five emeralds for a good sword.",
         "barter with me, i got stuff",
@@ -571,6 +573,8 @@ TALK = [
     "The forest is full of rabbits, bring one back?",
     "*spots a deer* Nico, think you could catch that for supper?",
     "winter's close, Wren. We'll need a lot more logs.",
+    "i've got emeralds, what do you sell?",
+    "how much for the saddle",
 ]
 
 

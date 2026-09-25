@@ -115,6 +115,8 @@ to fit its budget (see the correction above). Group descriptions no longer repea
 | where | now |
 | --- | --- |
 | CHOP | cut down trees for their wood |
+| FETCH_ITEM | bring the player an item or material they ask for, from storage |
+| GIVE_FOOD | give the player food to eat, from her pack or the kitchen |
 | FOOD | cooking, handing the player food, or her eating, alone or with the player |
 | GATHERING | chopping trees, fishing, mining, hunting |
 | ITEMS | fetching from storage, putting things away, handing over what she carries, trading, sorting |

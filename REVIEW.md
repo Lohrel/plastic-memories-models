@@ -119,6 +119,50 @@ longer names them (they come from her reply, ADR 024); their lines are relabelle
 The rest reads right: requests in every form, together is the skill, suggestions are requests, and
 the players' own terse lines ("yo axe time", "dig dig", "hunting time").
 
+## ITEMS: FETCH_ITEM, STORE_ITEM, GIVE_ITEM, TRADE, SORT_CHEST (2026-09-25)
+
+Read: 940 lines. FETCH_ITEM 198 (103 written), STORE_ITEM 190 (79), GIVE_ITEM 172 (59), TRADE 190
+(81), SORT_CHEST 190 (77).
+
+### Applied
+
+- Food asked for is GIVE_FOOD (rule 7), three lines were FETCH_ITEM: "love, go get the bread from the
+  kitchen chest?", "Would you fetch the cake mix from the pantry chest?", "Hana, would you bring the
+  golden apple from the vault?".
+- A bare need is a hint (rule 9, as decided for GATHERING): "I need the map, it's in the chest at
+  home." is nothing asked. "*points at the house* My book is in the chest by the bed." points, and
+  stays FETCH_ITEM.
+- Questions about her wares or prices are nothing asked (rule 10), as "quanto custa isso" already
+  was: "how much for the saddle", "what are you selling" (and its generated wrappings), "what u
+  selling", "Sora, do you trade in books?", "i've got emeralds, what do you sell?", eleven lines in
+  all. Offers and asks stay TRADE ("sell me some bread", "let's trade"); TRADE stays recognised and
+  unbuilt.
+- Moved with the mover now refusing to add a label a dict lacks (the duplicate-key bug), and checked
+  in the built catalogue: every line under its planned label, no duplicate keys.
+
+### Fine
+
+STORE_ITEM and SORT_CHEST read right throughout, terse lines included ("tidy", "stash this", "Our
+storage needs sorting, Jonah."). GIVE_ITEM asks for what she carries or holds.
+
+### Decided with the user
+
+- **Wording (approved).** FETCH_ITEM read "bring the player a particular item from a chest or storage" and
+  GIVE_FOOD "give the player food for the player to eat, fetched from a nearby chest if the player
+  carries none", while their lines include "go get wood from the forest" (rule 7) and she will look
+  in storage and the kitchen (ADR 025). Now: FETCH_ITEM "bring the player an item or material they
+  ask for, from storage"; GIVE_FOOD "give the player food to eat, from her pack or the kitchen".
+  Measured: the worst two groups come to 170 of 204 tokens.
+
+### For the mod
+
+- The direction tells her what she agreed to by swapping "herself" for "yourself" in the skill's
+  wording, and nothing else: GIVE_ITEM ("from her own pack") and GO_HOME ("on her own") reach her as
+  "you agreed to give the player something from her own pack". The swap should cover "her" and "she"
+  as whole words; to do with the mod's wording update for v15.
+- Left for the GIFTS review: "Juliette, give me one of your flowers?" is GIVE_ITEM, "give me a
+  flower" GIVE_GIFT.
+
 ## Generator fixes (step 4)
 
 Counted across the whole catalogue:

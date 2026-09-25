@@ -158,7 +158,7 @@ CORES.update({
     "GIVE_ITEM": ["give me that", "hand it over", "pass me that", "give me what you're holding",
                   "let me have one of those", "toss me that"],
     "TRADE": ["trade with me", "let's make a deal", "sell me some bread", "i want to buy your wheat",
-              "what will you sell me", "let's barter", "buy these from me"],
+              "let's barter", "buy these from me"],
     "SORT_CHEST": ["sort the chest", "organise the storage", "tidy up the chests", "clean up this chest",
                    "put everything in order", "sort out the barrels"],
     "CRAFT": ["craft me a pickaxe", "make me a bed", "build me a crafting table", "make some torches",
@@ -195,7 +195,7 @@ ASKED.update({
     "CRAFT": ["could you make me a shield", "can you craft a bed"],
     "SING": ["will you sing for me", "do you know any songs"],
     "HOLD_HANDS": ["can i hold your hand", "will you hold my hand"],
-    "TRADE": ["what are you selling", "would you trade with me"],
+    "TRADE": ["would you trade with me"],
     "SLEEP": ["shouldn't you be in bed", "why don't you get some sleep"],
     "KEEP_WATCH": ["could you keep watch tonight"],
 })
@@ -203,7 +203,7 @@ INDIRECT_MORE = {
     "EAT": ["you look pale, you really should eat something", "*pushes a plate towards you* go on, it's yours",
             "don't skip lunch again, eat", "we have a long walk ahead, eat something first"],
     "PROSPECT": ["we're out of iron... think you could dig some up?", "the cave down there must be full of coal, fancy mining?",
-                 "i need copper for the lightning rod, could you mine some?", ],
+                 "i need copper for the lightning rod, could you mine some?"],
     "HARVEST": ["the wheat's golden already, would you bring it in?", "the carrots are ready, mind picking them?",
                 "*looks at the field* it's harvest time, want to help?"],
     "HUNT": ["we're out of meat, fancy going hunting?",
@@ -221,7 +221,7 @@ INDIRECT_MORE = {
     "STORE_ITEM": ["my pockets are full, would you put this in the chest?", "*drops the logs* these go in storage, please",
                    "could you take the ore home and put it away?"],
     "GIVE_ITEM": ["that sword you're holding... could i have it?", "you've got two of those, spare me one?"],
-    "TRADE": ["i've got emeralds, what would you sell me?", "i'll give you wheat for that bread, deal?"],
+    "TRADE": ["i'll give you wheat for that bread, deal?"],
     "SORT_CHEST": ["the storage is a mess, would you sort it out?", "*opens the chest* i can't find anything in here, tidy it?"],
     "CRAFT": ["my pickaxe broke, could you make me a new one?", "we need a bed for the guest room, would you craft one?",
               "*hands over the planks* a crafting table would be nice"],
@@ -533,6 +533,8 @@ TALK = [
     # Questions about her or the world, not requests (LABELS.md rule 10; she answers from what she
     # knows, ADR 025 in the mod). Were EAT and GIVE_FOOD questions until the 2026-09-25 review.
     "have you eaten yet", "aren't you hungry", "is there anything to eat around here", "is anything biting today",
+    # Questions about her wares or prices (rule 10; no trading for now, 2026-09-25 review).
+    "what are you selling", "what will you sell me", "i've got emeralds, what would you sell me?",
     # Greetings and farewells: the commonest thing anyone types, and the easiest to mistake.
     "hello", "hi", "hey", "hello there", "good morning", "good evening", "greetings",
     "hi again", "morning", "evening", "goodbye", "see you later",

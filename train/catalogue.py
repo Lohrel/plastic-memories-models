@@ -18,7 +18,7 @@ TALK = 500
 
 SKILLS = {
     "COOK": ("cook raw food at a furnace and bring the cooked meal to the player", roleplay.requests("COOK", PER_SKILL)),
-    "GIVE_FOOD": ("give the player food for the player to eat, fetched from a nearby chest if the player carries none",
+    "GIVE_FOOD": ("give the player food to eat, from her pack or the kitchen",
                   roleplay.requests("GIVE_FOOD", PER_SKILL)),
     # Sharing a meal is her eating with the player: one skill (2026-09-25 wording study). Two skills'
     # hand-written lines, so a third of the usual wrappings each keeps it near its neighbours' size
@@ -31,7 +31,7 @@ SKILLS = {
     "PROSPECT": ("mine for ore, stone or coal", roleplay.requests("PROSPECT", PER_SKILL)),
     "HARVEST": ("harvest ripe crops, such as wheat or carrots", roleplay.requests("HARVEST", PER_SKILL)),
     "HUNT": ("hunt animals for meat", roleplay.requests("HUNT", PER_SKILL)),
-    "FETCH_ITEM": ("bring the player a particular item from a chest or storage", roleplay.requests("FETCH_ITEM", PER_SKILL)),
+    "FETCH_ITEM": ("bring the player an item or material they ask for, from storage", roleplay.requests("FETCH_ITEM", PER_SKILL)),
     "STORE_ITEM": ("put items away in a chest", roleplay.requests("STORE_ITEM", PER_SKILL)),
     "GIVE_ITEM": ("give the player something from her own pack", roleplay.requests("GIVE_ITEM", PER_SKILL)),
     "TRADE": ("buy or sell goods, barter, do business", roleplay.requests("TRADE", PER_SKILL)),
