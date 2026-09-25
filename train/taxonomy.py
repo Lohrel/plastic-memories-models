@@ -17,7 +17,7 @@ CATEGORIES = {
     "COMPANY": "the player asks her to come along, go somewhere, stay, stop, rest, bathe, look at something, "
                "or keep them safe",
     "AFFECTION": "the player asks her for affection or play, or gives it to return: hugs, kisses, holding "
-                 "hands, dancing, singing, waving, a playful shove, petting animals, her gifts",
+                 "hands, dancing, singing, a playful shove, petting animals, her gifts",
     "TALKING": "nothing is asked of her: chat, greetings, hints, questions about her or the world, or the "
                "player's own doings and plans",
     "BEYOND": "the player asks her for what no villager could do: hurt a person, build, fly, travel to other "
@@ -57,7 +57,7 @@ GROUP_OF = {
     "GUARD": "PROTECTION", "DEFEND_ME": "PROTECTION", "KEEP_WATCH": "PROTECTION",
     "TAKE_SHELTER": "PROTECTION",
     "HUG": "TOUCH", "KISS": "TOUCH", "HOLD_HANDS": "TOUCH", "PET_ANIMAL": "TOUCH",
-    "DANCE": "PLAY", "SING": "PLAY", "WAVE": "PLAY", "BOW": "PLAY", "PUNCH_PLAYER": "PLAY",
+    "DANCE": "PLAY", "SING": "PLAY", "PUNCH_PLAYER": "PLAY",
     "GIVE_GIFT": "GIFTS",
 }
 

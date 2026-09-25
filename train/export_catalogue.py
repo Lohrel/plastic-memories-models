@@ -15,10 +15,12 @@ from build_route_data import ROUTES
 from catalogue import SKILLS
 from evaluate_cascade import INSTRUCTIONS
 
-# Retired 2026-09-25 (ADR 023 in the mod), with the wording they last had.
+# Retired 2026-09-25 (ADR 023 and ADR 024 in the mod), with the wording they last had.
 RETIRED = {
     "SHARE_MEAL": "sit down and eat a meal together with the player",
     "SHOW_MOOD": "say plainly how they feel right now",
+    "WAVE": "wave at the player",
+    "BOW": "bow to the player, or curtsy",
 }
 
 

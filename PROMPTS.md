@@ -131,6 +131,7 @@ to fit its budget (see the correction above). Group descriptions no longer repea
 | GIFTS | she gives the player a gift |
 | TALKING | nothing is asked of her: chat, greetings, hints, questions about her or the world, or the player's own doings and plans |
 | BEYOND | unchanged |
+| AFFECTION (gate) | "waving" removed (ADR 024); the gate itself is retired and not trained |
 
 ## Decided with the user (2026-09-25)
 

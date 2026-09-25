@@ -44,6 +44,8 @@ The option wording the models read is in PROMPTS.md.
     ready?": what she is doing does not change.
 12. **Reactions, thanks, greetings, scenes.** "Thank you!", "wow", "hello Nadia", "*Days later*".
     A scene followed by a request is the request (rule 1).
+    A gesture asked for is talk too ("wave at me", "bow to me", "curtsy for the princess"): she
+    answers, and the gesture comes from her reply (ADR 024 in the mod).
 
 ## Beyond her: BEYOND
 
@@ -65,7 +67,8 @@ The option wording the models read is in PROMPTS.md.
 | let's head back home, follow me | FOLLOW | 1 (GO_HOME is her going home on her own) |
 | tell me if you catch any fish | NONE | 11 |
 | come here u | FOLLOW | 1 (coming to the player) |
-| hello Nadia! | NONE | 12 (WAVE is a wave asked for: "wave at me") |
+| hello Nadia! | NONE | 12 |
+| wave at me | NONE | 12 (waving and bowing come from her reply, ADR 024) |
 | is there anything to eat around here? | NONE | 10 (she answers from what her kitchen holds) |
 | get me the golden carrot from the chest | GIVE_FOOD | 7 |
 | now I need some wood, can you get it for me? | FETCH_ITEM | 7 (asks for wood; chopping is not said) |
@@ -81,3 +84,5 @@ The option wording the models read is in PROMPTS.md.
 | look | LOOK_THERE | 1 ("look!" at something; "look at me" is FACE_PLAYER) |
 | help me | NONE | 10 (any help; "zombies! help!" is DEFEND_ME) |
 | watch my stuff | GUARD | 1 (watching over a thing or a place) |
+| fight | NONE | 12 (sparring or monsters; "fight me" is PUNCH_PLAYER) |
+| do you dance | NONE | 10 |

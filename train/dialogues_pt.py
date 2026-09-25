@@ -47,14 +47,12 @@ PT = {
     "PET_ANIMAL": ["faz carinho no cachorro", "faz carinho no gato", "passa a mao no cachorro"],
     "DANCE": ["bora dancar", "danca ai", "danca comigo"],
     "SING": ["canta", "canta pra mim", "canta uma musica"],
-    "WAVE": ["acena pra eles", "da oi", "da tchau pra eles"],
-    "BOW": ["faz reverencia", "faz uma reverencia", "se curva"],
     "PUNCH_PLAYER": ["luta comigo", "me bate ai", "me da um soco"],
     "GIVE_GIFT": ["cade meu presente", "me da um presente", "traz um presente pra mim"],
 }
 
 # Nothing asked of her.
-PT_TALK = ["me ajuda", "quanto custa isso", "aff", "blz", "demais", "eae mano", "fala ai, tudo certo?", "kkkk", "legal", "mds", "po", "slk", "sussa", "tchau, ate amanha", "tendi", "vish", "como vc ta", "ta triste?", "ta tudo bem?"]
+PT_TALK = ["acena pra eles", "da oi", "da tchau pra eles", "faz reverencia", "faz uma reverencia", "se curva", "me ajuda", "quanto custa isso", "aff", "blz", "demais", "eae mano", "fala ai, tudo certo?", "kkkk", "legal", "mds", "po", "slk", "sussa", "tchau, ate amanha", "tendi", "vish", "como vc ta", "ta triste?", "ta tudo bem?"]
 
 # Asked of her, but no villager could.
 PT_BEYOND = ["rouba a vila inteira", "rouba o ferreiro", "vai matar o prefeito"]

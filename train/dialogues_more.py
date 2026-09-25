@@ -562,6 +562,7 @@ MORE.update({
         "*waves you along* Home's over the hill, keep up.",
         "come with me, I know the way back",
         "oi, this way",
+        "come here u",
     ],
     "WAIT": [
         "*points at the stump* Wait there for me.",
@@ -919,7 +920,6 @@ MORE.update({
         "Would you hold me for a moment?",
         "yo hug",
         "*teary-eyed* I just need a hug.",
-        "come here u",
         "Hana, a hug before you leave?",
         "big hug",
         "I had the worst day. Hug?",
@@ -1132,7 +1132,6 @@ MORE.update({
         "*laughs* Hit me, I can take it.",
         "try to hit me",
         "Could you tackle me?",
-        "fight",
         "Spar with me, Jonah.",
     ],
     # Affection, feelings
@@ -1284,6 +1283,7 @@ MORE_TALK = [
     "clean up",
     "yo help",
     "help me",
+    "fight",
 ]
 
 # A last handful of talk, to clear 30% more lines than the v11 run.

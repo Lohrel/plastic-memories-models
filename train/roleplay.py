@@ -135,7 +135,7 @@ ASKED = {
                 "will you show me around"],
     "SHARE_MEAL": ["will you eat with me", "want to have lunch together", "shall we eat together"],
     "LOOK_THERE": ["do you see that", "can you see that over there"],
-    "DANCE": ["will you dance with me", "do you dance"],
+    "DANCE": ["will you dance with me"],
 }
 
 # The skills the NPC recognises but cannot do yet (ADR 014): seeded the same way, so a request for
@@ -194,7 +194,7 @@ CORES.update({
 })
 ASKED.update({
     "CRAFT": ["could you make me a shield", "can you craft a bed"],
-    "SING": ["will you sing for me", "do you know any songs"],
+    "SING": ["will you sing for me"],
     "HOLD_HANDS": ["can i hold your hand", "will you hold my hand"],
     "TRADE": ["would you trade with me"],
     "SLEEP": ["shouldn't you be in bed", "why don't you get some sleep"],
@@ -360,6 +360,7 @@ INDIRECT = {
         "hey, see that tower on the hill?",
         "*points* there, behind the houses, do you see it?",
         "oh look, a rainbow!",
+        "the kitten wants your attention, look at her",
     ],
     "SHOW_ME": [
         "i'm new around here... would you show me where the smithy is?",
@@ -416,7 +417,6 @@ INDIRECT = {
         "*holds the puppy up* wanna pet him?",
         "the horse looks lonely, give him a pat",
         "have you met my wolf? go on, pet him",
-        "the kitten wants your attention, look at her",
         "you should say hello to the dog, he's been waiting",
         "*whistles for the dog* come pet him, he loves it",
         "stroke the cat for me, she's been grumpy all day",
@@ -536,6 +536,8 @@ TALK = [
     "have you eaten yet", "aren't you hungry", "is there anything to eat around here", "is anything biting today",
     # Questions about her wares or prices (rule 10; no trading for now, 2026-09-25 review).
     "what are you selling", "what will you sell me", "i've got emeralds, what would you sell me?",
+    # Questions about her (rule 10): she answers, and may offer (2026-09-25 review).
+    "do you dance", "do you know any songs",
     # Greetings and farewells: the commonest thing anyone types, and the easiest to mistake.
     "hello", "hi", "hey", "hello there", "good morning", "good evening", "greetings",
     "hi again", "morning", "evening", "goodbye", "see you later",

@@ -270,6 +270,42 @@ Standing guard over a place is GUARD, fighting off what attacks the player DEFEN
 "cover me", "watch my back"), keeping watch while the player rests KEEP_WATCH, getting indoors
 TAKE_SHELTER, gestures and scenes included.
 
+## TOUCH: HUG, KISS, HOLD_HANDS, PET_ANIMAL (2026-09-25)
+
+Read: 718 lines. HUG 178 (73 written), KISS 178 (68), HOLD_HANDS 172 (59), PET_ANIMAL 190 (91).
+
+- "come here u" was HUG, while LABELS.md settles it as FOLLOW (coming to the player): now FOLLOW.
+  Lines with a reason to hug stay HUG ("*opens arms* come here you", "I missed you! Come here!").
+- "the kitten wants your attention, look at her" says look: LOOK_THERE, was PET_ANIMAL.
+- "I need a hug" stays HUG: unlike "I'm starving" (cook? give food?), a need that names exactly
+  what she would do leaves nothing to interpret.
+- Fine: affection given to her is one she returns (rule 4), narrated or said; gestures ("*closes eyes
+  and waits*", "*offers a hand* Take it?") are asks.
+
+## PLAY: DANCE, SING, PUNCH_PLAYER; WAVE and BOW retired (2026-09-25)
+
+Read: 552 lines of DANCE, SING, PUNCH_PLAYER, and WAVE's 172 and BOW's 172.
+
+- **WAVE and BOW are retired** (ADR 024 in the mod: gestures come from her reply). Their written
+  lines and cores join NONE, 119 of them ("wave at me" is talk, she answers with a wave); their
+  generated wrappings are dropped, so NONE is not flooded with them. The gate's AFFECTION wording no
+  longer lists "waving" (the gate is retired by ADR 024, but its wording is still exported). The Portuguese ones are talk.
+  PLAY is DANCE, SING, PUNCH_PLAYER; the play-set scorer folds WAVE and BOW into nothing asked, and
+  export_catalogue lists them retired (test_retired.py). No play line is WAVE or BOW.
+- "do you dance", "do you know any songs" are questions about her (rule 10): talk.
+- A bare "fight" is nothing asked: sparring or fighting monsters; "fight me" stays PUNCH_PLAYER.
+- Fine: dancing and singing asked in every form, together included; sparring and playful shoves.
+- Left in old experiment scripts (evaluate_two_stage.py, evaluate_play.py, oracle_category.py):
+  their own WAVE entries; they are not part of the v15 pipeline.
+- For the mod, with the v15 wording (found by the independent review): WAVE is a working skill there,
+  not only a group entry. `SkillId` (its trigger phrases "say hello", "greet me", read by
+  WeightedDecisionEngine; `implemented()`, `social()`, and into `retired()`), `SkillGroup.PLAY`,
+  `DecisionOptions`, `SocialTask`, `TaskHandover`, `SkillResultMessages`, and the tests TaskHandoverTest,
+  SkillOutcomesTest, SkillAftermathTest, DecisionOptionsTest, DecisionDirectionTest. The wave itself
+  moves to the gesture path (ADR 024 step 2). The retired wording exported here is the approved v15
+  one ("wave at the player"); the mod still says "wave or greet the player", so the contract test
+  fails until the mod takes the v15 wording.
+
 ## Generator fixes (step 4)
 
 Counted across the whole catalogue:
