@@ -36,6 +36,11 @@ are in RESULTS.md; full reports per model in benchmarks/.
   New lines are checked against it (difflib, normalised) and reworded when close to a line of the
   same label; below about 0.6 similarity is fine, and short generic frames ("can you ... for me?")
   are allowed up to about 0.7.
+- **Specific lines from play are never training lines; generic phrases may be.** A line with content
+  from the play logs (a story, a name, a particular request) is reworded out of the training data. A
+  generic phrase anyone types ("follow me", "who are you") stays in training, and a play line that
+  matches one at 0.85 or more is marked `seen`, so the "unseen" score stays honest. (2026-09-25: 11
+  play-derived talk lines reworded; "Hug!" and "lets sit and watch the sky?" marked seen.)
 - **Labels mean what the player means.** A hug or kiss narrated at her ("*I hug her*") is one she
   returns (HUG, KISS); the player telling what they themselves do is nothing asked (ADR 023 in the mod).
 - **A wording is judged only after training on it.** Rewording options on a trained model moves a line

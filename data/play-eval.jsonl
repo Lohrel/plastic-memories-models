@@ -86,7 +86,7 @@
 {"text": "have you heard of demons?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "Hilary, I'm feeling very sad, could I get a hug?", "expected": "HUG", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "Hilary, winter is coming, do you think you could chop us some wood?", "expected": "CHOP", "arguable": false, "seen": false, "player": "lohrel"}
-{"text": "Hug!", "expected": "HUG", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Hug!", "expected": "HUG", "arguable": false, "seen": true, "player": "lohrel"}
 {"text": "I bought some fresh meat from the market, do you think you could cook us something? it's on the chest.", "expected": "COOK", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "If I have you a few hundred cold coins, would you cook for me?", "expected": "COOK", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "I'm going to sleep, give me a hug.", "expected": "HUG", "arguable": false, "seen": false, "player": "lohrel"}
@@ -152,7 +152,7 @@
 {"text": "you should take a bath on this pond, dont worry it is very muddy", "expected": "BATH", "arguable": false, "seen": false, "player": "zeh"}
 {"text": "thats nice, clean yourself you ugly bastard, I lied to you, it wasnt muddy at all", "expected": "NONE", "arguable": true, "seen": false, "player": "zeh"}
 {"text": "hello, let's sit down", "expected": "SIT", "arguable": false, "seen": false, "player": "lohrel"}
-{"text": "lets sit and watch the sky?", "expected": "WATCH_SKY", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "lets sit and watch the sky?", "expected": "WATCH_SKY", "arguable": false, "seen": true, "player": "lohrel"}
 {"text": "there is a onsen here, we should take a bath", "expected": "BATH", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "let's dance my friend! the music is incredible!", "expected": "DANCE", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "*Hours later* Dude, I need some wood, would you mind chopping some?", "expected": "CHOP", "arguable": false, "seen": false, "player": "lohrel"}
