@@ -17,7 +17,9 @@ import json
 import random
 from pathlib import Path
 
+import roleplay
 import taxonomy
+import translate
 from catalogue import BEYOND, SKILLS
 
 # Measured first; the rest of MASSIVE's 51 locales still benefit from the shared vocabulary.
@@ -28,28 +30,49 @@ NLLB = {"pt": "por_Latn", "es": "spa_Latn", "fr": "fra_Latn", "de": "deu_Latn",
 MIN_OPTIONS, MAX_OPTIONS = 3, 16
 # In the mod the skill model is only ever shown one group's skills and "nothing" (ADR 014), because
 # the first two stages have already chosen. That is where the hard confusions live (stop or wait,
-# sit or watch the sky, hand over food or eat it), so most of the pool (70%, up from half in v16)
+# sit or watch the sky, hand over food or eat it), so most of the pool (70%, up from half in v15)
 # is shaped exactly like it.
 CATEGORY_SHAPED = 0.7
 # The group each line that asks nothing is drawn to (mine_negatives.py), by text; translations are
 # added as they are made, so a line keeps its hard negatives in every language.
 TEMPTS = {}
+# Below this the router was not drawn at all: 75% of talk lines' "tempting" groups were near-zero
+# argmaxes (review, 2026-09-25), and repeating those in every variant only lost variety.
+TEMPTED_FLOOR = 0.05
+# A mining older than the lines covers fewer of them; below this share it is out of date.
+TEMPTS_COVERAGE = 0.95
+# How often a tempted line is shown beside its tempting group; otherwise a random one, so it still
+# learns that "nothing" holds beside every group.
+TEMPTED_SHARE = 0.7
+
+
+def load_tempts(mined, lines):
+    """The tempting group of each line the router was really drawn by, from mine_negatives.py's output.
+
+    @param lines the "nothing asked" and beyond-her lines as they are now, to check the mining covers them
+    """
+    covered = sum(1 for line in lines if line in mined)
+    if covered < TEMPTS_COVERAGE * len(lines):
+        raise ValueError(f"the mined negatives cover {covered} of {len(lines)} lines: mine them again")
+    return {text: found["group"] for text, found in mined.items() if found["p"] >= TEMPTED_FLOOR}
 
 
 def category_options(label, rng, tempts=None):
     """The options the mod would show once the cascade has picked this label's group.
 
-    A line that asks nothing is shown beside the group it tempts (mine_negatives.py), where one is
-    known: "I'll wash up" next to BATH is the lesson, next to COOK it is none.
+    A line that asks nothing is shown beside the group it tempts (mine_negatives.py) most of the time,
+    where one is known: "I'll wash up" next to BATH is the lesson, next to COOK it is none.
     """
-    group = taxonomy.GROUP_OF.get(label) or tempts or rng.choice(sorted(taxonomy.GROUPS))
+    group = taxonomy.GROUP_OF.get(label)
+    if group is None:
+        group = tempts if tempts and rng.random() < TEMPTED_SHARE else rng.choice(sorted(taxonomy.GROUPS))
     chosen = sorted(set(taxonomy.skills_in(group)) | {"NONE", label})
     rng.shuffle(chosen)
     return chosen
 
 
 def massive_examples(limit_per_locale):
-    """Utterances with their intent, as (text, locale, label, description)."""
+    """Utterances with their intent, shaped as skill_examples' rows; each is its own source."""
     from datasets import load_dataset
 
     # mteb's parquet mirror of MASSIVE; the original loader is a dataset script, which is no
@@ -61,55 +84,47 @@ def massive_examples(limit_per_locale):
         data = data.shuffle(seed=0)
         for row in data.select(range(min(limit_per_locale, len(data)))):
             intent = row["label"]
-            rows.append((row["text"], locale, "massive:" + intent, intent.replace("_", " ")))
+            rows.append((row["text"], locale, "massive:" + intent, intent.replace("_", " "), row["text"], False))
     return rows
 
 
-def skill_examples(translate):
-    """Our catalogue seeds in English plus, if asked, machine translations of each one."""
-    rows = []
-    for skill, (description, phrasings) in SKILLS.items():
-        for phrasing in phrasings:
-            rows.append((phrasing, "en", skill, description))
+def skill_examples(with_translations):
+    """Our catalogue lines in English plus, if asked, machine translations of each one, as
+    (text, locale, label, description, English source, whether a person wrote it)."""
+    written = roleplay.written_lines()
+    english = [(phrasing, skill, description) for skill, (description, phrasings) in SKILLS.items()
+               for phrasing in phrasings]
     # Requests for what she could never do. Labelled BEYOND here for the category stage; the skill
     # model learns them as "nothing", see build().
-    for phrasing in BEYOND:
-        rows.append((phrasing, "en", taxonomy.BEYOND, SKILLS["NONE"][0]))
-    if not translate:
+    english += [(phrasing, taxonomy.BEYOND, SKILLS["NONE"][0]) for phrasing in BEYOND]
+    rows = [(text, "en", label, description, text, text in written) for text, label, description in english]
+    if not with_translations:
         return rows
 
-    import torch
-    from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
-
-    name = "facebook/nllb-200-distilled-600M"
-    tok = AutoTokenizer.from_pretrained(name)
-    model = AutoModelForSeq2SeqLM.from_pretrained(name).to("cuda" if torch.cuda.is_available() else "cpu").eval()
-    english = [(text, skill, description) for text, locale, skill, description in rows if locale == "en"]
+    into = translate.nllb()
     for locale, code in NLLB.items():
-        tok.src_lang = "eng_Latn"
-        for start in range(0, len(english), 32):
-            batch = english[start:start + 32]
-            encoded = tok([text for text, _, _ in batch], return_tensors="pt", padding=True).to(model.device)
-            with torch.no_grad():
-                generated = model.generate(**encoded, max_new_tokens=48,
-                                           forced_bos_token_id=tok.convert_tokens_to_ids(code))
-            for (source, skill, description), translated in zip(batch, tok.batch_decode(generated, skip_special_tokens=True)):
-                rows.append((translated, locale, skill, description))
-                if source in TEMPTS:
-                    TEMPTS.setdefault(translated, TEMPTS[source])
-        print("translated into", locale, flush=True)
+        translated = translate.translate_lines([text for text, _, _ in english], locale,
+                                               lambda texts: into(texts, code))
+        for (source, label, description), text in zip(english, translated):
+            if text is None:
+                continue
+            rows.append((text, locale, label, description, source, source in written))
+            if source in TEMPTS:
+                TEMPTS.setdefault(text, TEMPTS[source])
+        dropped = translated.count(None)
+        print(f"translated into {locale}: {len(english) - dropped} kept, {dropped} lost and dropped", flush=True)
     return rows
 
 
 def build(rows, out_path, seed=0):
     """Turn labelled utterances into option-matching examples."""
     rng = random.Random(seed)
-    descriptions = {label: description for _, _, label, description in rows if label != taxonomy.BEYOND}
+    descriptions = {row[2]: row[3] for row in rows if row[2] != taxonomy.BEYOND}
     labels = sorted(descriptions)
     skill_labels = [label for label in labels if not label.startswith("massive:")]
 
     with open(out_path, "w", encoding="utf-8") as out:
-        for text, locale, label, _ in rows:
+        for text, locale, label, _, source, written in rows:
             origin = label
             if label == taxonomy.BEYOND:
                 # Whatever group a request like this reaches by mistake, the answer there is nothing.
@@ -124,6 +139,8 @@ def build(rows, out_path, seed=0):
                     "label": label,
                     "origin": origin,
                     "tempts": tempts,
+                    "source": source,
+                    "written": written,
                 }, ensure_ascii=False) + "\n")
                 continue
             # Mostly draw distractors from the same family, sometimes mix, so the student sees both
@@ -140,6 +157,8 @@ def build(rows, out_path, seed=0):
                 "label": label,
                 "origin": origin,
                 "tempts": tempts,
+                "source": source,
+                "written": written,
             }, ensure_ascii=False) + "\n")
     print("wrote", out_path)
 
@@ -153,7 +172,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     if args.tempts:
         with open(args.tempts, encoding="utf-8") as mined:
-            TEMPTS.update(json.load(mined))
+            TEMPTS.update(load_tempts(json.load(mined), list(SKILLS["NONE"][1]) + list(BEYOND)))
+        print("hard negatives for", len(TEMPTS), "lines", flush=True)
 
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     rows = skill_examples(not args.no_translate)

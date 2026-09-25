@@ -18,12 +18,21 @@ are in RESULTS.md; full reports per model in benchmarks/.
    `BEYOND` is requests for what no villager could do.
 2. **Languages.** Every English line is machine-translated (NLLB-200) into pt, es, fr, de, ru, zh
    and ja, and MASSIVE (Amazon's assistant commands, 60 intents) adds real multilingual utterances.
+   Asterisk narration and speech are translated as separate pieces and put back together
+   (`translate.py`); a translation that plainly lost the line (empty, cut short, rambling, the model's
+   "- Não. - Não." junk, music notes for asterisks) is dropped, and the count per language printed.
 3. **Options.** Each line becomes an example: the line, a set of described options, the right one.
-   For the skill model, most examples show exactly what the mod shows, the line's group and
-   "nothing"; the rest show random others. A NONE line is shown beside the group it tempts
-   (`mine_negatives.py`).
-4. **Split.** A fifth of the distinct lines is held out, per language: translations of a held-out
-   English line can sit in training (a leak, see the review below).
+   For the skill model, most examples (70%) show exactly what the mod shows, the line's group and
+   "nothing"; the rest show random others. A line that asks nothing is shown, 70% of the time, beside
+   the group it tempts, when a trained router gives that group 5% or more (`mine_negatives.py`); else
+   beside a random group. A mining that covers under 95% of the current lines is refused as stale.
+4. **Split.** A fifth of the generated English lines is held out with every translation of each
+   (`split.py`), chosen by a hash of the English line so the gate, the router and the skills model
+   hold out the same lines; a held-out text that training also has is not scored. Hand-written lines
+   and the who-acts pairs are never held out: they are too few to spare, and the play set is the
+   real measure. So the held-out score measures new wrappings (a name, a reason, a scene around a
+   request) and new languages of known requests, not new phrasings: 95% of held-out lines (979 of 1,032) contain a
+   trained line whole. Held-out scores from v15 on are not comparable with v14's, which leaked.
 5. **Stages.** `build_gate_data.py` and `build_route_data.py` relabel the pool for the gate (5
    categories) and the router (12 groups, talk, beyond her), repeating our own rows five times
    against MASSIVE's once.
@@ -72,7 +81,9 @@ Measured on the v14 pool (137,192 rows):
 
 ### Independent review of the planned changes (2026-09-25)
 
-Corrections to the audit above, and what else it found. Nothing below is fixed yet.
+Corrections to the audit above, and what else it found. Fixed since: the leaked play lines and
+scenes (reworded), narration translation, the split, and the mined negatives' floor and mix (steps
+2 to 4 above). The rest waits for the line-by-line review and the settings.
 
 - **Play's misses are mostly requests read as nothing, not talk read as requests.** Of the shipped
   models' 9 misses on the play set, 6 are requests taken for talk (3 at the gate, 3 by the router's

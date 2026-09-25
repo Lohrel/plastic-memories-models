@@ -67,7 +67,8 @@ def main():
                 # Shuffled per row: the answer is in the descriptions, never in the position.
                 names = list(CRITERIA)
                 rng.shuffle(names)
-                out.write(json.dumps({"text": row["text"], "locale": row["locale"], "label": label,
+                out.write(json.dumps({"text": row["text"], "locale": row["locale"], "source": row["source"],
+                                      "written": row["written"], "label": label,
                                       "options": {name: CRITERIA[name] for name in names}},
                                      ensure_ascii=False) + "\n")
     total = sum(counts.values())

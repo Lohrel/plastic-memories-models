@@ -46,7 +46,8 @@ def main():
                 names = list(ROUTES)
                 rng.shuffle(names)
                 counts[route] = counts.get(route, 0) + 1
-                out.write(json.dumps({"text": row["text"], "locale": row["locale"], "label": route,
+                out.write(json.dumps({"text": row["text"], "locale": row["locale"], "source": row["source"],
+                                      "written": row["written"], "label": route,
                                       "options": {name: ROUTES[name] for name in names}},
                                      ensure_ascii=False) + "\n")
     print(f"wrote {args.out}: {sum(counts.values())} rows")

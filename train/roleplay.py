@@ -627,6 +627,25 @@ def _written(skill):
             + dialogues_lohrel.LOHREL.get(skill, []) + dialogues_contrast.CONTRAST.get(skill, []))
 
 
+def written_lines():
+    """Every line as a person wrote it, as opposed to one generated from pieces (split.py never
+    holds these out: there are too few to spare). The who-acts pairs of dialogues_actor.py count as
+    written: they are templated, but each pair is the lesson, and half a pair teaches nothing."""
+    import dialogues
+    import dialogues_actor
+    import dialogues_contrast
+    import dialogues_lohrel
+    import dialogues_more
+    lines = set(TALK) | set(HINTS) | set(BEYOND)
+    lines |= set(dialogues.TALK + dialogues_more.MORE_TALK + dialogues_lohrel.LOHREL_TALK
+                 + dialogues_contrast.CONTRAST_TALK + dialogues.BEYOND + dialogues_more.MORE_BEYOND)
+    lines |= set(dialogues_actor.own_lines())
+    for skill in CORES:
+        lines |= set(CORES[skill]) | set(ASKED.get(skill, [])) | set(INDIRECT.get(skill, [])) | set(_written(skill))
+        lines |= set(dialogues_actor.asked_lines(skill))
+    return lines
+
+
 def requests(skill, count, seed=0):
     """Request phrasings for one skill, wrapped the way players wrap them.
 
