@@ -155,7 +155,13 @@ router):
   read any option list, which matters more now it also answers gesture and item questions.
 - **SHOW_MOOD's folded lines: a third** (decided with the user). At a skill's full count its one
   pattern ("tell me how you feel") was 172 of 1,271 talk lines, 14%; now 92 of 1,191.
-- **Hard negatives for requests: proposed**, see REVIEW.md and the conversation of 2026-09-25.
+- **Hard negatives for requests** (agreed with the user): `mine_negatives.py` now records, for every
+  line, the group the router likes best after its own; a request is shown beside that group as well,
+  30% of its mod-shaped examples (`SECOND_GROUP_SHARE`), as the mod shows two groups when the router is
+  unsure. A trial with the v14 router (trained on the older wording, so an estimate): 351 of 7,896
+  requests tempted at 5% or more, mostly the review's own lessons (FARM to GATHERING 183, harvesting
+  having moved; ITEMS to GATHERING 75, "get me some stone"); talk 380 of 1,191 ("Do you sing?" to
+  PLAY). The trial also found the miner could not write its output (numpy floats): fixed.
 
 ## What changed, version by version
 

@@ -2,7 +2,8 @@
 import random
 
 import taxonomy
-from build_data import TEMPTED_SHARE, category_options, load_tempts
+from build_data import SECOND_GROUP_SHARE, TEMPTED_SHARE, category_options, load_tempts
+from mine_negatives import tempting
 
 
 def test_a_weak_temptation_is_no_hard_negative():
@@ -35,11 +36,26 @@ def test_a_tempted_line_meets_its_group_most_times_not_always():
     assert abs(share - expected) < 0.04, share
 
 
-def test_a_request_keeps_its_own_group():
+def test_a_request_without_a_tempting_group_shows_only_its_own():
     rng = random.Random(0)
     for _ in range(50):
-        assert "SIT" in category_options("SLEEP", rng, "FOOD")
-        assert "COOK" not in category_options("SLEEP", rng, "FOOD")
+        assert "SIT" in category_options("SLEEP", rng)
+        assert "COOK" not in category_options("SLEEP", rng)
+
+
+def test_a_request_meets_the_group_it_is_confused_with_sometimes():
+    # In the mod an unsure router offers two groups; the skills model has to pick right among both.
+    rng = random.Random(0)
+    shown = [category_options("SLEEP", rng, "FOOD") for _ in range(2000)]
+    assert all({"SLEEP", "SIT", "NONE"} <= set(options) for options in shown)
+    share = sum("COOK" in options for options in shown) / len(shown)
+    assert abs(share - SECOND_GROUP_SHARE) < 0.04, share
+
+
+def test_the_tempting_group_is_the_likeliest_other_one():
+    ranked = [("RESTING", 0.6), ("TALKING", 0.2), ("FOOD", 0.1), ("GOING", 0.05)]
+    assert tempting(ranked, own="RESTING") == ("FOOD", 0.1)
+    assert tempting(ranked, own=None) == ("RESTING", 0.6)
 
 
 if __name__ == "__main__":

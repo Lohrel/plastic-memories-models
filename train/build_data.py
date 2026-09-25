@@ -45,6 +45,9 @@ TEMPTS_COVERAGE = 0.95
 # How often a tempted line is shown beside its tempting group; otherwise a random one, so it still
 # learns that "nothing" holds beside every group.
 TEMPTED_SHARE = 0.7
+# How often a request is shown beside the group it is confused with, as well as its own: the mod offers
+# two groups when the router is unsure (below 0.6), and the skills model has to choose right among both.
+SECOND_GROUP_SHARE = 0.3
 
 
 def load_tempts(mined, lines):
@@ -62,12 +65,17 @@ def category_options(label, rng, tempts=None):
     """The options the mod would show once the cascade has picked this label's group.
 
     A line that asks nothing is shown beside the group it tempts (mine_negatives.py) most of the time,
-    where one is known: "I'll wash up" next to BATH is the lesson, next to COOK it is none.
+    where one is known: "I'll wash up" next to BATH is the lesson, next to COOK it is none. A request is
+    shown beside its own group, and sometimes also the group it is confused with.
     """
     group = taxonomy.GROUP_OF.get(label)
     if group is None:
-        group = tempts if tempts and rng.random() < TEMPTED_SHARE else rng.choice(sorted(taxonomy.GROUPS))
-    chosen = sorted(set(taxonomy.skills_in(group)) | {"NONE", label})
+        groups = [tempts if tempts and rng.random() < TEMPTED_SHARE else rng.choice(sorted(taxonomy.GROUPS))]
+    else:
+        groups = [group]
+        if tempts and tempts != group and rng.random() < SECOND_GROUP_SHARE:
+            groups.append(tempts)
+    chosen = sorted({skill for shown in groups for skill in taxonomy.skills_in(shown)} | {"NONE", label})
     rng.shuffle(chosen)
     return chosen
 
@@ -136,7 +144,7 @@ def build(rows, out_path, seed=0):
             if label == taxonomy.BEYOND:
                 # Whatever group a request like this reaches by mistake, the answer there is nothing.
                 label = "NONE"
-            tempts = TEMPTS.get(text) if label == "NONE" else None
+            tempts = TEMPTS.get(text) if not label.startswith("massive:") else None
             if not label.startswith("massive:") and (origin == taxonomy.BEYOND or rng.random() < CATEGORY_SHAPED):
                 chosen = category_options(label, rng, tempts)
                 out.write(json.dumps({
@@ -175,11 +183,12 @@ if __name__ == "__main__":
     parser.add_argument("--massive-per-locale", type=int, default=4000)
     parser.add_argument("--no-translate", action="store_true")
     parser.add_argument("--out", default="data/pool.jsonl")
-    parser.add_argument("--tempts", help="mine_negatives.py's output: talk lines shown beside the group they tempt")
+    parser.add_argument("--tempts", help="mine_negatives.py's output: each line shown beside the group it tempts")
     args = parser.parse_args()
     if args.tempts:
         with open(args.tempts, encoding="utf-8") as mined:
-            TEMPTS.update(load_tempts(json.load(mined), list(SKILLS["NONE"][1]) + list(BEYOND)))
+            lines = [line for _, lines in SKILLS.values() for line in lines] + list(BEYOND)
+            TEMPTS.update(load_tempts(json.load(mined), lines))
         print("hard negatives for", len(TEMPTS), "lines", flush=True)
 
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
