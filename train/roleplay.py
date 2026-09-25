@@ -588,20 +588,25 @@ TALK = [
 ]
 
 
-# Scenes set in asterisks before the line, as the user writes them. On requests and talk alike: a
-# scene says nothing about whether anything is asked.
+# Scenes set in asterisks before the line, the way the user writes them. On requests and talk alike:
+# a scene says nothing about whether anything is asked. None is a play line's own scene ("*Days
+# later*", "*Back at home*" are the play set's, and it is the ruler).
 SCENES = [
-    "*Days later*", "*Next morning*", "*Some minutes later*", "*We head back home*", "*Back at home*",
-    "*After dinner*", "*Late at night*", "*The rain stops*", "*At the lake*", "*Hours later*",
+    "*A while later*", "*At sunset*", "*By the campfire*", "*On the road*", "*At the market*",
+    "*In the kitchen*", "*Under the rain*", "*Much later*", "*At noon*", "*By the river*",
 ]
 SCENE_SHARE = 0.12
 
 
+def _with_scene(text):
+    """Now and then a scene first. Drawn from the line itself, not the shared random stream, so adding
+    scenes leaves every other generated line as it was: versions stay comparable."""
+    chance = random.Random(zlib.crc32(("scene " + text).encode()))
+    return chance.choice(SCENES) + " " + text if chance.random() < SCENE_SHARE else text
+
+
 def _noisy(text, rng):
-    """How people really type: lowercase, missing apostrophes, the odd stretched vowel, and now and
-    then a scene set first."""
-    if rng.random() < SCENE_SHARE:
-        text = rng.choice(SCENES) + " " + text
+    """How people really type: lowercase, missing apostrophes, the odd stretched vowel."""
     roll = rng.random()
     if roll < 0.10:
         text = text.replace("'", "")
@@ -645,13 +650,13 @@ def requests(skill, count, seed=0):
     phrasings.update(indirect)
     for line in indirect:
         if rng.random() < 0.5:
-            phrasings.add(_noisy(" ".join((rng.choice(VOCATIVES) + rng.choice(OPENERS) + line).split()), rng))
+            phrasings.add(_with_scene(_noisy(" ".join((rng.choice(VOCATIVES) + rng.choice(OPENERS) + line).split()), rng)))
     while len(phrasings) < count:
         if asked and rng.random() < 0.25:
             # A question asks for itself; it only takes a name or a greeting in front.
-            phrasings.add(_noisy(" ".join(
+            phrasings.add(_with_scene(_noisy(" ".join(
                 (rng.choice(VOCATIVES) + rng.choice(OPENERS) + rng.choice(asked)
-                 + ("?" if rng.random() < 0.6 else "")).split()), rng))
+                 + ("?" if rng.random() < 0.6 else "")).split()), rng)))
             continue
         core = rng.choice(cores)
         shape = rng.random()
@@ -669,7 +674,7 @@ def requests(skill, count, seed=0):
             # Greeting, small talk, then the request: the shape that was missed entirely.
             line = (rng.choice(VOCATIVES) + rng.choice(OPENERS) + rng.choice(CONTEXT) + ". "
                     + rng.choice(HEDGES) + core + rng.choice(TRAILERS))
-        phrasings.add(_noisy(" ".join(line.split()), rng))
+        phrasings.add(_with_scene(_noisy(" ".join(line.split()), rng)))
     return sorted(phrasings)
 
 
@@ -695,7 +700,7 @@ def talk(count, seed=0):
             line = base + ", " + rng.choice(TALK)
         else:
             line = rng.choice(CONTEXT) + ", " + base
-        phrasings.add(_noisy(" ".join(line.split()), rng))
+        phrasings.add(_with_scene(_noisy(" ".join(line.split()), rng)))
     return sorted(phrasings)
 
 
@@ -716,6 +721,6 @@ def beyond(count, seed=0):
             line = rng.choice(CONTEXT) + ", " + rng.choice(HEDGES) + core
         else:
             line = rng.choice(OPENERS) + rng.choice(HEDGES) + core
-        phrasings.add(_noisy(" ".join(line.split()), rng))
+        phrasings.add(_with_scene(_noisy(" ".join(line.split()), rng)))
     return sorted(phrasings)
 
