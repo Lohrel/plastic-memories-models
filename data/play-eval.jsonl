@@ -170,10 +170,27 @@
 {"text": "Look there! it's a wolf!", "expected": "LOOK_THERE", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "Here, eat this bread, I baked it today.", "expected": "EAT", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "*I hug her* Are you feeling alright?", "expected": "SHOW_MOOD", "arguable": true, "seen": false, "player": "lohrel"}
-{"text": "*I hug her*", "expected": "NONE", "arguable": true, "seen": false, "player": "lohrel"}
-{"text": "*I kiss her* Love you, sorry for overloading you.", "expected": "NONE", "arguable": true, "seen": false, "player": "lohrel"}
+{"text": "*I hug her*", "expected": "HUG", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*I kiss her* Love you, sorry for overloading you.", "expected": "KISS", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "*Back at home* Alright, time for dinner! let's eat!", "expected": "SHARE_MEAL", "arguable": true, "seen": false, "player": "lohrel"}
 {"text": "come on, take a bite.", "expected": "EAT", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "Sigh... alright, a bath then? I will warm it up for you.", "expected": "BATH", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "*we enter the bath* woooow... so nice... the water is perfect, I'm really glad I was able to pull the warm water from the mountain.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "Let's head to sleep, give me a goodnight kiss.", "expected": "KISS", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I'm stepped on mud... I'm going to take a bath.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*Days later* You're well rested now, right? can you chop some wood now?", "expected": "CHOP", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "let's share a meal now, shall we?", "expected": "SHARE_MEAL", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Itadakimasu!", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "You should Eat too, the food is delicious", "expected": "EAT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "love, look at me", "expected": "FACE_PLAYER", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Love you! *kiss*", "expected": "KISS", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Look, Sif is back, wanna pet him? I promise he is gentle.", "expected": "PET_ANIMAL", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "let's go fishing?", "expected": "FISH", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "tell me if you catch any fish", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "hmmm... I hope I catch a big one", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Oh! you got one! what is it?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "*We get the fish* good job! let's head back home, follow me.", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "you almost live there too, come on, follow me", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "let's watch the sky?", "expected": "WATCH_SKY", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "kiss me love!", "expected": "KISS", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "let's dance! I'm feeling so happy right now!", "expected": "DANCE", "arguable": false, "seen": false, "player": "lohrel"}

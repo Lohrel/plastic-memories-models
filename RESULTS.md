@@ -8,7 +8,11 @@ same size. "Held-out" is the built pool's held-out phrasings.
 
 | date | pipeline | lines | all | lohrel | zeh | talk | request | unseen | notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-09-24 | hybrid: coarse-v7 + route-v3 + clean-56m-v13 | 160 | pending | | | | | | retrain for "cut it down" → STOP (router) and "follow me" home → GO_HOME (skills) |
+| 2026-09-25 | hybrid: coarse-v8 + route-v4 + clean-56m-v14 | 179 | pending | | | | | | +20 lines per skill in the user's style (dialogues_lohrel.py) and his play's contrasts |
+| 2026-09-25 | hybrid: coarse-v7 + route-v2 + clean-56m-v12 (shipped) | 179 | 0.899 | 0.887 | 0.964 | 0.917 | 0.880 | | baseline after 17 more playtest lines; "*I hug her*" and "*I kiss her*" relabelled HUG and KISS (the user's intent) |
+| 2026-09-25 | hybrid: coarse-v7 + route-v3 + clean-56m-v12 | 160 | 0.938 | 0.932 | 0.964 | 0.937 | 0.936 | 0.933 | router v3 alone: +1 line |
+| 2026-09-25 | hybrid: coarse-v7 + route-v3 + clean-56m-v13 | 160 | 0.931 | 0.939 | 0.893 | 0.937 | 0.923 | 0.926 | skills v13 loses two of Zeh's lines: not shipped |
+| 2026-09-25 | hybrid: coarse-v7 + route-v2 + clean-56m-v13 | 160 | 0.925 | 0.932 | 0.893 | 0.949 | 0.897 | 0.919 | |
 | 2026-09-24 | hybrid: coarse-v7 + route-v2 + clean-56m-v12 | 160 | 0.931 | 0.924 | 0.964 | 0.937 | 0.923 | 0.926 | baseline after adding 18 lines from the 2026-09-24 playtest |
 | 2026-09-24 | same, in the mod (HybridPlayParityTest) | 142 | 0.952 | | | 0.962 | 0.938 | | unsure skill reading counts as nothing |
 | 2026-09-24 | hybrid: coarse-v7 + route-v2 + clean-56m-v12 | 146 | 0.938 | 0.932 | 0.964 | 0.936 | 0.938 | 0.933 | **shipped** (mod commit 8bacc3c) |
@@ -47,6 +51,7 @@ Findings worth keeping:
 
 | folder | stage | recipe | what changed |
 | --- | --- | --- | --- |
+| coarse-v8, route-v4, clean-56m-v14 | gate, router, skills | recipes/v14-gate-v8-route-v4.sh | +20 lines for each of the 47 skills and 39 "nothing asked" lines, written after all 162 of the user's own chat lines (dialogues_lohrel.py) |
 | clean-56m-v13, route-v3 | skills, router | recipes/v13-route-v3.sh | +10 CHOP lines ("cut it down" at a tree), +10 FOLLOW lines (following the player home) |
 | coarse-v7, route-v2, group-v3, clean-56m-v12 | all | recipes/v12-gate-v7-route-v2-group-v3.sh | +30% hand-written lines (dialogues_more.py); 47 skills in 12 groups |
 | coarse-v6, group-v1, clean-56m-v11 | all | recipes/v11-cascade-coarse-v6-group-v1.sh | first three-stage cascade; beyond her as a gate answer |

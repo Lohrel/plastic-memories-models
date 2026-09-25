@@ -601,10 +601,12 @@ def _noisy(text, rng):
 
 
 def _written(skill):
-    """The hand-written lines in both players' styles (dialogues.py, dialogues_more.py)."""
+    """The hand-written lines in both players' styles (dialogues.py, dialogues_more.py, dialogues_lohrel.py)."""
     import dialogues
+    import dialogues_lohrel
     import dialogues_more
-    return dialogues.STYLED.get(skill, []) + dialogues_more.MORE.get(skill, [])
+    return (dialogues.STYLED.get(skill, []) + dialogues_more.MORE.get(skill, [])
+            + dialogues_lohrel.LOHREL.get(skill, []))
 
 
 def requests(skill, count, seed=0):
@@ -661,8 +663,9 @@ def requests(skill, count, seed=0):
 def talk(count, seed=0):
     """Lines that ask for nothing, including questions built the way players ask them."""
     import dialogues
+    import dialogues_lohrel
     import dialogues_more
-    written = dialogues.TALK + dialogues_more.MORE_TALK
+    written = dialogues.TALK + dialogues_more.MORE_TALK + dialogues_lohrel.LOHREL_TALK
     count += len(written)
     rng = random.Random(seed)
     phrasings = set(TALK) | set(HINTS) | set(written)
