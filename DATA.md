@@ -135,6 +135,28 @@ dropped; Chinese and Japanese are measured in characters per English word ("A wh
 Left as NLLB's limit: words it does not know ("curtsy" as カッシー) and names it swaps ("Evangelia" as
 ジュリア). A larger NLLB (1.3B) may do better; not tried.
 
+## Settings for v15 (step 5, 2026-09-25)
+
+Measured on the reviewed catalogue (8,028 request lines, 1,296 talk, 172 beyond, English and
+Portuguese) with MASSIVE as in the v12 pool (64,000 rows, 33,896 of them chat-like, TALKING at the
+router):
+
+| router repeat (requests / talk) | requests | talk | beyond |
+| --- | --- | --- | --- |
+| ×5 / ×5 (kept) | 78% | 21% | 2% |
+| ×3 / ×3 | 74% | 25% | 2% |
+| ×2 / ×2 | 69% | 29% | 1% |
+
+- **Talk share: kept at ×5, 21%.** The earlier audit compared all requests with talk; the router
+  chooses one of 14 answers, and at 21% TALKING is already its largest, each request group about 6.5%.
+  The play set is 47% talk, but its main error is requests read as nothing: more talk pushes the
+  wrong way (the independent review's point).
+- **MASSIVE: kept at 8,000 rows a language.** 8% of the router's rows; it teaches the skills model to
+  read any option list, which matters more now it also answers gesture and item questions.
+- **SHOW_MOOD's folded lines: a third** (decided with the user). At a skill's full count its one
+  pattern ("tell me how you feel") was 172 of 1,271 talk lines, 14%; now 92 of 1,191.
+- **Hard negatives for requests: proposed**, see REVIEW.md and the conversation of 2026-09-25.
+
 ## What changed, version by version
 
 | version | data change | result on the play set |

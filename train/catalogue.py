@@ -66,13 +66,14 @@ SKILLS = {
     "SING": ("sing a song", roleplay.requests("SING", PER_SKILL)),
     "PUNCH_PLAYER": ("hit or punch the player who asked", roleplay.requests("PUNCH_PLAYER", PER_SKILL)),
     "GIVE_GIFT": ("give the player a gift, such as a flower", roleplay.requests("GIVE_GIFT", PER_SKILL)),
-    # "How are you?" is conversation: the reply answers it (SHOW_MOOD folded in, 2026-09-25). So is "wave
+    # "How are you?" is conversation: the reply answers it (SHOW_MOOD folded in, 2026-09-25, a third of a
+    # skill's wrappings: at full count its one pattern was 14% of all talk). So is "wave
     # at me": gestures come from her reply (ADR 024 in the mod), and she answers with a wave. WAVE and
     # BOW bring their written lines and cores, 119 in all (a count of 0 adds no generated wrappings but
     # the name or greeting put before about half the indirect lines).
     "NONE": ("nothing is asked of her: greetings, small talk, questions about her or the world, hints, or "
              "the player telling what they themselves are doing or will do",
-             roleplay.talk(TALK) + roleplay.requests("SHOW_MOOD", PER_SKILL) + dialogues_actor.own_lines()
+             roleplay.talk(TALK) + roleplay.requests("SHOW_MOOD", PER_SKILL // 3) + dialogues_actor.own_lines()
              + roleplay.requests("WAVE", 0) + roleplay.requests("BOW", 0)),
 }
 
