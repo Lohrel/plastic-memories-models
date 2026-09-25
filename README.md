@@ -61,6 +61,11 @@ Only retrain the stages a change affects: find the stage that goes wrong first w
 `evaluate_cascade.py ... --verbose`, whose "wrong" list shows each stage's reading
 (`CHOP via WORK GOING -> STOP` means the gate was right and the router was not).
 
+## The data
+
+DATA.md: how the training data is made, the rules it follows, the 2026-09-25 audit, and what changed
+in each version. `benchmark.py` measures a cascade the same way every time (benchmarks/<name>.md).
+
 ## Measuring
 
 ```bash
