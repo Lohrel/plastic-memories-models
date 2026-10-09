@@ -8,6 +8,11 @@ same size. "Held-out" is the built pool's held-out phrasings.
 
 | date | pipeline | lines | all | lohrel | zeh | talk | request | unseen | notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-10-09 | experiment: the embedding alone, EmbeddingGemma 2 (no decision model) | 180 | 0.650 | | | 0.420 | 0.870 | | closest seed lines win; cannot tell talk from a request (talk column includes beyond her); benchmarks/embedding-alone.md |
+| 2026-10-09 | experiment: router, then EmbeddingGemma 2 keeps 6 of the router's branch, then skills (v14 models) | 180 | 0.956 | | | 0.976 | 0.937 | | the user's three steps; never below the two stages with a good embedder; benchmarks/shortlist-experiment.md |
+| 2026-10-09 | experiment: router, then multilingual-e5-small keeps 3 of the router's branch, then skills (v14 models) | 180 | 0.961 | | | 0.976 | 0.947 | | best of 48 variants, chosen on the play set itself (optimistic): fixes the cake in the chest, "how tall are you?" (SHOW_MOOD, retired in v15 anyway) and "kill him" (by luck: the search left DEFEND_ME out) |
+| 2026-10-09 | two stages, v15 shape: route-v4 + clean-56m-v14 | 180 | 0.944 | | | 0.965 | 0.926 | | baseline for the shortlist experiment; play set with two relabels (wood is FETCH_ITEM, "here I found a tree" is NONE) |
+| 2026-10-09 | hybrid as shipped: coarse-v7 + route-v4 + clean-56m-v14 | 180 | 0.944 | | | 0.976 | 0.916 | | same lines |
 | 2026-09-25 | same, in the mod (HybridPlayParityTest) | 179 | 0.950 | 0.954 | 0.929 | 0.976 | 0.924 | | the shipped v12 reads 0.911 there |
 | 2026-09-25 | hybrid: coarse-v7 + route-v4 + clean-56m-v14 | 179 | 0.944 | 0.947 | 0.929 | 0.964 | 0.924 | 0.940 | **shipped**: the old gate with the new router and skills; still missed: "I'm going to take a bath" → BATH, "you should eat too" → talk, "Love you! *kiss*" → talk |
 | 2026-09-25 | hybrid: coarse-v8 + route-v4 + clean-56m-v14 | 179 | 0.933 | 0.940 | 0.893 | 0.952 | 0.913 | 0.929 | all new; gate v8 loses "follow me dude" and others |
