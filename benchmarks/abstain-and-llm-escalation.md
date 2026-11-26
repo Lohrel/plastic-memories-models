@@ -76,13 +76,17 @@ answers; median 1.57 s, 90th percentile 2.41 s, about 970 prompt tokens.
 | two stages (ADR 024): router and skills disagree | 26 | 170/179 = 0.950 | 3 | 2 |
 | two stages, or the least sure 20% (cut picked on the play set) | 44 | 173/179 = 0.966 | 7 | 3 |
 
-- Fixed by escalating on gate/router disagreement: both SIT lines, "...follow me", "let's dance my
-  friend!", "You should Eat too", "Love you! *kiss*". Broke: "after that you con go back to your
-  swanp..." -> GO_HOME (one of Zeh's lines).
+- Fixed by escalating on gate/router disagreement (26 lines): both SIT lines, "...follow me",
+  "You should Eat too", "Love you! *kiss*". Broke: "this fish sucks, I cant eat that" -> COOK (one
+  of Zeh's lines). The wider triggers add "let's dance my friend!" and break "after that you con go
+  back to your swanp..." -> GO_HOME.
 - DeepSeek alone over-acts: hints and scenes become tasks ("this fish sucks, I cant eat that" ->
   COOK, "*we enter the bath*..." -> BATH, "Itadakimasu!" -> SHARE_MEAL).
-- Without the gate the disagreement trigger finds fewer of the misses: three of the five fixes are
-  lines only the gate read as requests.
+- Without the gate the disagreement trigger finds fewer of the misses: router/skills disagreement
+  fixes both SIT lines and the KISS but not "follow me" or "you should eat too", and breaks two lines
+  ("...back to your swanp" -> GO_HOME, "Itadakimasu!" -> SHARE_MEAL).
+- Of the 26 gate/router disagreements, 14 are the gate seeing a request and the router talk, 12 the
+  gate seeing talk (11) or beyond her (1) and the router a request; the fixes come from both ways.
 - On the 3,000 generated lines the gate and router disagree on 92 (3.1%).
 - With the `wording-v15` labels (two wood lines relabelled) every row is one lower, same gains.
 

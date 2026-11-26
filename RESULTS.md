@@ -8,7 +8,7 @@ same size. "Held-out" is the built pool's held-out phrasings.
 
 | date | pipeline | lines | all | lohrel | zeh | talk | request | unseen | notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-11-26 | A: v14 hybrid, DeepSeek V4.1 Flash chooses when gate and router disagree (26 lines) | 179 | 0.966 | 0.980 | 0.893 | 0.952 | 0.978 | 0.964 | ADR 028 (proposed); fixed SIT x2, FOLLOW, DANCE, EAT, KISS; broke one of Zeh's lines (GO_HOME); benchmarks/abstain-and-llm-escalation.md |
+| 2026-11-26 | A: v14 hybrid, DeepSeek V4.1 Flash chooses when gate and router disagree (26 lines) | 179 | 0.966 | 0.980 | 0.893 | 0.952 | 0.978 | 0.964 | ADR 028 (accepted, this trigger); fixed SIT x2, FOLLOW, EAT, KISS; broke one of Zeh's lines ("this fish sucks" -> COOK); benchmarks/abstain-and-llm-escalation.md |
 | 2026-11-26 | B: router + skills (no gate), DeepSeek when they disagree (26 lines) | 179 | 0.950 | 0.967 | 0.857 | 0.929 | 0.978 | 0.946 | with the least sure 20% too (44 lines, cut picked on the play set): 0.966 |
 | 2026-11-26 | DeepSeek V4.1 Flash alone, the line only | 179 | 0.922 | 0.954 | 0.750 | 0.893 | 0.957 | 0.923 | over-acts on hints and scenes (COOK, BATH, SHARE_MEAL) |
 | 2026-11-26 | v14 shipped, re-measured on Laya 0.5.5 | 179 | 0.944 | 0.947 | 0.929 | 0.964 | 0.924 | 0.940 | token sequences byte-identical to 0.3.6; fitted abstain thresholds do not transfer (5% target: acts on 83 at 0.940) |
