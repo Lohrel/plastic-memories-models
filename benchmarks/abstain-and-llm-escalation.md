@@ -82,9 +82,10 @@ answers; median 1.57 s, 90th percentile 2.41 s, about 970 prompt tokens.
   back to your swanp..." -> GO_HOME.
 - DeepSeek alone over-acts: hints and scenes become tasks ("this fish sucks, I cant eat that" ->
   COOK, "*we enter the bath*..." -> BATH, "Itadakimasu!" -> SHARE_MEAL).
-- Without the gate the disagreement trigger finds fewer of the misses: router/skills disagreement
-  fixes both SIT lines and the KISS but not "follow me" or "you should eat too", and breaks two lines
-  ("...back to your swanp" -> GO_HOME, "Itadakimasu!" -> SHARE_MEAL).
+- Without the gate (two stages, 169/179 by itself) "follow me" and "you should eat too" are already
+  right: the gate hears them as talk, the router and skills read them right. Its own misses are mostly
+  not disagreements: router/skills disagreement fixes both SIT lines and the KISS and breaks two
+  ("...back to your swanp" -> GO_HOME, "Itadakimasu!" -> SHARE_MEAL), 170/179.
 - Of the 26 gate/router disagreements, 14 are the gate seeing a request and the router talk, 12 the
   gate seeing talk (11) or beyond her (1) and the router a request; the fixes come from both ways.
 - On the 3,000 generated lines the gate and router disagree on 92 (3.1%).
