@@ -53,7 +53,7 @@ A full run (pool, gate, router, groups, skills) takes about 5 hours on an RTX 30
 
 ```bash
 uv venv --python 3.12 .venv && . .venv/bin/activate
-uv pip install torch transformers datasets laya onnx onnxruntime
+uv pip install torch transformers datasets laya onnx onnxruntime                      # laya 0.5.5 since 2026-11-26
 nohup bash recipes/v12-gate-v7-route-v2-group-v3.sh > train.log 2>&1 &
 ```
 
@@ -73,6 +73,9 @@ cd train
 It prints the score overall and per bucket (player, talk, request, unseen, beyond her). Beyond-her
 lines count as right when the NPC does nothing. A new model ships only if it beats the current one
 overall without losing a bucket badly. Every result goes into `RESULTS.md`.
+
+The LLM escalation (ADR 028 in the mod) is scored with `benchmarks/escalation/`: see
+`benchmarks/abstain-and-llm-escalation.md` for the steps.
 
 ## Shipping to the mod
 
