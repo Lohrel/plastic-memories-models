@@ -696,13 +696,15 @@ def _noisy(text, rng):
 
 
 def _written(skill):
-    """The hand-written lines in both players' styles (dialogues.py, dialogues_more.py, dialogues_lohrel.py)."""
+    """The hand-written lines in both players' styles, and the reviewed lines from their recordings."""
     import dialogues
     import dialogues_contrast
     import dialogues_lohrel
     import dialogues_more
+    import dialogues_recorded
     return (dialogues.STYLED.get(skill, []) + dialogues_more.MORE.get(skill, [])
-            + dialogues_lohrel.LOHREL.get(skill, []) + dialogues_contrast.CONTRAST.get(skill, []))
+            + dialogues_lohrel.LOHREL.get(skill, []) + dialogues_contrast.CONTRAST.get(skill, [])
+            + dialogues_recorded.RECORDED.get(skill, []))
 
 
 def written_lines():
@@ -714,9 +716,11 @@ def written_lines():
     import dialogues_contrast
     import dialogues_lohrel
     import dialogues_more
+    import dialogues_recorded
     lines = set(TALK) | set(HINTS) | set(BEYOND)
     lines |= set(dialogues.TALK + dialogues_more.MORE_TALK + dialogues_lohrel.LOHREL_TALK
-                 + dialogues_contrast.CONTRAST_TALK + dialogues.BEYOND + dialogues_more.MORE_BEYOND)
+                 + dialogues_contrast.CONTRAST_TALK + dialogues.BEYOND + dialogues_more.MORE_BEYOND
+                 + dialogues_recorded.RECORDED_TALK + dialogues_recorded.RECORDED_BEYOND)
     lines |= set(dialogues_actor.own_lines())
     for skill in CORES:
         lines |= set(CORES[skill]) | set(ASKED.get(skill, [])) | set(INDIRECT.get(skill, [])) | set(_written(skill))
@@ -783,8 +787,9 @@ def talk(count, seed=0):
     import dialogues_contrast
     import dialogues_lohrel
     import dialogues_more
+    import dialogues_recorded
     written = (dialogues.TALK + dialogues_more.MORE_TALK + dialogues_lohrel.LOHREL_TALK
-               + dialogues_contrast.CONTRAST_TALK)
+               + dialogues_contrast.CONTRAST_TALK + dialogues_recorded.RECORDED_TALK)
     count += len(written)
     rng = random.Random(seed)
     phrasings = set(TALK) | set(HINTS) | set(written)
@@ -807,7 +812,8 @@ def beyond(count, seed=0):
     """Requests for things no villager could do, wrapped the way requests are."""
     import dialogues
     import dialogues_more
-    written = dialogues.BEYOND + dialogues_more.MORE_BEYOND
+    import dialogues_recorded
+    written = dialogues.BEYOND + dialogues_more.MORE_BEYOND + dialogues_recorded.RECORDED_BEYOND
     count += len(written)
     rng = random.Random(zlib.crc32(b"BEYOND") ^ seed)
     phrasings = set(BEYOND) | set(written)
