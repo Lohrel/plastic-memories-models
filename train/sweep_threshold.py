@@ -5,7 +5,7 @@ and hold some share of the probability. Those two numbers were picked by hand. W
 to score against, they can be chosen properly, and the trade is visible: raise the bar and the NPC
 stops interrupting conversations, lower it and she stops missing requests.
 
-    python sweep_threshold.py --model ../clean-56m-v8/model-int8.onnx
+    python sweep_threshold.py --model ../checkpoints/clean-56m-v8/model-int8.onnx
 """
 import argparse
 import json

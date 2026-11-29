@@ -1,6 +1,6 @@
 """Run the shipped v14 hybrid (gate coarse-v7, router route-v4, skills clean-56m-v14) over held-out
 generated lines and the play set, saving every stage's probabilities, for abstain experiments.
-Run from ~/laya-main/train (v14 wording). Mirrors evaluate_cascade.Hybrid with --second-opinion."""
+Run from ~/Projects/plastic-memories/models/train (v14 wording). Mirrors evaluate_cascade.Hybrid with --second-opinion."""
 import json, os, random, sys
 sys.path.insert(0, os.getcwd())
 import numpy as np, onnxruntime, taxonomy
@@ -8,10 +8,10 @@ from transformers import AutoTokenizer
 from evaluate_cascade import probabilities, STAGE1, ROUTE, STAGE3, NOTHING, SKILLS
 from build_route_data import ROUTES
 
-S = "/home/lohrel/laya-spike"
+S = "/home/lohrel/Projects/plastic-memories/models"
 tok = AutoTokenizer.from_pretrained("jhu-clsp/mmBERT-small")
 load = lambda p: onnxruntime.InferenceSession(p, providers=["CPUExecutionProvider"])
-gate, route, skills = load(f"{S}/coarse-v7/model-int8.onnx"), load(f"{S}/route-v4/model-int8.onnx"), load(f"{S}/clean-56m-v14/model-int8.onnx")
+gate, route, skills = load(f"{S}/checkpoints/coarse-v7/model-int8.onnx"), load(f"{S}/checkpoints/route-v4/model-int8.onnx"), load(f"{S}/checkpoints/clean-56m-v14/model-int8.onnx")
 WIDEN = 0.6
 
 def run(text):

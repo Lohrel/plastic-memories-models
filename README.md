@@ -70,9 +70,9 @@ in each version. `benchmark.py` measures a cascade the same way every time (benc
 
 ```bash
 cd train
-../.venv/bin/python evaluate_cascade.py --coarse ../coarse-v7/model-int8.onnx \
-    --route ../route-v2/model-int8.onnx --hybrid --second-opinion \
-    --skills ../clean-56m-v12/model-int8.onnx
+../.venv/bin/python evaluate_cascade.py --coarse ../checkpoints/coarse-v7/model-int8.onnx \
+    --route ../checkpoints/route-v2/model-int8.onnx --hybrid --second-opinion \
+    --skills ../checkpoints/clean-56m-v12/model-int8.onnx
 ```
 
 It prints the score overall and per bucket (player, talk, request, unseen, beyond her). Beyond-her
@@ -85,9 +85,9 @@ The LLM escalation (ADR 028 in the mod) is scored with `benchmarks/escalation/`:
 ## Shipping to the mod
 
 ```bash
-./pack_model.sh clean-56m-v12 coarse-v7 packs-v12 route-v2      # skills, gate, out, router
+./pack_model.sh checkpoints/clean-56m-v12 checkpoints/coarse-v7 ../store/bundles/packs-v12 checkpoints/route-v2   # skills, gate, out, router
 cd ".../Plastic Memories Project"
-./gradlew bundledJar -PdecisionModelBundle=~/laya-spike/packs-v12/bundle
+./gradlew bundledJar -PdecisionModelBundle=~/Projects/plastic-memories/store/bundles/packs-v12/bundle
 ```
 
 Then, in the mod: re-export `catalogue_v12.json` if any wording changed, and run

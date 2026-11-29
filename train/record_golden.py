@@ -9,7 +9,7 @@ Two things must match the mod or the recording is worthless: the option descript
 model input, and live in SkillId.java) and the ONNX Runtime version (1.22 in the mod's jar; newer
 ORT gives slightly different numbers for the same model).
 
-    python record_golden.py --model ../clean-56m-v4/model-int8.onnx \
+    python record_golden.py --model ../checkpoints/clean-56m-v4/model-int8.onnx \
         --out ".../Plastic Memories Project/src/test/resources/decision/golden.json"
 """
 import argparse

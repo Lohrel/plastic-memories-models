@@ -8,7 +8,7 @@ really drawn (build_data.TEMPTED_FLOOR; CLM's hard negatives, 2026-09-25 study).
 group the router likes best after its own, shown beside it now and then (build_data.SECOND_GROUP_SHARE),
 as the mod shows two groups when the router is unsure.
 
-    python mine_negatives.py --route ../route-v4/model-int8.onnx --out ../data/tempts.json
+    python mine_negatives.py --route ../checkpoints/route-v4/model-int8.onnx --out ../data/tempts.json
 """
 import argparse
 import json

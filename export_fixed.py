@@ -26,14 +26,14 @@ def feed(text, options=4):
 sample = feed("The player says: Could you go chop some firewood?")
 args = tuple(torch.from_numpy(sample[k]) for k in
              ["input_ids", "attention_mask", "marker_pos", "marker_mask", "qtype"])
-if not os.path.exists("onnx/fixed.onnx"):
-    torch.onnx.export(model, args, "onnx/fixed.onnx",
+if not os.path.exists("checkpoints/onnx/fixed.onnx"):
+    torch.onnx.export(model, args, "checkpoints/onnx/fixed.onnx",
         input_names=["input_ids", "attention_mask", "marker_pos", "marker_mask", "qtype"],
         output_names=["logits", "act_logits"], opset_version=17, dynamo=False)
-if not os.path.exists("onnx/fixed-int8.onnx"):
-    quantize_dynamic("onnx/fixed.onnx", "onnx/fixed-int8.onnx", weight_type=QuantType.QUInt8)
-print("SIZES fp32", round(os.path.getsize("onnx/fixed.onnx")/1e6), "MB  int8",
-      round(os.path.getsize("onnx/fixed-int8.onnx")/1e6), "MB")
+if not os.path.exists("checkpoints/onnx/fixed-int8.onnx"):
+    quantize_dynamic("checkpoints/onnx/fixed.onnx", "checkpoints/onnx/fixed-int8.onnx", weight_type=QuantType.QUInt8)
+print("SIZES fp32", round(os.path.getsize("checkpoints/onnx/fixed.onnx")/1e6), "MB  int8",
+      round(os.path.getsize("checkpoints/onnx/fixed-int8.onnx")/1e6), "MB")
 
 texts = ["The player says: Could you go chop some firewood?",
          "O jogador diz: estou com fome, pode cozinhar algo?",
@@ -52,7 +52,7 @@ for text in texts:
             ["input_ids","attention_mask","marker_pos","marker_mask","qtype"]))[0][0].numpy()
         tms = (time.time()-t0)*1000
     show("torch fp32", np.exp(logits-logits.max())/np.exp(logits-logits.max()).sum(), tms)
-    for path, tag in [("onnx/fixed.onnx", "onnx fp32"), ("onnx/fixed-int8.onnx", "onnx int8")]:
+    for path, tag in [("checkpoints/onnx/fixed.onnx", "onnx fp32"), ("checkpoints/onnx/fixed-int8.onnx", "onnx int8")]:
         opts = ort.SessionOptions(); opts.intra_op_num_threads = 8
         sess = ort.InferenceSession(path, opts, providers=["CPUExecutionProvider"])
         out = sess.run(["logits"], f)[0][0]

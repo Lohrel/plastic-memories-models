@@ -50,7 +50,7 @@ if __name__ == "__main__":
     parser.add_argument("--epochs", type=int, default=2)
     parser.add_argument("--batch", type=int, default=32)
     parser.add_argument("--lr", type=float, default=5e-5)
-    parser.add_argument("--out", default="../student-pretrained")
+    parser.add_argument("--out", default="../checkpoints/student-pretrained")
     args = parser.parse_args()
 
     device = "cuda"

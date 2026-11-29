@@ -25,8 +25,8 @@ from build_route_data import ROUTES
 from catalogue import SKILLS
 from evaluate_cascade import ROUTE, STAGE1, STAGE3, probabilities
 
-MODELS = {"gate": "../coarse-v7/model-int8.onnx", "route": "../route-v4/model-int8.onnx",
-          "skills": "../clean-56m-v14/model-int8.onnx"}
+MODELS = {"gate": "../checkpoints/coarse-v7/model-int8.onnx", "route": "../checkpoints/route-v4/model-int8.onnx",
+          "skills": "../checkpoints/clean-56m-v14/model-int8.onnx"}
 WIDEN_BELOW = 0.6
 
 

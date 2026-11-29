@@ -7,8 +7,8 @@ from train_pretrained import PretrainedDecisionModel
 from evaluate import report
 
 parser = argparse.ArgumentParser()
-parser.add_argument("--checkpoint", default="../student-pretrained/model.pt")
-parser.add_argument("--out", default="../student-pretrained")
+parser.add_argument("--checkpoint", default="../checkpoints/student-pretrained/model.pt")
+parser.add_argument("--out", default="../checkpoints/student-pretrained")
 parser.add_argument("--length", type=int, default=320)
 parser.add_argument("--slots", type=int, default=16,
                     help="option slots the exported shape carries; the mod sends exactly this many")

@@ -4,8 +4,8 @@ Category, then group, then skill, each a choice among a few described options. A
 BEYOND counts as right when the NPC does nothing, since she must not act on it; answering "beyond
 her" exactly is reported on its own line.
 
-    python evaluate_cascade.py --coarse ../coarse-v6/model-int8.onnx --groups ../group-v1/model-int8.onnx \\
-        --skills ../clean-56m-v11/model-int8.onnx
+    python evaluate_cascade.py --coarse ../checkpoints/coarse-v6/model-int8.onnx --groups ../checkpoints/group-v1/model-int8.onnx \\
+        --skills ../checkpoints/clean-56m-v11/model-int8.onnx
 """
 import argparse
 import collections

@@ -20,16 +20,16 @@ def inputs(text):
             "marker_mask": np.ones((1, len(markers)), dtype=bool),
             "qtype": np.array([0], dtype=np.int64)}
 
-if not os.path.exists("onnx/laya-int8.onnx"):
-    quantize_dynamic("onnx/laya.onnx", "onnx/laya-int8.onnx", weight_type=QuantType.QUInt8)
-print("SIZE fp32", round(os.path.getsize("onnx/laya.onnx")/1e6), "MB | int8",
-      round(os.path.getsize("onnx/laya-int8.onnx")/1e6), "MB")
+if not os.path.exists("checkpoints/onnx/laya-int8.onnx"):
+    quantize_dynamic("checkpoints/onnx/laya.onnx", "checkpoints/onnx/laya-int8.onnx", weight_type=QuantType.QUInt8)
+print("SIZE fp32", round(os.path.getsize("checkpoints/onnx/laya.onnx")/1e6), "MB | int8",
+      round(os.path.getsize("checkpoints/onnx/laya-int8.onnx")/1e6), "MB")
 
 opts = ort.SessionOptions(); opts.intra_op_num_threads = 8
 texts = ["The player says: Could you go chop some firewood?",
          "O jogador diz: estou com fome, pode cozinhar algo?",
          "The player says: We need wood, go to work."]
-for path in ["onnx/laya.onnx", "onnx/laya-int8.onnx"]:
+for path in ["checkpoints/onnx/laya.onnx", "checkpoints/onnx/laya-int8.onnx"]:
     sess = ort.InferenceSession(path, opts, providers=["CPUExecutionProvider"])
     for text in texts:
         feed = inputs(text)

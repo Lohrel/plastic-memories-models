@@ -1,5 +1,5 @@
 """Ask the reply LLM (the mod's provider.json: NanoGPT, DeepSeek V4.1 Flash) to choose the skill for each
-play-set line; save raw answers and timings. Run from ~/laya-main/train (v14 catalogue). Key never printed."""
+play-set line; save raw answers and timings. Run from ~/Projects/plastic-memories/models/train (v14 catalogue). Key never printed."""
 import concurrent.futures, difflib, json, os, re, sys, time, urllib.request
 sys.path.insert(0, os.getcwd())
 from catalogue import SKILLS

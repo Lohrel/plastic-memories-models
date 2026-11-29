@@ -1,6 +1,6 @@
 # Benchmark v14-shipped
 
-Models: gate `/home/lohrel/laya-spike/coarse-v7`, router `/home/lohrel/laya-spike/route-v4`, skills `/home/lohrel/laya-spike/clean-56m-v14`.
+Models: gate `/home/lohrel/Projects/plastic-memories/models/checkpoints/coarse-v7`, router `/home/lohrel/Projects/plastic-memories/models/checkpoints/route-v4`, skills `/home/lohrel/Projects/plastic-memories/models/checkpoints/clean-56m-v14`.
 
 ## Play set
 

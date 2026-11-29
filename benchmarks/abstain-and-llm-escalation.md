@@ -93,10 +93,10 @@ answers; median 1.57 s, 90th percentile 2.41 s, about 970 prompt tokens.
 
 ## Re-running
 
-From a checkout of `main` (v14 wording); the environment is `~/laya-spike/.venv`:
+From a checkout of `main` (v14 wording); the environment is `~/Projects/plastic-memories/models/.venv`:
 
 ```bash
-PY=~/laya-spike/.venv/bin/python
+PY=~/Projects/plastic-memories/models/.venv/bin/python
 cd train && $PY ../benchmarks/escalation/sequence_parity.py
 cd train && $PY ../benchmarks/escalation/stage_probs.py 3000        # ~4.5 min
 cd train && $PY ../benchmarks/escalation/llm_choice.py              # calls the provider

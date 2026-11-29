@@ -4,7 +4,7 @@ The synthetic eval measures whether the model generalises across phrasings gener
 it was trained. This measures whether it understands what a player actually typed, using the
 options the mod would really have offered.
 
-    python evaluate_play.py --model ../clean-56m-v7/model-int8.onnx
+    python evaluate_play.py --model ../checkpoints/clean-56m-v7/model-int8.onnx
 """
 import argparse
 import collections

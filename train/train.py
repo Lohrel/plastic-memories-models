@@ -92,7 +92,7 @@ def main():
     parser.add_argument("--width", type=int, default=384)
     parser.add_argument("--embed", type=int, default=128)
     parser.add_argument("--limit", type=int, default=None)
-    parser.add_argument("--out", default="../student")
+    parser.add_argument("--out", default="../checkpoints/student")
     args = parser.parse_args()
 
     device = "cuda" if torch.cuda.is_available() else "cpu"

@@ -43,6 +43,9 @@ Before changing data, recipes or scripts, read `README.md`, `DATA.md`, `LABELS.m
   `research/<topic>/`, with the report and its scripts.
 - Never commit checkpoints, ONNX exports, packs, built data pools, native libraries or audio. They are
   large and `.gitignore` covers them; they are rebuilt by `recipes/`.
+- Checkpoints and exports live in `~/Projects/plastic-memories/store/checkpoints/`, reached from here
+  through the `checkpoints` link (scripts use `../checkpoints/<name>` from `train/`). Packed bundles
+  go to `store/bundles/`.
 - Throwaway checks stay outside the repository and are never cited as results.
 
 ## Verification before completion

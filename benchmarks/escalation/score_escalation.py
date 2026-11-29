@@ -1,7 +1,7 @@
 import json, numpy as np
 exec(open("escalation.py").read().split("rows = [(r, *decide(r))")[0])
 llm = {x["text"]: x for x in json.load(open("llm_choice_deepseek.json"))}
-v15 = {json.loads(l)["text"]: json.loads(l) for l in open("/home/lohrel/laya-spike/data/play-eval.jsonl") if l.strip()}
+v15 = {json.loads(l)["text"]: json.loads(l) for l in open("/home/lohrel/Projects/plastic-memories/models/data/play-eval.jsonl") if l.strip()}
 temps = json.load(open("abstain_fit_v14.json"))["temps"]
 rows = [(r, *decide(r)) for r in play]
 cut10 = sorted(least(r) for r, _, _ in rows)[round(len(rows) * 0.10)]

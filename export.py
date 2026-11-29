@@ -27,11 +27,11 @@ print("TORCH_LOGITS", [round(float(v), 4) for v in torch_logits[0]])
 
 os.makedirs("onnx", exist_ok=True)
 torch.onnx.export(
-    model, args, "onnx/laya.onnx",
+    model, args, "checkpoints/onnx/laya.onnx",
     input_names=["input_ids", "attention_mask", "marker_pos", "marker_mask", "qtype"],
     output_names=["logits", "act_logits"],
     dynamic_axes={"input_ids": {0: "b", 1: "s"}, "attention_mask": {0: "b", 1: "s"},
                   "marker_pos": {0: "b", 1: "o"}, "marker_mask": {0: "b", 1: "o"},
                   "qtype": {0: "b"}, "logits": {0: "b", 1: "o"}},
     opset_version=17, dynamo=False)
-print("EXPORT_OK", round(os.path.getsize("onnx/laya.onnx") / 1e6), "MB")
+print("EXPORT_OK", round(os.path.getsize("checkpoints/onnx/laya.onnx") / 1e6), "MB")

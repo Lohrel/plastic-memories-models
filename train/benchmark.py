@@ -7,7 +7,7 @@
    router, each with its top confusions. The held-out split is rebuilt with every pool, so these
    compare versions only roughly; the play set is what compares them exactly.
 
-    python benchmark.py --name v15 --gate ../coarse-v9 --route ../route-v5 --skills ../clean-56m-v15
+    python benchmark.py --name v15 --gate ../checkpoints/coarse-v9 --route ../checkpoints/route-v5 --skills ../checkpoints/clean-56m-v15
 """
 import argparse
 import collections

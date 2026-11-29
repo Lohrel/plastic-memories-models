@@ -17,3 +17,6 @@ natives/
 group-*/
 route-*/
 packs*/
+
+# Checkpoints, exports and onnx/ live in ../store/checkpoints; this is the link to them.
+checkpoints

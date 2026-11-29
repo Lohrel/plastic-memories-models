@@ -103,7 +103,7 @@ def report(title, rows, guesses, ms):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--eval", default="../data/eval.jsonl")
-    parser.add_argument("--student", default="../student/student.pt")
+    parser.add_argument("--student", default="../checkpoints/student/student.pt")
     parser.add_argument("--teacher-limit", type=int, default=400)
     args = parser.parse_args()
 
