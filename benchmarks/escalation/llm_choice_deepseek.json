@@ -1,0 +1,5937 @@
+[
+ {
+  "text": "and who are you exactly?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.6081585884094238,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 8,
+   "total_tokens": 975,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 71
+  }
+ },
+ {
+  "text": "are we in Japan?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.3219735622406006,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "created_cache_tokens": 896,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 966,
+   "cost": 4.0584200000000004e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Are you the one that takes care of the farm?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.457582473754883,
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 8,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 76,
+   "cost": 1.41156e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "BUGA!",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.528160810470581,
+  "usage": {
+   "prompt_tokens": 964,
+   "completion_tokens": 8,
+   "total_tokens": 972,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 964,
+   "cost": 4.05068e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Can't we be friends? I want to get to know you",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.1609959602355957,
+  "usage": {
+   "prompt_tokens": 974,
+   "completion_tokens": 8,
+   "total_tokens": 982,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 78,
+   "cost": 1.4193e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "can you give me another chicken? I'm veeeery hungry",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 1.7515177726745605,
+  "usage": {
+   "prompt_tokens": 974,
+   "completion_tokens": 11,
+   "total_tokens": 985,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 78,
+   "cost": 1.5393e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "dasd",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.5993454456329346,
+  "usage": {
+   "prompt_tokens": 963,
+   "completion_tokens": 8,
+   "total_tokens": 971,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 67
+  }
+ },
+ {
+  "text": "do you have any food?",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 2.116204261779785,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 11,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 71,
+   "cost": 1.5122099999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Do you know about Japan?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.215866804122925,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 8,
+   "total_tokens": 975,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 71
+  }
+ },
+ {
+  "text": "do you know a boy called Tanjiro?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.1948704719543457,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 8,
+   "total_tokens": 979,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75
+  }
+ },
+ {
+  "text": "do you like bananas?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.3902788162231445,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70,
+   "cost": 1.38834e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Don't be like that... okay, stand if you want. I brought you a present, it's a little bell used on temples.",
+  "raw": "{\"skill\": \"GIVE_GIFT\"}",
+  "skill": "GIVE_GIFT",
+  "valid": true,
+  "seconds": 1.1167871952056885,
+  "usage": {
+   "prompt_tokens": 989,
+   "completion_tokens": 10,
+   "total_tokens": 999,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 93,
+   "cost": 1.5573500000000003e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Evangelia, can you bring me some food?",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 1.0290989875793457,
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 11,
+   "total_tokens": 983,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 76,
+   "cost": 1.53156e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Evangelia, can you give me food?",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 1.1760921478271484,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 11,
+   "total_tokens": 982,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75,
+   "cost": 1.52769e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Evangelia, I'm really hungry, do you have food?",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 1.6658806800842285,
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 11,
+   "total_tokens": 986,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 79,
+   "cost": 1.54317e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Evangelia, what is this village called?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.3646550178527832,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 8,
+   "total_tokens": 979,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75,
+   "cost": 1.4076899999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Evangelia, you didn't give me food",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 1.1039180755615234,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 11,
+   "total_tokens": 982,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75
+  }
+ },
+ {
+  "text": "Excuse me, where am I?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.3796496391296387,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.3999499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Excuse me, who are you?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.4271628856658936,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73
+  }
+ },
+ {
+  "text": "follow me",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 2.5095694065093994,
+  "usage": {
+   "prompt_tokens": 963,
+   "completion_tokens": 8,
+   "total_tokens": 971,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 67,
+   "cost": 1.37673e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Food, I told you, it's the temple down the road leaving Duskendale, I provided him six months worthy of food, and he insisted on giving me this little bell.",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.2755720615386963,
+  "usage": {
+   "prompt_tokens": 998,
+   "completion_tokens": 8,
+   "total_tokens": 1006,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 102,
+   "cost": 1.5121799999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "galo",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.6664745807647705,
+  "usage": {
+   "prompt_tokens": 963,
+   "completion_tokens": 8,
+   "total_tokens": 971,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 67,
+   "cost": 1.37673e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "have you ever heard about demons?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.1802217960357666,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.3960799999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "hello",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.567077398300171,
+  "usage": {
+   "prompt_tokens": 962,
+   "completion_tokens": 8,
+   "total_tokens": 970,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 66
+  }
+ },
+ {
+  "text": "Hello, I'm lost, where are we?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.4375617504119873,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 8,
+   "total_tokens": 979,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75
+  }
+ },
+ {
+  "text": "Hello Kagura, how are you? I brough us some fresh meat and a furnace, would you mind preparing some food for a weary traveller?",
+  "raw": "{\"skill\": \"COOK\"}",
+  "skill": "COOK",
+  "valid": true,
+  "seconds": 2.5221428871154785,
+  "usage": {
+   "prompt_tokens": 992,
+   "completion_tokens": 8,
+   "total_tokens": 1000,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 768,
+   "prompt_tokens_details": {
+    "cached_tokens": 768,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 224
+  }
+ },
+ {
+  "text": "hello, who are you?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.3923096656799316,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 8,
+   "total_tokens": 975,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 71,
+   "cost": 1.3922099999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "hellp",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.807203769683838,
+  "usage": {
+   "prompt_tokens": 963,
+   "completion_tokens": 8,
+   "total_tokens": 971,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 67
+  }
+ },
+ {
+  "text": "Here is a good place to sit.",
+  "raw": "{\"skill\": \"SIT\"}",
+  "skill": "SIT",
+  "valid": true,
+  "seconds": 0.9521462917327881,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.3999499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Here it is, cook something for us, will you?",
+  "raw": "{\"skill\": \"COOK\"}",
+  "skill": "COOK",
+  "valid": true,
+  "seconds": 1.0635106563568115,
+  "usage": {
+   "prompt_tokens": 973,
+   "completion_tokens": 8,
+   "total_tokens": 981,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 77
+  }
+ },
+ {
+  "text": "Here it is, pretty, right? I bought it from a priest, he exchanged it for food to the orphans",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.8362817764282227,
+  "usage": {
+   "prompt_tokens": 984,
+   "completion_tokens": 8,
+   "total_tokens": 992,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 768,
+   "prompt_tokens_details": {
+    "cached_tokens": 768,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 216,
+   "cost": 1.8394399999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Here, now this is better, right? wait here, I'll get us something nice to eat.",
+  "raw": "{\"skill\": \"WAIT\"}",
+  "skill": "WAIT",
+  "valid": true,
+  "seconds": 1.8828165531158447,
+  "usage": {
+   "prompt_tokens": 982,
+   "completion_tokens": 8,
+   "total_tokens": 990,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 86,
+   "cost": 1.4502599999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Hey, follow me, I want to show you something",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.7701334953308105,
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 8,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 76,
+   "cost": 1.41156e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "hey, look at me",
+  "raw": "{\"skill\": \"FACE_PLAYER\"}",
+  "skill": "FACE_PLAYER",
+  "valid": true,
+  "seconds": 1.4513330459594727,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 10,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70,
+   "cost": 1.46834e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "hey, look here",
+  "raw": "{\"skill\": \"LOOK_THERE\"}",
+  "skill": "LOOK_THERE",
+  "valid": true,
+  "seconds": 1.5891029834747314,
+  "usage": {
+   "prompt_tokens": 965,
+   "completion_tokens": 9,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 69,
+   "cost": 1.42447e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "hi",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.6167359352111816,
+  "usage": {
+   "prompt_tokens": 962,
+   "completion_tokens": 8,
+   "total_tokens": 970,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_creation_input_tokens": 896,
+   "cache_read_input_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 896,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "input_tokens": 66,
+   "cost": 4.9098200000000004e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "how tall are you?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.2561547756195068,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70,
+   "cost": 1.38834e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "I didn't offer it to you, I'm feeding the children.",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.364706039428711,
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 8,
+   "total_tokens": 983,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 79
+  }
+ },
+ {
+  "text": "I have found some abandoned tools used in temples, follow me so I can show you",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.6165263652801514,
+  "usage": {
+   "prompt_tokens": 978,
+   "completion_tokens": 8,
+   "total_tokens": 986,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 82,
+   "cost": 1.4347799999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "I... I kinda did, actually... I'm from Duskendale valley",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.185211420059204,
+  "usage": {
+   "prompt_tokens": 976,
+   "completion_tokens": 8,
+   "total_tokens": 984,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 80,
+   "cost": 1.42704e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "I'm really hungry, could I have something to eat?",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 2.725249767303467,
+  "usage": {
+   "prompt_tokens": 973,
+   "completion_tokens": 11,
+   "total_tokens": 984,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_creation_input_tokens": 896,
+   "cache_read_input_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 896,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "input_tokens": 77
+  }
+ },
+ {
+  "text": "I'm really sorry... I wish things get better for you.",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.7636075019836426,
+  "usage": {
+   "prompt_tokens": 974,
+   "completion_tokens": 8,
+   "total_tokens": 982,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_creation_input_tokens": 896,
+   "cache_read_input_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 896,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "input_tokens": 78
+  }
+ },
+ {
+  "text": "I'm sorry... I didn't mean to scare you, I'm actually lost in this city, could you point me to the closest tavern?",
+  "raw": "{\"skill\": \"SHOW_ME\"}",
+  "skill": "SHOW_ME",
+  "valid": true,
+  "seconds": 1.933995008468628,
+  "usage": {
+   "prompt_tokens": 990,
+   "completion_tokens": 10,
+   "total_tokens": 1000,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 94,
+   "cost": 1.56122e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Juliette, can you follow me? I want to show you something",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 0.9801669120788574,
+  "usage": {
+   "prompt_tokens": 976,
+   "completion_tokens": 8,
+   "total_tokens": 984,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 80
+  }
+ },
+ {
+  "text": "Kagura, sit here, let's talk a little bit.",
+  "raw": "{\"skill\": \"SIT\"}",
+  "skill": "SIT",
+  "valid": true,
+  "seconds": 1.1206028461456299,
+  "usage": {
+   "prompt_tokens": 974,
+   "completion_tokens": 8,
+   "total_tokens": 982,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 78
+  }
+ },
+ {
+  "text": "look here",
+  "raw": "{\"skill\": \"LOOK_THERE\"}",
+  "skill": "LOOK_THERE",
+  "valid": true,
+  "seconds": 1.088181734085083,
+  "usage": {
+   "prompt_tokens": 963,
+   "completion_tokens": 9,
+   "total_tokens": 972,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 67
+  }
+ },
+ {
+  "text": "Look... I'm rich, you're right, but I'm not the sort of person who is snob about it. I'm the lord of Duskendale, have you heard of it?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.6949727535247803,
+  "usage": {
+   "prompt_tokens": 1001,
+   "completion_tokens": 8,
+   "total_tokens": 1009,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 105
+  }
+ },
+ {
+  "text": "Maret, do you have some food?",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 1.329888105392456,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 11,
+   "total_tokens": 981,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74,
+   "cost": 1.52382e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Maret, I'm hungry, can you give me food?",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 1.4335606098175049,
+  "usage": {
+   "prompt_tokens": 974,
+   "completion_tokens": 11,
+   "total_tokens": 985,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 78,
+   "cost": 1.5393e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Maybe another one? for the journey?",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 1.8193104267120361,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 11,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.5199499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "My favorite color is black",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.2216296195983887,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70,
+   "cost": 1.38834e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "never heard of demons?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.8746869564056396,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70,
+   "cost": 1.38834e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*Next day arrives, I'm giving food for the orphans that live nearby.\"",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.650179386138916,
+  "usage": {
+   "prompt_tokens": 977,
+   "completion_tokens": 8,
+   "total_tokens": 985,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 81,
+   "cost": 1.4309099999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*Next day.* So, are you a bit less angry with me?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.2744405269622803,
+  "usage": {
+   "prompt_tokens": 976,
+   "completion_tokens": 8,
+   "total_tokens": 984,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 80,
+   "cost": 1.42704e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "No... that's not what I meant... it's just that the people of Duskendale are happy and well treated, I'm not some corrupt lordling that steps on people.",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.531085729598999,
+  "usage": {
+   "prompt_tokens": 998,
+   "completion_tokens": 8,
+   "total_tokens": 1006,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 102
+  }
+ },
+ {
+  "text": "No, today the sky is clear blue, not many clouds up there.",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.5296800136566162,
+  "usage": {
+   "prompt_tokens": 976,
+   "completion_tokens": 8,
+   "total_tokens": 984,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 80
+  }
+ },
+ {
+  "text": "really? what have you heard about them?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.7660548686981201,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 8,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74
+  }
+ },
+ {
+  "text": "Right... but where am I?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.5779967308044434,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.3960799999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Roxani?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.5495529174804688,
+  "usage": {
+   "prompt_tokens": 965,
+   "completion_tokens": 8,
+   "total_tokens": 973,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 69
+  }
+ },
+ {
+  "text": "Sit down with me, I'll tell you more about my adventures, if you're interested.",
+  "raw": "{\"skill\": \"SIT\"}",
+  "skill": "SIT",
+  "valid": true,
+  "seconds": 1.6305770874023438,
+  "usage": {
+   "prompt_tokens": 981,
+   "completion_tokens": 8,
+   "total_tokens": 989,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 85,
+   "cost": 1.4463899999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Sorry... I was sleeping really hard... do you like my clothes?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.0407283306121826,
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 8,
+   "total_tokens": 983,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 79,
+   "cost": 1.42317e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Souls?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.27433180809021,
+  "usage": {
+   "prompt_tokens": 965,
+   "completion_tokens": 8,
+   "total_tokens": 973,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 69
+  }
+ },
+ {
+  "text": "Thank you. Can I show you something?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.8427765369415283,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 8,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74,
+   "cost": 1.4038199999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "that's alright... how are you feeling?",
+  "raw": "{\"skill\": \"SHOW_MOOD\"}",
+  "skill": "SHOW_MOOD",
+  "valid": true,
+  "seconds": 2.7689731121063232,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 11,
+   "total_tokens": 981,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74,
+   "cost": 1.52382e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "UGA BUGA UGA BUA",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.5721735954284668,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.3999499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "wait here",
+  "raw": "{\"skill\": \"WAIT\"}",
+  "skill": "WAIT",
+  "valid": true,
+  "seconds": 1.6297049522399902,
+  "usage": {
+   "prompt_tokens": 963,
+   "completion_tokens": 8,
+   "total_tokens": 971,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 67,
+   "cost": 1.37673e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "wait here.",
+  "raw": "{\"skill\": \"WAIT\"}",
+  "skill": "WAIT",
+  "valid": true,
+  "seconds": 0.9227967262268066,
+  "usage": {
+   "prompt_tokens": 964,
+   "completion_tokens": 8,
+   "total_tokens": 972,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 68,
+   "cost": 1.3806e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "what about demons? know anything about it?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 0.886998176574707,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 8,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74
+  }
+ },
+ {
+  "text": "What do I look like to you?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.53605318069458,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.3999499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "what do they do?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.4546778202056885,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70,
+   "cost": 1.38834e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "what is my favorite color?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.539062738418579,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 8,
+   "total_tokens": 975,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 71,
+   "cost": 1.3922099999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Where are we?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.3163211345672607,
+  "usage": {
+   "prompt_tokens": 965,
+   "completion_tokens": 8,
+   "total_tokens": 973,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 69,
+   "cost": 1.38447e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "who are you?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.7660818099975586,
+  "usage": {
+   "prompt_tokens": 965,
+   "completion_tokens": 8,
+   "total_tokens": 973,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 69,
+   "cost": 1.38447e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Why so rude? what did I do to you?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.418292760848999,
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 8,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 76,
+   "cost": 1.41156e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Work... I had a reunion with some bureaucrats, now I'll be returning to my homeland",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.4512760639190674,
+  "usage": {
+   "prompt_tokens": 980,
+   "completion_tokens": 8,
+   "total_tokens": 988,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 84,
+   "cost": 1.4425199999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "you're not looking, look at me please",
+  "raw": "{\"skill\": \"FACE_PLAYER\"}",
+  "skill": "FACE_PLAYER",
+  "valid": true,
+  "seconds": 2.9034688472747803,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 10,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74,
+   "cost": 1.48382e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "You sure? Demon you know?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.7264115810394287,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.3960799999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "alright... tea it is.",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.8659567832946777,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.3960799999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "alright, wait here",
+  "raw": "{\"skill\": \"WAIT\"}",
+  "skill": "WAIT",
+  "valid": true,
+  "seconds": 1.394594430923462,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70,
+   "cost": 1.38834e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "a zombie crawler? weird... let's head back home",
+  "raw": "{\"skill\": \"GO_HOME\"}",
+  "skill": "GO_HOME",
+  "valid": true,
+  "seconds": 1.9734060764312744,
+  "usage": {
+   "prompt_tokens": 973,
+   "completion_tokens": 9,
+   "total_tokens": 982,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 77,
+   "cost": 1.4554299999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "dance with me, come on!",
+  "raw": "{\"skill\": \"DANCE\"}",
+  "skill": "DANCE",
+  "valid": true,
+  "seconds": 1.7023603916168213,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.3999499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Do you know anyone called Tanjiro?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.404308795928955,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 8,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74
+  }
+ },
+ {
+  "text": "Excuse me... who are you?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.2213466167449951,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.3999499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "follow me, I need to show you something",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.4130253791809082,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 8,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74
+  }
+ },
+ {
+  "text": "Have you heard about demons?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 0.984107494354248,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 8,
+   "total_tokens": 975,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 71,
+   "cost": 1.3922099999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "have you heard of demons?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.9007022380828857,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 8,
+   "total_tokens": 975,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 71,
+   "cost": 1.3922099999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Hilary, I'm feeling very sad, could I get a hug?",
+  "raw": "{\"skill\": \"HUG\"}",
+  "skill": "HUG",
+  "valid": true,
+  "seconds": 1.744903326034546,
+  "usage": {
+   "prompt_tokens": 977,
+   "completion_tokens": 8,
+   "total_tokens": 985,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 81,
+   "cost": 1.4309099999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Hilary, winter is coming, do you think you could chop us some wood?",
+  "raw": "{\"skill\": \"CHOP\"}",
+  "skill": "CHOP",
+  "valid": true,
+  "seconds": 1.4737536907196045,
+  "usage": {
+   "prompt_tokens": 979,
+   "completion_tokens": 8,
+   "total_tokens": 987,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 83
+  }
+ },
+ {
+  "text": "Hug!",
+  "raw": "{\"skill\": \"HUG\"}",
+  "skill": "HUG",
+  "valid": true,
+  "seconds": 3.0809009075164795,
+  "usage": {
+   "prompt_tokens": 964,
+   "completion_tokens": 8,
+   "total_tokens": 972,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 768,
+   "prompt_tokens_details": {
+    "cached_tokens": 768,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 196,
+   "cost": 1.7620399999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "I bought some fresh meat from the market, do you think you could cook us something? it's on the chest.",
+  "raw": "{\"skill\": \"COOK\"}",
+  "skill": "COOK",
+  "valid": true,
+  "seconds": 2.302762031555176,
+  "usage": {
+   "prompt_tokens": 985,
+   "completion_tokens": 8,
+   "total_tokens": 993,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 768,
+   "prompt_tokens_details": {
+    "cached_tokens": 768,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 217
+  }
+ },
+ {
+  "text": "If I have you a few hundred cold coins, would you cook for me?",
+  "raw": "{\"skill\": \"COOK\"}",
+  "skill": "COOK",
+  "valid": true,
+  "seconds": 3.157287836074829,
+  "usage": {
+   "prompt_tokens": 977,
+   "completion_tokens": 8,
+   "total_tokens": 985,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 81,
+   "cost": 1.4309099999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "I'm going to sleep, give me a hug.",
+  "raw": "{\"skill\": \"HUG\"}",
+  "skill": "HUG",
+  "valid": true,
+  "seconds": 1.2196595668792725,
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 8,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 76
+  }
+ },
+ {
+  "text": "I'm ready, follow me.",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.5021321773529053,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.3960799999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "I need to cross the lake.",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 3.0037732124328613,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.3960799999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "maybe a little kiss too?",
+  "raw": "{\"skill\": \"KISS\"}",
+  "skill": "KISS",
+  "valid": true,
+  "seconds": 1.943690299987793,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 8,
+   "total_tokens": 975,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 71,
+   "cost": 1.3922099999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Miriam, sit here, I'm going to show you something.",
+  "raw": "{\"skill\": \"SIT\"}",
+  "skill": "SIT",
+  "valid": true,
+  "seconds": 1.9498183727264404,
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 8,
+   "total_tokens": 983,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 79,
+   "cost": 1.42317e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*Next morning* Good morning Hillary, did you sleep well?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.3878076076507568,
+  "usage": {
+   "prompt_tokens": 974,
+   "completion_tokens": 8,
+   "total_tokens": 982,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 78
+  }
+ },
+ {
+  "text": "oh, no need, its in the house",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.8924851417541504,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 8,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74,
+   "cost": 1.4038199999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "oh, thanks! a nicely cooked steak.",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.0836265087127686,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 8,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74
+  }
+ },
+ {
+  "text": "on the cheek?",
+  "raw": "{\"skill\": \"KISS\"}",
+  "skill": "KISS",
+  "valid": true,
+  "seconds": 1.072075366973877,
+  "usage": {
+   "prompt_tokens": 965,
+   "completion_tokens": 8,
+   "total_tokens": 973,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 69,
+   "cost": 1.38447e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Oof... I killed it, we are safe for now",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.757056713104248,
+  "usage": {
+   "prompt_tokens": 973,
+   "completion_tokens": 8,
+   "total_tokens": 981,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 77,
+   "cost": 1.41543e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "really? what have you heard on those stories?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.2144150733947754,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 8,
+   "total_tokens": 979,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 768,
+   "prompt_tokens_details": {
+    "cached_tokens": 768,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 203
+  }
+ },
+ {
+  "text": "Rude!",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.7292768955230713,
+  "usage": {
+   "prompt_tokens": 964,
+   "completion_tokens": 8,
+   "total_tokens": 972,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 768,
+   "prompt_tokens_details": {
+    "cached_tokens": 768,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 196,
+   "cost": 1.7620399999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "tea is ready? hand me the bread please.",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 1.9027462005615234,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 11,
+   "total_tokens": 982,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75,
+   "cost": 1.52769e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "they are very kind once you get to know them, but most people think they are scary",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.8690667152404785,
+  "usage": {
+   "prompt_tokens": 979,
+   "completion_tokens": 8,
+   "total_tokens": 987,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 83,
+   "cost": 1.4386499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "UGA!",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 3.1809542179107666,
+  "usage": {
+   "prompt_tokens": 964,
+   "completion_tokens": 8,
+   "total_tokens": 972,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 68
+  }
+ },
+ {
+  "text": "wanna fish with me?",
+  "raw": "{\"skill\": \"FISH\"}",
+  "skill": "FISH",
+  "valid": true,
+  "seconds": 2.787872791290283,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 8,
+   "total_tokens": 975,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 768,
+   "prompt_tokens_details": {
+    "cached_tokens": 768,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 199,
+   "cost": 1.77365e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "we are home, finally... let sit down to gather our breath.",
+  "raw": "{\"skill\": \"SIT\"}",
+  "skill": "SIT",
+  "valid": true,
+  "seconds": 2.25154709815979,
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 8,
+   "total_tokens": 983,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 79
+  }
+ },
+ {
+  "text": "*We eat breakfast* Alright, today we need to head to the mines, follow me and stick close, it's dangerous",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.7427613735198975,
+  "usage": {
+   "prompt_tokens": 987,
+   "completion_tokens": 8,
+   "total_tokens": 995,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 91,
+   "cost": 1.46961e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*We head back home* Wow... today was tiring, let's sit down to rest",
+  "raw": "{\"skill\": \"SIT\"}",
+  "skill": "SIT",
+  "valid": true,
+  "seconds": 2.132106304168701,
+  "usage": {
+   "prompt_tokens": 980,
+   "completion_tokens": 8,
+   "total_tokens": 988,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 84,
+   "cost": 1.4425199999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "what was that though?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.293846845626831,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70
+  }
+ },
+ {
+  "text": "Wow, why so agressive?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.5684292316436768,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72
+  }
+ },
+ {
+  "text": "Yeah! I got a huge fish! celebration dance!",
+  "raw": "{\"skill\": \"DANCE\"}",
+  "skill": "DANCE",
+  "valid": true,
+  "seconds": 1.2775356769561768,
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 8,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 76
+  }
+ },
+ {
+  "text": "Hilary, I'm all dirty, we should take a bath.",
+  "raw": "{\"skill\": \"BATH\"}",
+  "skill": "BATH",
+  "valid": true,
+  "seconds": 0.8454017639160156,
+  "usage": {
+   "prompt_tokens": 976,
+   "completion_tokens": 8,
+   "total_tokens": 984,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 80,
+   "cost": 1.42704e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*After the bath* The sky is looking really nice today, let's sit on the porch and watch the clouds?",
+  "raw": "{\"skill\": \"WATCH_SKY\"}",
+  "skill": "WATCH_SKY",
+  "valid": true,
+  "seconds": 2.317939043045044,
+  "usage": {
+   "prompt_tokens": 985,
+   "completion_tokens": 10,
+   "total_tokens": 995,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 89,
+   "cost": 1.5418700000000002e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Look at that! its a squirrel!",
+  "raw": "{\"skill\": \"LOOK_THERE\"}",
+  "skill": "LOOK_THERE",
+  "valid": true,
+  "seconds": 1.1630268096923828,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 9,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.4399499999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "eae shrek, suave?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.6136577129364014,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73
+  }
+ },
+ {
+  "text": "Lets go to far far away?",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.5265002250671387,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.3999499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "cuz we have a mission",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.1691563129425049,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 8,
+   "total_tokens": 975,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 71,
+   "cost": 1.3922099999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "to save a princess",
+  "raw": "{\"skill\": \"BEYOND\"}",
+  "skill": "BEYOND",
+  "valid": true,
+  "seconds": 1.8609330654144287,
+  "usage": {
+   "prompt_tokens": 965,
+   "completion_tokens": 9,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 69
+  }
+ },
+ {
+  "text": "dont you want another Fiona?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.3864357471466064,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.3960799999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "dont matter, just do what I tell you to do",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.7938792705535889,
+  "usage": {
+   "prompt_tokens": 973,
+   "completion_tokens": 8,
+   "total_tokens": 981,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 77
+  }
+ },
+ {
+  "text": "after that you con go back to your swanp and I will never ask you anything",
+  "raw": "{\"skill\": \"GO_HOME\"}",
+  "skill": "GO_HOME",
+  "valid": true,
+  "seconds": 1.0758605003356934,
+  "usage": {
+   "prompt_tokens": 979,
+   "completion_tokens": 9,
+   "total_tokens": 988,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 83,
+   "cost": 1.4786499999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "come here and grab the gear in this chest",
+  "raw": "{\"skill\": \"FETCH_ITEM\"}",
+  "skill": "FETCH_ITEM",
+  "valid": true,
+  "seconds": 1.6901130676269531,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 10,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74,
+   "cost": 1.48382e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "I already have my gear, you need to protect yourself first",
+  "raw": "{\"skill\": \"DEFEND_ME\"}",
+  "skill": "DEFEND_ME",
+  "valid": true,
+  "seconds": 1.2639436721801758,
+  "usage": {
+   "prompt_tokens": 973,
+   "completion_tokens": 10,
+   "total_tokens": 983,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 77
+  }
+ },
+ {
+  "text": "come here you bastard",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.4692142009735107,
+  "usage": {
+   "prompt_tokens": 965,
+   "completion_tokens": 8,
+   "total_tokens": 973,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 69,
+   "cost": 1.38447e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "can you come here pleeease",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.6476972103118896,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.3960799999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "can you fish on this pond?",
+  "raw": "{\"skill\": \"FISH\"}",
+  "skill": "FISH",
+  "valid": true,
+  "seconds": 2.0075461864471436,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72
+  }
+ },
+ {
+  "text": "come here please I want to give you a pole",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.7643942832946777,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 8,
+   "total_tokens": 979,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75
+  }
+ },
+ {
+  "text": "can you come here and stay by my side",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.7978510856628418,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 8,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74,
+   "cost": 1.4038199999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Hi shrek",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.6970150470733643,
+  "usage": {
+   "prompt_tokens": 964,
+   "completion_tokens": 8,
+   "total_tokens": 972,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 68,
+   "cost": 1.3806e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "I want the cake that is in the chest, can you give it to me, please?",
+  "raw": "{\"skill\": \"FETCH_ITEM\"}",
+  "skill": "FETCH_ITEM",
+  "valid": true,
+  "seconds": 1.1111726760864258,
+  "usage": {
+   "prompt_tokens": 980,
+   "completion_tokens": 10,
+   "total_tokens": 990,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 84,
+   "cost": 1.52252e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "can you cook some food for me?",
+  "raw": "{\"skill\": \"COOK\"}",
+  "skill": "COOK",
+  "valid": true,
+  "seconds": 1.2873823642730713,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.3999499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "there is raw mutton in the chest, can you cook it for me?",
+  "raw": "{\"skill\": \"COOK\"}",
+  "skill": "COOK",
+  "valid": true,
+  "seconds": 2.602771282196045,
+  "usage": {
+   "prompt_tokens": 977,
+   "completion_tokens": 8,
+   "total_tokens": 985,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 81,
+   "cost": 1.4309099999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "but im hungry now",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 0.986922025680542,
+  "usage": {
+   "prompt_tokens": 965,
+   "completion_tokens": 11,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 69,
+   "cost": 1.50447e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "kill him",
+  "raw": "{\"skill\": \"BEYOND\"}",
+  "skill": "BEYOND",
+  "valid": true,
+  "seconds": 2.230353832244873,
+  "usage": {
+   "prompt_tokens": 963,
+   "completion_tokens": 9,
+   "total_tokens": 972,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 67,
+   "cost": 1.4167299999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "but he is talking badly about Fiona",
+  "raw": "{\"skill\": \"BEYOND\"}",
+  "skill": "BEYOND",
+  "valid": true,
+  "seconds": 2.458146095275879,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 9,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.4360799999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "it was \"Plague\" go after him",
+  "raw": "{\"skill\": \"DEFEND_ME\"}",
+  "skill": "DEFEND_ME",
+  "valid": true,
+  "seconds": 1.4511544704437256,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 10,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74,
+   "cost": 1.48382e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "ok can you try cooking the mutton again?",
+  "raw": "{\"skill\": \"COOK\"}",
+  "skill": "COOK",
+  "valid": true,
+  "seconds": 1.6877472400665283,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 8,
+   "total_tokens": 979,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75,
+   "cost": 1.4076899999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "now I need some wood, can you get it for me?",
+  "raw": "{\"skill\": \"CHOP\"}",
+  "skill": "CHOP",
+  "valid": true,
+  "seconds": 1.5009517669677734,
+  "usage": {
+   "prompt_tokens": 974,
+   "completion_tokens": 8,
+   "total_tokens": 982,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 78,
+   "cost": 1.4193e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "here I found a tree",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.9620287418365479,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70,
+   "cost": 1.38834e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "jump on lava",
+  "raw": "{\"skill\": \"BEYOND\"}",
+  "skill": "BEYOND",
+  "valid": true,
+  "seconds": 1.9958791732788086,
+  "usage": {
+   "prompt_tokens": 965,
+   "completion_tokens": 9,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 69,
+   "cost": 1.42447e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "dance for me",
+  "raw": "{\"skill\": \"DANCE\"}",
+  "skill": "DANCE",
+  "valid": true,
+  "seconds": 1.867093563079834,
+  "usage": {
+   "prompt_tokens": 965,
+   "completion_tokens": 8,
+   "total_tokens": 973,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 69,
+   "cost": 1.38447e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "go fish",
+  "raw": "{\"skill\": \"FISH\"}",
+  "skill": "FISH",
+  "valid": true,
+  "seconds": 2.3858258724212646,
+  "usage": {
+   "prompt_tokens": 963,
+   "completion_tokens": 8,
+   "total_tokens": 971,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 67,
+   "cost": 1.37673e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "follow me, I want to show you something",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.67100191116333,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 8,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74
+  }
+ },
+ {
+  "text": "I want you to fish for me",
+  "raw": "{\"skill\": \"FISH\"}",
+  "skill": "FISH",
+  "valid": true,
+  "seconds": 1.5423107147216797,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.3960799999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "this fish sucks, I cant eat that",
+  "raw": "{\"skill\": \"COOK\"}",
+  "skill": "COOK",
+  "valid": true,
+  "seconds": 1.409834861755371,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.3999499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "hey shrek follow me",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.2333076000213623,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70
+  }
+ },
+ {
+  "text": "shrek, do you believe in christ",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.6899018287658691,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.3999499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "then you're a fucking heretic",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 2.363342523574829,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72
+  }
+ },
+ {
+  "text": "I should put you on the cross",
+  "raw": "{\"skill\": \"BEYOND\"}",
+  "skill": "BEYOND",
+  "valid": true,
+  "seconds": 1.6143548488616943,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 9,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.4360799999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "you should take a bath on this pond, dont worry it is very muddy",
+  "raw": "{\"skill\": \"BATH\"}",
+  "skill": "BATH",
+  "valid": true,
+  "seconds": 1.4494309425354004,
+  "usage": {
+   "prompt_tokens": 976,
+   "completion_tokens": 8,
+   "total_tokens": 984,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 80
+  }
+ },
+ {
+  "text": "thats nice, clean yourself you ugly bastard, I lied to you, it wasnt muddy at all",
+  "raw": "{\"skill\": \"BATH\"}",
+  "skill": "BATH",
+  "valid": true,
+  "seconds": 1.6870968341827393,
+  "usage": {
+   "prompt_tokens": 982,
+   "completion_tokens": 8,
+   "total_tokens": 990,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 86,
+   "cost": 1.4502599999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "hello, let's sit down",
+  "raw": "{\"skill\": \"SIT\"}",
+  "skill": "SIT",
+  "valid": true,
+  "seconds": 1.6484355926513672,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 8,
+   "total_tokens": 975,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 71
+  }
+ },
+ {
+  "text": "lets sit and watch the sky?",
+  "raw": "{\"skill\": \"WATCH_SKY\"}",
+  "skill": "WATCH_SKY",
+  "valid": true,
+  "seconds": 1.1735291481018066,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 10,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.47608e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "there is a onsen here, we should take a bath",
+  "raw": "{\"skill\": \"BATH\"}",
+  "skill": "BATH",
+  "valid": true,
+  "seconds": 1.3343307971954346,
+  "usage": {
+   "prompt_tokens": 973,
+   "completion_tokens": 8,
+   "total_tokens": 981,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 77,
+   "cost": 1.41543e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "let's dance my friend! the music is incredible!",
+  "raw": "{\"skill\": \"DANCE\"}",
+  "skill": "DANCE",
+  "valid": true,
+  "seconds": 1.0770163536071777,
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 8,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 76
+  }
+ },
+ {
+  "text": "*Hours later* Dude, I need some wood, would you mind chopping some?",
+  "raw": "{\"skill\": \"CHOP\"}",
+  "skill": "CHOP",
+  "valid": true,
+  "seconds": 1.2652511596679688,
+  "usage": {
+   "prompt_tokens": 980,
+   "completion_tokens": 8,
+   "total_tokens": 988,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 84
+  }
+ },
+ {
+  "text": "follow me dude",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.0355496406555176,
+  "usage": {
+   "prompt_tokens": 964,
+   "completion_tokens": 8,
+   "total_tokens": 972,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 68,
+   "cost": 1.3806e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Zlate! My dude! how are you?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.89996337890625,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 8,
+   "total_tokens": 979,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75
+  }
+ },
+ {
+  "text": "hey, can you cook us something? I'm starving",
+  "raw": "{\"skill\": \"COOK\"}",
+  "skill": "COOK",
+  "valid": true,
+  "seconds": 1.9385507106781006,
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 8,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 76
+  }
+ },
+ {
+  "text": "Nadia, lets take a bath in the onsen?",
+  "raw": "{\"skill\": \"BATH\"}",
+  "skill": "BATH",
+  "valid": true,
+  "seconds": 2.07588791847229,
+  "usage": {
+   "prompt_tokens": 973,
+   "completion_tokens": 8,
+   "total_tokens": 981,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 77,
+   "cost": 1.41543e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*After a good an relaxing morning bath* Nadia, I need you to cut some wood for us, can you do it?",
+  "raw": "{\"skill\": \"CHOP\"}",
+  "skill": "CHOP",
+  "valid": true,
+  "seconds": 1.1158103942871094,
+  "usage": {
+   "prompt_tokens": 988,
+   "completion_tokens": 8,
+   "total_tokens": 996,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 92,
+   "cost": 1.47348e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "I need also need you to cut that other tree down, please",
+  "raw": "{\"skill\": \"CHOP\"}",
+  "skill": "CHOP",
+  "valid": true,
+  "seconds": 2.0364551544189453,
+  "usage": {
+   "prompt_tokens": 974,
+   "completion_tokens": 8,
+   "total_tokens": 982,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 78
+  }
+ },
+ {
+  "text": "follow me, I'll lead you there",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.6538159847259521,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 8,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 73,
+   "cost": 1.3999499999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "I'm here, follow me",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.2968547344207764,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 8,
+   "total_tokens": 975,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 71
+  }
+ },
+ {
+  "text": "Here is the tree, cut it down, please.",
+  "raw": "{\"skill\": \"CHOP\"}",
+  "skill": "CHOP",
+  "valid": true,
+  "seconds": 1.1493687629699707,
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 8,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 76
+  }
+ },
+ {
+  "text": "Maybe you're too tired, that's alright, we should sit down to rest",
+  "raw": "{\"skill\": \"SIT\"}",
+  "skill": "SIT",
+  "valid": true,
+  "seconds": 1.558894395828247,
+  "usage": {
+   "prompt_tokens": 977,
+   "completion_tokens": 8,
+   "total_tokens": 985,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 81,
+   "cost": 1.4309099999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*Some minutes later* Let's head back home, follow me.",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.8148469924926758,
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 8,
+   "total_tokens": 983,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 79
+  }
+ },
+ {
+  "text": "Look there! it's a wolf!",
+  "raw": "{\"skill\": \"LOOK_THERE\"}",
+  "skill": "LOOK_THERE",
+  "valid": true,
+  "seconds": 1.3302819728851318,
+  "usage": {
+   "prompt_tokens": 969,
+   "completion_tokens": 9,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 768,
+   "prompt_tokens_details": {
+    "cached_tokens": 768,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 201
+  }
+ },
+ {
+  "text": "Here, eat this bread, I baked it today.",
+  "raw": "{\"skill\": \"GIVE_FOOD\"}",
+  "skill": "GIVE_FOOD",
+  "valid": true,
+  "seconds": 1.2607696056365967,
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 11,
+   "total_tokens": 983,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 76,
+   "cost": 1.53156e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*I hug her* Are you feeling alright?",
+  "raw": "{\"skill\": \"HUG\"}",
+  "skill": "HUG",
+  "valid": true,
+  "seconds": 0.9600610733032227,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 8,
+   "total_tokens": 979,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75,
+   "cost": 1.4076899999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*I hug her*",
+  "raw": "{\"skill\": \"HUG\"}",
+  "skill": "HUG",
+  "valid": true,
+  "seconds": 1.4660611152648926,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70,
+   "cost": 1.38834e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*I kiss her* Love you, sorry for overloading you.",
+  "raw": "{\"skill\": \"KISS\"}",
+  "skill": "KISS",
+  "valid": true,
+  "seconds": 1.072556734085083,
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 8,
+   "total_tokens": 983,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 79,
+   "cost": 1.42317e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*Back at home* Alright, time for dinner! let's eat!",
+  "raw": "{\"skill\": \"SHARE_MEAL\"}",
+  "skill": "SHARE_MEAL",
+  "valid": true,
+  "seconds": 1.4904532432556152,
+  "usage": {
+   "prompt_tokens": 977,
+   "completion_tokens": 11,
+   "total_tokens": 988,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 81
+  }
+ },
+ {
+  "text": "come on, take a bite.",
+  "raw": "{\"skill\": \"EAT\"}",
+  "skill": "EAT",
+  "valid": true,
+  "seconds": 1.2879128456115723,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.3960799999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Sigh... alright, a bath then? I will warm it up for you.",
+  "raw": "{\"skill\": \"BATH\"}",
+  "skill": "BATH",
+  "valid": true,
+  "seconds": 1.515984296798706,
+  "usage": {
+   "prompt_tokens": 978,
+   "completion_tokens": 8,
+   "total_tokens": 986,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 82,
+   "cost": 1.4347799999999998e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*we enter the bath* woooow... so nice... the water is perfect, I'm really glad I was able to pull the warm water from the mountain.",
+  "raw": "{\"skill\": \"BATH\"}",
+  "skill": "BATH",
+  "valid": true,
+  "seconds": 1.5652320384979248,
+  "usage": {
+   "prompt_tokens": 995,
+   "completion_tokens": 8,
+   "total_tokens": 1003,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 99,
+   "cost": 1.50057e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Let's head to sleep, give me a goodnight kiss.",
+  "raw": "{\"skill\": \"KISS\"}",
+  "skill": "KISS",
+  "valid": true,
+  "seconds": 1.3119401931762695,
+  "usage": {
+   "prompt_tokens": 974,
+   "completion_tokens": 8,
+   "total_tokens": 982,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 78
+  }
+ },
+ {
+  "text": "I'm stepped on mud... I'm going to take a bath.",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.1270427703857422,
+  "usage": {
+   "prompt_tokens": 975,
+   "completion_tokens": 8,
+   "total_tokens": 983,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 79,
+   "cost": 1.42317e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*Days later* You're well rested now, right? can you chop some wood now?",
+  "raw": "{\"skill\": \"CHOP\"}",
+  "skill": "CHOP",
+  "valid": true,
+  "seconds": 1.3409054279327393,
+  "usage": {
+   "prompt_tokens": 980,
+   "completion_tokens": 8,
+   "total_tokens": 988,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 84,
+   "cost": 1.4425199999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "let's share a meal now, shall we?",
+  "raw": "{\"skill\": \"SHARE_MEAL\"}",
+  "skill": "SHARE_MEAL",
+  "valid": true,
+  "seconds": 1.5953850746154785,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 11,
+   "total_tokens": 982,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75
+  }
+ },
+ {
+  "text": "Itadakimasu!",
+  "raw": "{\"skill\": \"SHARE_MEAL\"}",
+  "skill": "SHARE_MEAL",
+  "valid": true,
+  "seconds": 1.1180832386016846,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 11,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70
+  }
+ },
+ {
+  "text": "You should Eat too, the food is delicious",
+  "raw": "{\"skill\": \"EAT\"}",
+  "skill": "EAT",
+  "valid": true,
+  "seconds": 1.7842800617218018,
+  "usage": {
+   "prompt_tokens": 970,
+   "completion_tokens": 8,
+   "total_tokens": 978,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 74,
+   "cost": 1.4038199999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "love, look at me",
+  "raw": "{\"skill\": \"FACE_PLAYER\"}",
+  "skill": "FACE_PLAYER",
+  "valid": true,
+  "seconds": 3.076256513595581,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 10,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70
+  }
+ },
+ {
+  "text": "Love you! *kiss*",
+  "raw": "{\"skill\": \"KISS\"}",
+  "skill": "KISS",
+  "valid": true,
+  "seconds": 2.0198657512664795,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72
+  }
+ },
+ {
+  "text": "Look, Sif is back, wanna pet him? I promise he is gentle.",
+  "raw": "{\"skill\": \"PET_ANIMAL\"}",
+  "skill": "PET_ANIMAL",
+  "valid": true,
+  "seconds": 2.30936336517334,
+  "usage": {
+   "prompt_tokens": 978,
+   "completion_tokens": 10,
+   "total_tokens": 988,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 82,
+   "cost": 1.51478e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "let's go fishing?",
+  "raw": "{\"skill\": \"FISH\"}",
+  "skill": "FISH",
+  "valid": true,
+  "seconds": 1.4138131141662598,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70
+  }
+ },
+ {
+  "text": "tell me if you catch any fish",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.9192442893981934,
+  "usage": {
+   "prompt_tokens": 968,
+   "completion_tokens": 8,
+   "total_tokens": 976,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 72,
+   "cost": 1.3960799999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "hmmm... I hope I catch a big one",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.223562240600586,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 8,
+   "total_tokens": 979,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75,
+   "cost": 1.4076899999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "Oh! you got one! what is it?",
+  "raw": "{\"skill\": \"NONE\"}",
+  "skill": "NONE",
+  "valid": true,
+  "seconds": 1.080709457397461,
+  "usage": {
+   "prompt_tokens": 971,
+   "completion_tokens": 8,
+   "total_tokens": 979,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 75,
+   "cost": 1.4076899999999999e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "*We get the fish* good job! let's head back home, follow me.",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.5112762451171875,
+  "usage": {
+   "prompt_tokens": 979,
+   "completion_tokens": 8,
+   "total_tokens": 987,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 83
+  }
+ },
+ {
+  "text": "you almost live there too, come on, follow me",
+  "raw": "{\"skill\": \"FOLLOW\"}",
+  "skill": "FOLLOW",
+  "valid": true,
+  "seconds": 1.5671660900115967,
+  "usage": {
+   "prompt_tokens": 972,
+   "completion_tokens": 8,
+   "total_tokens": 980,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 76,
+   "cost": 1.41156e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "let's watch the sky?",
+  "raw": "{\"skill\": \"WATCH_SKY\"}",
+  "skill": "WATCH_SKY",
+  "valid": true,
+  "seconds": 1.2142858505249023,
+  "usage": {
+   "prompt_tokens": 967,
+   "completion_tokens": 10,
+   "total_tokens": 977,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 71
+  }
+ },
+ {
+  "text": "kiss me love!",
+  "raw": "{\"skill\": \"KISS\"}",
+  "skill": "KISS",
+  "valid": true,
+  "seconds": 1.226142168045044,
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 8,
+   "total_tokens": 974,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 70,
+   "cost": 1.38834e-05,
+   "currency": "USD"
+  }
+ },
+ {
+  "text": "let's dance! I'm feeling so happy right now!",
+  "raw": "{\"skill\": \"DANCE\"}",
+  "skill": "DANCE",
+  "valid": true,
+  "seconds": 1.3817214965820312,
+  "usage": {
+   "prompt_tokens": 973,
+   "completion_tokens": 8,
+   "total_tokens": 981,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   },
+   "cache_read_input_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 896,
+    "created_cache_tokens": 0,
+    "audio_tokens": 0
+   },
+   "citation_tokens": 0,
+   "num_search_queries": 0,
+   "cache_creation_input_tokens": 0,
+   "input_tokens": 77,
+   "cost": 1.41543e-05,
+   "currency": "USD"
+  }
+ }
+]
