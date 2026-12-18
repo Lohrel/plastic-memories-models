@@ -11,17 +11,17 @@ mod answers it in character as beyond her for now.
 
 # Stage 1. TALKING and BEYOND end the cascade: nothing is asked for, or nothing she could ever do.
 CATEGORIES = {
-    # Written to the gate's token budget (PROMPTS.md): 149 of 176, every option under 48.
+    # Written to the gate's token budget (160 option tokens in head 176, test_budget.py), every option under 48.
     "WORK": "the player asks her to work: food and eating, gathering, fetching or storing items, crafting, "
             "farming, animals",
     "COMPANY": "the player asks her to come along, go somewhere, stay, stop, rest, bathe, look at something, "
                "or keep them safe",
-    "AFFECTION": "the player asks her for affection or play, or gives it to return: hugs, kisses, holding "
-                 "hands, dancing, singing, a playful shove, petting animals, her gifts",
+    "AFFECTION": "the player asks her for affection or play, or gives it back: hugs, kisses, holding "
+                 "hands, dancing, singing, playful shove, petting animals, gifts",
     "TALKING": "nothing is asked of her: chat, greetings, hints, questions about her or the world, or the "
                "player's own doings and plans",
     "BEYOND": "the player asks her for what no villager could do: hurt or rob someone, destroy, build, fly, "
-              "change the weather, travel to other worlds, make things appear",
+              "change weather, other worlds, make things appear",
 }
 
 # Stage 2, per category. The option's name is shown before its description ("GATHERING: ..."), so a

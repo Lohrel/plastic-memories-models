@@ -637,6 +637,14 @@ QUESTION = re.compile(r"\b(would|will|can|could) you\b|you think you could")
 ASKING = re.compile(QUESTION.pattern + r"|i need you to")
 
 
+def _prefix(rng):
+    """A vocative plus opener, without doubling greetings like 'hey hey there,' or 'hey hi,'."""
+    voc, opener = rng.choice(VOCATIVES), rng.choice(OPENERS)
+    if voc.strip(", ").lower() == "hey" and opener.lower().startswith(("hey", "hi", "hello")):
+        return opener
+    return voc + opener
+
+
 def _hedge(rng, core):
     """A request word for this core, or none when it does not fit before it."""
     hedge = rng.choice(HEDGES)
@@ -751,12 +759,12 @@ def requests(skill, count, seed=0):
     phrasings.update(indirect)
     for line in indirect:
         if rng.random() < 0.5:
-            phrasings.add(_with_scene(_noisy(" ".join((rng.choice(VOCATIVES) + rng.choice(OPENERS) + line).split()), rng)))
+            phrasings.add(_with_scene(_noisy(" ".join((_prefix(rng) + line).split()), rng)))
     while len(phrasings) < count:
         if asked and rng.random() < 0.25:
             # A question asks for itself; it only takes a name or a greeting in front.
             phrasings.add(_with_scene(_noisy(" ".join(
-                (rng.choice(VOCATIVES) + rng.choice(OPENERS) + rng.choice(asked)
+                (_prefix(rng) + rng.choice(asked)
                  + ("?" if rng.random() < 0.6 else "")).split()), rng)))
             continue
         core = rng.choice(cores)
@@ -775,7 +783,7 @@ def requests(skill, count, seed=0):
             line = _hedge(rng, core) + core + ", " + _reason(rng, skill)
         else:
             # Greeting, small talk, then the request: the shape that was missed entirely.
-            line = rng.choice(VOCATIVES) + rng.choice(OPENERS) + _reason(rng, skill) + ". " + _hedge(rng, core) + core
+            line = _prefix(rng) + _reason(rng, skill) + ". " + _hedge(rng, core) + core
             line += _trailer(rng, skill, line, core)
         phrasings.add(_with_scene(_noisy(" ".join(line.split()), rng)))
     return sorted(phrasings)

@@ -80,14 +80,14 @@ def category_options(label, rng, tempts=None):
     return chosen
 
 
-def massive_examples(limit_per_locale):
+def massive_examples(limit_per_locale, locales=LOCALES):
     """Utterances with their intent, shaped as skill_examples' rows; each is its own source."""
     from datasets import load_dataset
 
     # mteb's parquet mirror of MASSIVE; the original loader is a dataset script, which is no
     # longer supported. Same data: utterance, intent name, locale.
     rows = []
-    for locale in LOCALES:
+    for locale in locales:
         data = load_dataset("mteb/amazon_massive_intent", locale, split="train")
         # The mirror is sorted by intent, so take a shuffled sample or most intents never appear.
         data = data.shuffle(seed=0)
@@ -97,7 +97,7 @@ def massive_examples(limit_per_locale):
     return rows
 
 
-def skill_examples(with_translations):
+def skill_examples(with_translations, locales=LOCALES):
     """Our catalogue lines in English plus, if asked, machine translations of each one, as
     (text, locale, label, description, English source, whether a person wrote it)."""
     written = roleplay.written_lines()
@@ -107,17 +107,19 @@ def skill_examples(with_translations):
     # model learns them as "nothing", see build().
     english += [(phrasing, taxonomy.BEYOND, SKILLS["NONE"][0]) for phrasing in BEYOND]
     rows = [(text, "en", label, description, text, text in written) for text, label, description in english]
-    # Written in Portuguese already: added as it is, never translated.
-    native = [(line, skill) for skill, lines in dialogues_pt.PT.items() for line in lines]
-    native += [(line, "NONE") for line in dialogues_pt.PT_TALK]
-    native += [(line, taxonomy.BEYOND) for line in dialogues_pt.PT_BEYOND]
-    rows += [(line, "pt", label, SKILLS["NONE" if label == taxonomy.BEYOND else label][0], line, True)
-             for line, label in native]
-    if not with_translations:
+    # Written in Portuguese already: added as it is, never translated, when Portuguese is included.
+    if "pt" in locales:
+        native = [(line, skill) for skill, lines in dialogues_pt.PT.items() for line in lines]
+        native += [(line, "NONE") for line in dialogues_pt.PT_TALK]
+        native += [(line, taxonomy.BEYOND) for line in dialogues_pt.PT_BEYOND]
+        rows += [(line, "pt", label, SKILLS["NONE" if label == taxonomy.BEYOND else label][0], line, True)
+                 for line, label in native]
+    targets = [(locale, NLLB[locale]) for locale in locales if locale in NLLB]
+    if not with_translations or not targets:
         return rows
 
     into = translate.nllb()
-    for locale, code in NLLB.items():
+    for locale, code in targets:
         translated = translate.translate_lines([text for text, _, _ in english], locale,
                                                lambda texts: into(texts, code))
         for (source, label, description), text in zip(english, translated):
@@ -181,10 +183,16 @@ def build(rows, out_path, seed=0):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--massive-per-locale", type=int, default=4000)
+    parser.add_argument("--locales", default=",".join(LOCALES),
+                        help="comma-separated locales to include (use 'en' for English-only)")
     parser.add_argument("--no-translate", action="store_true")
     parser.add_argument("--out", default="data/pool.jsonl")
     parser.add_argument("--tempts", help="mine_negatives.py's output: each line shown beside the group it tempts")
     args = parser.parse_args()
+    locales = [loc.strip() for loc in args.locales.split(",") if loc.strip()]
+    unknown = [loc for loc in locales if loc not in LOCALES]
+    if unknown:
+        raise ValueError(f"unknown locale(s): {unknown}; expected subset of {LOCALES}")
     if args.tempts:
         with open(args.tempts, encoding="utf-8") as mined:
             lines = [line for _, lines in SKILLS.values() for line in lines] + list(BEYOND)
@@ -192,9 +200,9 @@ if __name__ == "__main__":
         print("hard negatives for", len(TEMPTS), "lines", flush=True)
 
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
-    rows = skill_examples(not args.no_translate)
+    rows = skill_examples(not args.no_translate, locales=locales)
     print("catalogue rows", len(rows), flush=True)
     if args.massive_per_locale:
-        rows += massive_examples(args.massive_per_locale)
+        rows += massive_examples(args.massive_per_locale, locales=locales)
     print("total rows", len(rows), flush=True)
     build(rows, args.out)

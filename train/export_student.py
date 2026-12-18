@@ -10,10 +10,13 @@ parser = argparse.ArgumentParser()
 parser.add_argument("--checkpoint", default="../checkpoints/student-pretrained/model.pt")
 parser.add_argument("--out", default="../checkpoints/student-pretrained")
 parser.add_argument("--length", type=int, default=320)
+parser.add_argument("--head-length", type=int, default=0,
+                    help="head budget for option descriptions; defaults to 220 for length 320, else length // 2")
 parser.add_argument("--slots", type=int, default=16,
                     help="option slots the exported shape carries; the mod sends exactly this many")
 parser.add_argument("--eval", default="../data/eval.jsonl")
 args = parser.parse_args()
+head_length = args.head_length or (220 if args.length == 320 else args.length // 2)
 
 import laya
 from laya.common import build_sequence
@@ -39,7 +42,7 @@ def encode(row, options=None):
     names = list(row["options"])
     question = {"t": "choice", "ins": "What is the player asking for?",
                 "crit": {n: row["options"][n] for n in names}}
-    ids, markers = build_sequence(tokenizer, row["text"], question, max_len=args.length)
+    ids, markers = build_sequence(tokenizer, row["text"], question, max_len=args.length, head_max_len=head_length)
     real = len(ids)
     ids = ids + [pad] * (args.length - real)
     mask = [1] * len(markers) + [0] * (options - len(markers))
