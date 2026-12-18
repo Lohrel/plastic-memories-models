@@ -45,10 +45,15 @@ CONTRAST = {
         "look at me, not over there", "turn to me", "eyes on me, please", "face me when we talk",
         "*touches her cheek* look at me", "Hilary, look at me for a moment",
     ],
-    # Food: who eats it.
+    # Food: who eats it, and fetch/bring + count + fruit/food (from kitchen, not gathering).
     "GIVE_FOOD": [
         "I'm hungry, give me some bread", "pass me an apple, I want to eat", "bring me something to eat",
         "hand me some food, I'm starving", "Maret, food for me, please",
+        "would you fetch me 4 apples from the kitchen?", "fetch me 5 carrots from the kitchen",
+        "bring me 2 apples, I'm starving", "grab me some bread, would you?",
+        "love, fetch me 4 baked potatoes?", "*After work* could you bring me 3 cooked salmon?",
+        "dude, get me 6 sweet berries", "bring me a melon slice or two",
+        "Felix, fetch me 2 pumpkin pies from the kitchen?", "can you grab me 8 apples for the trip?",
     ],
     "EAT": [
         "you eat this apple", "have some bread yourself", "you're hungry too, eat something",
@@ -62,6 +67,28 @@ CONTRAST = {
     "KISS": [
         "*kisses her*", "*I give her a kiss*", "*kiss* good morning", "*kisses her softly*",
         "*I kiss her cheek* goodnight",
+    ],
+    # Fetching materials by count (from storage) vs. explicit gathering (chop, mine, harvest).
+    "FETCH_ITEM": [
+        "fetch me 10 cobblestone from storage", "can you fetch me 16 oak logs?",
+        "bring me 2 logs, I need to fix the fence", "grab me 5 iron ingots, would you?",
+        "love, could you bring me 20 stone? the wall needs finishing",
+        "*Covered in sawdust* fetch me 8 planks, please", "can you get me a stack of cobblestone?",
+        "dude, bring me 3 coal for the furnace", "fetch me some wood from the chest",
+        "Felix, grab me 4 copper ingots from storage?", "bring me a dozen torches, it's getting dark",
+        "can you fetch me 12 glass panes? I'm doing the windows",
+        "get me 6 bricks, the chimney is almost done", "*Late evening* could you bring me 10 sticks?",
+        "fetch me all the sand we have",
+    ],
+    "CHOP": [
+        "chop me 16 oak logs", "can you cut down 3 trees for wood?",
+        "take the axe and fell that birch, I need 10 logs",
+    ],
+    "PROSPECT": [
+        "mine me 10 cobblestone", "go down the mine and dig up 5 iron ore",
+    ],
+    "HARVEST": [
+        "harvest the wheat field, we need 20 wheat", "can you pick the carrots in the garden?",
     ],
 }
 

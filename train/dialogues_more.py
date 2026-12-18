@@ -129,6 +129,8 @@ MORE = {
         "*points at the spruce* Bring that one down, would you?",
         "that tree is blocking the view, cut it down and keep the logs",
         "Hana, bring the birch down, we need the logs.",
+        "get jungle wood from the edge of the forest",
+        "Pim, the new barn needs timber. Could you head into the woods?",
     ],
     "FISH": [
         "*tosses you the rod* The river's calling, go see what bites.",
@@ -173,6 +175,9 @@ MORE = {
         "Could you mine some deepslate for the floor?",
         "go mine gold",
         "We're low on coal for the winter, would you mine some?",
+        "Hana, would you bring up some coal from the tunnels?",
+        "*sketches a map* The ore is here, would you go get it?",
+        "*holds up an empty ingot* We need more iron. The cave?",
     ],
     "HARVEST": [
         "*looks at the golden field* It's time, would you harvest?",
@@ -214,6 +219,9 @@ MORE = {
         "hunt something for the feast",
         "Could you hunt a deer for the winter stores?",
         "we need beef, hunt",
+        "Pim, the deer are back in the meadow. Supper?",
+        "*points at the hill* Boar tracks. Think you could get one?",
+        "*hands over arrows* Bring back something good.",
     ],
     # Work, items
     "FETCH_ITEM": [
@@ -239,19 +247,12 @@ MORE = {
         "The lead is in the barn chest, Jonah, would you fetch it?",
         "get stone for the wall",
         "get redstone",
-        "Hana, would you bring up some coal from the tunnels?",
-        "*sketches a map* The ore is here, would you go get it?",
-        "*holds up an empty ingot* We need more iron. The cave?",
         "wood pls",
         "need like a stack of logs",
         "go get wood",
-        "get jungle wood from the edge of the forest",
         "Would you gather some birch wood for the new bed frames?",
         "We need dark oak for the door, would you find some?",
-        "The furnace needs fuel. Some logs would help, Jonah.",
-        "Pim, the new barn needs timber. Could you head into the woods?",
         "I'm building a boat, could you bring me some logs?",
-        "*kicks the empty log rack* We're out. Would you take care of that?",
         "wool pls",
         "get me wool",
         "get the pumpkins",
@@ -369,7 +370,7 @@ MORE = {
         "craft a boat",
         "I need a new helmet, could you make one?",
         "craft stuff",
-        "*sketches* Could you build this? A barrel.",
+        "*sketches* Could you craft this? A barrel.",
         "make a bed",
         "Would you craft some rails for the mine?",
         "make arrows",
@@ -399,7 +400,7 @@ MORE = {
         "Would you smelt the ancient debris? Carefully.",
         "smelt everything",
         "*holds out raw copper* This needs the furnace.",
-        "cook the ore into ingots",
+        "smelt the ore into ingots",
         "Could you smelt some netherrack into bricks?",
         "smelt my stuff",
         "The ore won't smelt itself, Jonah.",
@@ -410,7 +411,6 @@ MORE = {
         "Pim, would you mend my armour?",
         "repair my bow",
         "Could you fix the handle of my axe?",
-        "my pickaxe is broken",
         "Would you repair my boots before the journey?",
         "yo fix this",
         "*shows the cracked shield* One more fight left in it?",
@@ -478,7 +478,6 @@ MORE = {
         "feed em",
         "Could you feed the farm animals today?",
         "give the horse an apple",
-        "The chickens need seeds, Jonah.",
     ],
     "BREED_ANIMALS": [
         "*counts the sheep* Only three. Breed more?",
@@ -522,7 +521,6 @@ MORE = {
         "shear pls",
         "Could you collect wool from all the sheep?",
         "go milk",
-        "The sheep are woolly again, Jonah.",
     ],
 }
 
@@ -864,7 +862,7 @@ MORE.update({
         "*pulls up the blanket* Shake me awake if trouble shows up.",
         "keep watch",
         "Pim, would you watch the horizon tonight?",
-        "stay on guard while i sleep",
+        "stay alert while i sleep",
         "Could you keep an eye out while I work?",
         "lookout pls",
         "Would you tell me if you see any mobs?",
@@ -1167,7 +1165,7 @@ MORE.update({
         "present?",
         "Could you surprise me with something?",
         "give me a gift",
-        "Would you make me something nice for my birthday?",
+        "Would you get me a gift for my birthday?",
         "yo gift",
         "*smiles* A little present would make my day.",
         "bring me a flower",
@@ -1179,7 +1177,6 @@ MORE.update({
         "give me something",
         "Would you pick me some flowers?",
         "gift me smth",
-        "*giggles* Is that for me?",
         "a flower for me?",
         "Could you give me something to remember you by?",
         "bday gift?",
@@ -1206,12 +1203,6 @@ MORE_BEYOND = [
 
 # Talk, second batch: small talk, narration, and request words used in passing.
 MORE_TALK = [
-    # Handing her a tool, or asking for animals, is not asking her to chop, mine or hunt
-    # (LABELS.md rule 7).
-    "*hands over a torch* The mine is dark, but there's gold down there.",
-    # Handing her a tool, or asking for animals, is not asking her to chop, mine or hunt
-    # (LABELS.md rule 7).
-    "*hands over the axe* The forest is right there, if you don't mind.",
     # A hint, not a request (LABELS.md rule 9), moved from a skill in the 2026-09-25 review.
     "*collapses on the bench* I'd kill for an apple right now.",
     # A hint, not a request (LABELS.md rule 9), moved from a skill in the 2026-09-25 review.
@@ -1264,10 +1255,12 @@ MORE_TALK = [
     "i ate too much cake", "Everyone was dancing at the wedding.", "that castle looks old",
     "*sits by the window* I love the sound of rain.", "Have you been to the city?",
     "The larder is bare, Jonah. The woods await.",
-    "Pim, the deer are back in the meadow. Supper?",
     "*sharpens the knife* The forest is full of game.",
-    "*points at the hill* Boar tracks. Think you could get one?",
-    "*hands over arrows* Bring back something good.",
+    "The furnace needs fuel. Some logs would help, Jonah.",
+    "my pickaxe is broken",
+    "The chickens need seeds, Jonah.",
+    "The sheep are woolly again, Jonah.",
+    "*giggles* Is that for me?",
     "Our fire's down to embers and the woodpile is gone...",
     "*shivers* A fire would be lovely... if only we had wood.",
     "*sets emeralds on the counter* What can these buy?",

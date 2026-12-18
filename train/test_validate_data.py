@@ -43,7 +43,7 @@ def test_play_set_leak_and_scene_are_caught():
         folded={},
     )
     assert any("roleplay.SCENES" in e for e in errors), errors
-    assert any("play-set scene in training" in w for w in warnings), warnings
+    assert any("play-set scene in training" in e for e in errors), errors
 
 
 def test_english_only_skill_examples_excludes_portuguese():
