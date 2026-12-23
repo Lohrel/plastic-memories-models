@@ -1,7 +1,7 @@
 # Agent Instructions
 
-This private repository makes and measures the decision models that the Plastic Memories mod ships
-(the mod is the public repository `Lohrel/plastic-memories`). The owner's own play lines live here.
+This repository makes and measures the decision models that the Plastic Memories mod ships
+(the mod is `Lohrel/plastic-memories`). The owner's own play lines live here.
 
 ## Read first
 
