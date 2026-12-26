@@ -194,3 +194,23 @@
 {"text": "let's watch the sky?", "expected": "WATCH_SKY", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "kiss me love!", "expected": "KISS", "arguable": false, "seen": false, "player": "lohrel"}
 {"text": "let's dance! I'm feeling so happy right now!", "expected": "DANCE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Oh no, I just came back from a mission... quite the tough demon. I'm starving though.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Can I get some meat?", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "No, I mean, fetch me a fish from the kitchen", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Bruno, can you fetch me 16 apples from the chest back home?", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "what about fishing us a nice salmon?", "expected": "FISH", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "dude, you're smelling, go take a bath", "expected": "BATH", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Do a little dance for me you beautiful man", "expected": "DANCE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "love, can you get me 4 sticks that are on the chest under the stair?", "expected": "FETCH_ITEM", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "love, there are two lanterns home, can you get them for me?", "expected": "FETCH_ITEM", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "love, can you give me that axe I've lent to you earlier?", "expected": "GIVE_ITEM", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "love, can you get me 4 sweet berries on the kitchen?", "expected": "GIVE_FOOD", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "love, I'm fixing the bathroom door, can you chopp some wood for us?", "expected": "CHOP", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Oh, so there wasn't five only four. Let's say, well, I'm trying to work on the house here, so I need some materials.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "I'm trying to fix our bath.", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "So how's the water? Is it hot enough?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Sure, come here.", "expected": "FOLLOW", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "You should go to sleep.", "expected": "SLEEP", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "now eat this golden apple I've made.", "expected": "EAT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Shinobu, taste this apple", "expected": "EAT", "arguable": false, "seen": false, "player": "lohrel"}
+{"text": "Shinobu-san, are you going to take a bath?", "expected": "NONE", "arguable": false, "seen": false, "player": "lohrel"}
