@@ -10,6 +10,7 @@ her" exactly is reported on its own line.
 import argparse
 import collections
 import json
+from pathlib import Path
 
 import numpy as np
 import onnxruntime
@@ -27,6 +28,36 @@ STAGE3 = (MAX_LEN, HEAD_MAX_LEN, 16)
 ROUTE = (352, 272, 16)
 NOTHING = {"NONE": SKILLS["NONE"][0]}
 FOLDED = {skill: into for skill, into in {"SHARE_MEAL": "EAT", "SHOW_MOOD": "NONE", "WAVE": "NONE", "BOW": "NONE"}.items() if skill not in SKILLS}
+DEFAULT_ENCODER = "jhu-clsp/mmBERT-small"
+
+
+def load_tokenizer(explicit=None, *candidate_dirs):
+    """Load tokenizer from an explicit path/model id, a checkpoint dir with tokenizer.json, or mmBERT-small."""
+    if explicit:
+        return AutoTokenizer.from_pretrained(explicit)
+    for folder in candidate_dirs:
+        if folder and (Path(folder) / "tokenizer.json").exists():
+            return AutoTokenizer.from_pretrained(str(folder))
+    return AutoTokenizer.from_pretrained(DEFAULT_ENCODER)
+
+
+def load_stage_shape(session, checkpoint_dir, default_shape, head_override=None):
+    """Resolve (length, head_length, slots) from ONNX tensor shapes + meta.json, falling back to default_shape."""
+    length, head, slots = default_shape
+    meta_path = Path(checkpoint_dir) / "meta.json" if checkpoint_dir else None
+    if meta_path and meta_path.exists():
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        length = meta.get("length", length)
+        head = meta.get("head_length", head)
+        slots = meta.get("slots", slots)
+    for inp in session.get_inputs():
+        if inp.name == "input_ids" and isinstance(inp.shape[-1], int):
+            length = inp.shape[-1]
+        elif inp.name == "marker_pos" and isinstance(inp.shape[-1], int):
+            slots = inp.shape[-1]
+    if head_override:
+        head = head_override
+    return (length, head, slots)
 
 
 def probabilities(session, tokenizer, text, options, shape):
@@ -105,20 +136,22 @@ class Hybrid:
     With in_category, the router only chooses among the groups of the category the gate chose.
     """
 
-    def __init__(self, coarse, route, skills, tokenizer, widen_below, in_category, second_opinion=False):
+    def __init__(self, coarse, route, skills, tokenizer, widen_below, in_category, second_opinion=False,
+                 stage1=STAGE1, route_shape=ROUTE, stage3=STAGE3):
         self.second_opinion = second_opinion
         from build_route_data import ROUTES
         self.coarse, self.route, self.skills, self.tok = coarse, route, skills, tokenizer
         self.routes, self.widen_below, self.in_category = ROUTES, widen_below, in_category
+        self.stage1, self.route_shape, self.stage3 = stage1, route_shape, stage3
 
     def decide(self, text):
-        category = max(probabilities(self.coarse, self.tok, text, taxonomy.CATEGORIES, STAGE1).items(),
+        category = max(probabilities(self.coarse, self.tok, text, taxonomy.CATEGORIES, self.stage1).items(),
                        key=lambda item: item[1])[0]
         if category == "TALKING":
             return category, None, "NONE"
         if category == taxonomy.BEYOND:
             return category, None, taxonomy.BEYOND
-        ranked = sorted(probabilities(self.route, self.tok, text, self.routes, ROUTE).items(),
+        ranked = sorted(probabilities(self.route, self.tok, text, self.routes, self.route_shape).items(),
                         key=lambda item: -item[1])
         if self.second_opinion and ranked[0][0] in ("TALKING", taxonomy.BEYOND):
             # Both models must agree it is a request before the NPC acts on it.
@@ -129,7 +162,7 @@ class Hybrid:
         if groups[0][1] < self.widen_below and len(groups) > 1:
             chosen.append(groups[1][0])
         options = {skill: SKILLS[skill][0] for group in chosen for skill in taxonomy.skills_in(group)}
-        skills = probabilities(self.skills, self.tok, text, dict(options, **NOTHING), STAGE3)
+        skills = probabilities(self.skills, self.tok, text, dict(options, **NOTHING), self.stage3)
         return category, "+".join(chosen), max(skills.items(), key=lambda item: item[1])[0]
 
 
@@ -144,15 +177,21 @@ def main():
     parser.add_argument("--second-opinion", action="store_true",
                         help="hybrid: do nothing when the router also thinks it is talk or beyond her")
     parser.add_argument("--skills", required=True)
+    parser.add_argument("--tokenizer", help="tokenizer name or folder (defaults to skills' folder or mmBERT-small)")
     parser.add_argument("--set", default="../data/play-eval.jsonl")
     parser.add_argument("--widen-below", type=float, default=0.6)
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
-    tok = AutoTokenizer.from_pretrained("jhu-clsp/mmBERT-small")
+    skills_dir = Path(args.skills).resolve().parent
+    tok = load_tokenizer(args.tokenizer, skills_dir)
     load = lambda path: onnxruntime.InferenceSession(path, providers=["CPUExecutionProvider"])
     if args.hybrid:
-        cascade = Hybrid(load(args.coarse), load(args.route), load(args.skills), tok, args.widen_below,
-                         args.in_category, args.second_opinion)
+        coarse_sess, route_sess, skills_sess = load(args.coarse), load(args.route), load(args.skills)
+        stage1 = load_stage_shape(coarse_sess, Path(args.coarse).resolve().parent, STAGE1)
+        route_shape = load_stage_shape(route_sess, Path(args.route).resolve().parent, ROUTE)
+        stage3 = load_stage_shape(skills_sess, skills_dir, STAGE3)
+        cascade = Hybrid(coarse_sess, route_sess, skills_sess, tok, args.widen_below,
+                         args.in_category, args.second_opinion, stage1=stage1, route_shape=route_shape, stage3=stage3)
     elif args.route:
         cascade = Routed(load(args.route), load(args.skills), tok, args.widen_below)
     else:

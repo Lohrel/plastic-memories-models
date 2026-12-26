@@ -12,6 +12,7 @@ as the mod shows two groups when the router is unsure.
 """
 import argparse
 import json
+from pathlib import Path
 
 import onnxruntime
 from transformers import AutoTokenizer
@@ -20,7 +21,7 @@ import taxonomy
 from build_data import TEMPTED_FLOOR
 from build_route_data import ROUTES
 from catalogue import BEYOND, SKILLS
-from evaluate_cascade import ROUTE, probabilities
+from evaluate_cascade import ROUTE, load_stage_shape, load_tokenizer, probabilities
 
 
 def tempting(ranked, own):
@@ -36,14 +37,18 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--route", required=True)
     parser.add_argument("--out", required=True)
+    parser.add_argument("--tokenizer", help="tokenizer name or folder (defaults to route's folder or mmBERT-small)")
+    parser.add_argument("--head-length", type=int, default=0, help="override router head length")
     args = parser.parse_args()
-    tokenizer = AutoTokenizer.from_pretrained("jhu-clsp/mmBERT-small")
-    route = onnxruntime.InferenceSession(args.route)
+    route_dir = Path(args.route).resolve().parent
+    tokenizer = load_tokenizer(args.tokenizer, route_dir)
+    route = onnxruntime.InferenceSession(args.route, providers=["CPUExecutionProvider"])
+    route_shape = load_stage_shape(route, route_dir, ROUTE, head_override=args.head_length or None)
     lines = [(text, taxonomy.GROUP_OF.get(label)) for label, (_, texts) in SKILLS.items() for text in texts]
     lines += [(text, None) for text in BEYOND]
     tempts = {}
     for text, own in lines:
-        ranked = sorted(probabilities(route, tokenizer, text, ROUTES, ROUTE).items(), key=lambda item: -item[1])
+        ranked = sorted(probabilities(route, tokenizer, text, ROUTES, route_shape).items(), key=lambda item: -item[1])
         group, p = tempting(ranked, own)
         tempts[text] = {"group": group, "p": round(float(p), 4)}
     with open(args.out, "w", encoding="utf-8") as out:

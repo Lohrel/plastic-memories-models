@@ -1,8 +1,11 @@
 """Export the fine-tuned model to ONNX int8 and measure what a player would actually get."""
 import argparse, json, os, time
+from pathlib import Path
 import numpy as np, torch
 import onnxruntime as ort
 from onnxruntime.quantization import quantize_dynamic, QuantType
+from transformers import AutoTokenizer
+from laya.common import build_sequence
 from train_pretrained import PretrainedDecisionModel
 from evaluate import report
 
@@ -16,13 +19,13 @@ parser.add_argument("--slots", type=int, default=16,
                     help="option slots the exported shape carries; the mod sends exactly this many")
 parser.add_argument("--eval", default="../data/eval.jsonl")
 args = parser.parse_args()
-head_length = args.head_length or (220 if args.length == 320 else args.length // 2)
-
-import laya
-from laya.common import build_sequence
-tokenizer = laya.load("convaiinnovations/laya-multilingual").tok
-pad = tokenizer.pad_token_id or 0
 blob = torch.load(args.checkpoint, map_location="cpu", weights_only=False)
+head_length = args.head_length or blob.get("head_length") or (220 if args.length == 320 else args.length // 2)
+
+ckpt_dir = Path(args.checkpoint).resolve().parent
+tok_source = str(ckpt_dir) if (ckpt_dir / "tokenizer.json").exists() else blob["encoder"]
+tokenizer = AutoTokenizer.from_pretrained(tok_source)
+pad = tokenizer.pad_token_id or 0
 model = PretrainedDecisionModel(blob["encoder"])
 if blob.get("layers"):
     import torch.nn as nn
@@ -63,6 +66,11 @@ if not os.path.exists(onnx_path):
                       output_names=["logits"], opset_version=17, dynamo=False)
 if not os.path.exists(int8_path):
     quantize_dynamic(onnx_path, int8_path, weight_type=QuantType.QUInt8)
+if not (Path(args.out) / "tokenizer.json").exists():
+    tokenizer.save_pretrained(args.out)
+meta = {"encoder": blob["encoder"], "layers": blob.get("layers", 0), "factorise": blob.get("factorise", 0),
+        "length": args.length, "head_length": head_length, "slots": args.slots}
+(Path(args.out) / "meta.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
 print("SIZE fp32", round(os.path.getsize(onnx_path)/1e6), "MB | int8", round(os.path.getsize(int8_path)/1e6), "MB")
 
 for path, tag in [(onnx_path, "fp32"), (int8_path, "int8")]:
