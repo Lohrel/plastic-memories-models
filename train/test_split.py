@@ -1,5 +1,6 @@
 """Checks for split.py's hold-out: python test_split.py (no test runner needed)."""
-from split import hold_out
+import random
+from split import hold_out, hold_out_massive
 
 
 def row(text, locale, label, source, written=False):
@@ -65,6 +66,13 @@ def test_every_stage_holds_out_the_same_lines():
     _, skills_held = hold_out(skills_pool)
     router_train, _ = hold_out(router_pool)
     assert {r["source"] for r in skills_held}.isdisjoint({r["source"] for r in router_train})
+
+
+def test_massive_hold_out_scales_for_english_only():
+    small = [row(f"utterance {n}", "en", "massive:qa_factoid", f"utterance {n}") for n in range(100)]
+    train, held = hold_out_massive(small, random.Random(0))
+    assert len(held) == 10 and len(train) == 90
+    assert hold_out_massive([], random.Random(0)) == ([], [])
 
 
 if __name__ == "__main__":

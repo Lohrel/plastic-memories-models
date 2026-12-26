@@ -52,7 +52,7 @@ SKILLS = {
     "LOOK_THERE": ("look at what the player is pointing at", roleplay.requests("LOOK_THERE", PER_SKILL)),
     "SIT": ("sit down, take a seat", roleplay.requests("SIT", PER_SKILL)),
     "WATCH_SKY": ("sit with the player and watch the sky, the sunset or the stars", roleplay.requests("WATCH_SKY", PER_SKILL)),
-    "BATH": ("take a bath in nearby water, bathe, wash", roleplay.requests("BATH", PER_SKILL)),
+    "BATH": ("take a bath or shower, bathe, wash", roleplay.requests("BATH", PER_SKILL)),
     "SLEEP": ("go to sleep, go to bed", roleplay.requests("SLEEP", PER_SKILL)),
     "GUARD": ("stand guard over a place: here, the house, the village", roleplay.requests("GUARD", PER_SKILL)),
     "DEFEND_ME": ("fight off whatever attacks the player", roleplay.requests("DEFEND_ME", PER_SKILL)),

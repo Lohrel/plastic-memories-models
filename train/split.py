@@ -43,7 +43,10 @@ def hold_out(catalogue):
 
 
 def hold_out_massive(massive, rng):
-    """(train rows, held-out rows) of MASSIVE: about MASSIVE_EVAL_ROWS rows, by distinct text."""
+    """(train rows, held-out rows) of MASSIVE: 10% capped at MASSIVE_EVAL_ROWS, by distinct text."""
+    if not massive:
+        return [], []
+    target = min(MASSIVE_EVAL_ROWS, max(1, len(massive) // 10))
     by_text = {}
     for row in massive:
         by_text.setdefault(row["text"], []).append(row)
@@ -51,7 +54,7 @@ def hold_out_massive(massive, rng):
     rng.shuffle(keys)
     held, count = set(), 0
     for key in keys:
-        if count >= MASSIVE_EVAL_ROWS:
+        if count >= target:
             break
         held.add(key)
         count += len(by_text[key])

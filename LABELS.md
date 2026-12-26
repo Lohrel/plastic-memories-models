@@ -19,17 +19,17 @@ The option wording the models read is in PROMPTS.md.
 6. **One line, two asks: the one she would do now.** "Wait here, I'll get us something" is WAIT (the
    rest is his own plan). "Come here for a hug" is HUG (coming over is part of the hug).
 
-7. **Things asked for are fetched; chopping, mining and hunting only when said.** Food asked for is
-   GIVE_FOOD, wherever it is ("get me the golden carrot from the chest", "get me rabbit meat"): she
-   looks in the kitchen. Materials asked for are FETCH_ITEM, wherever they are ("get me some logs",
-   "go get wood from the forest", "get redstone"): she looks in storage. CHOP, PROSPECT and HUNT, which
-   can be dangerous, start only when asked in so many words: chop, cut, fell, "take the axe"; mine,
-   dig, "go down the mine"; hunt, kill an animal. Pointing at game or a tree, or handing her a tool, is
-   not asking ("the forest is full of game", "*hands you a pickaxe* the mine awaits"): nothing asked.
-   Meat named is food ("get me some mutton", GIVE_FOOD); an animal or game named without "hunt" is
-   not ("there are deer in the woods, bring one back?", "go get a cow for dinner"): nothing asked.
-   When storage has none, the player can ask her to chop or mine.
-   *(Decided by the user, review of 2026-09-25.)*
+7. **Plain item/food asks are fetched; explicit gathering starts CHOP, PROSPECT, or HUNT.**
+   Plain food asked for without a wild source is GIVE_FOOD ("get me the golden carrot from the
+   chest", "bring me 3 apples", "get me rabbit meat"): she looks in her pack or the kitchen.
+   Plain materials asked for without a wild source are FETCH_ITEM ("get me some logs", "get
+   redstone", "fetch me 10 cobblestone"): she looks in storage. Explicit gathering—naming the
+   act (chop, cut, fell, mine, dig, hunt, kill) OR sending her to a wild source (forest/woods/trees,
+   cave/mine/quarry/tunnels, live animals/game)—is CHOP, PROSPECT, or HUNT. Bare observations with
+   no ask ("the forest is full of game", "here I found a tree", "the woodpile looks low") are NONE;
+   ambiguous indirect lines (e.g., handing over a tool with a hint) are dropped rather than forced
+   into NONE. When storage has none, the player can ask her to chop or mine.
+   *(Updated 2026-12-17 cleanup.)*
 
 ## Nothing asked of her: NONE
 

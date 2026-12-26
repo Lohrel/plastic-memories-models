@@ -62,7 +62,6 @@ LOHREL = {
         "Miriam, can you give me an apple? just one",
         "any chance you have something for me to eat?",
         "Nadia, bring me food from the kitchen, please",
-        "Sora, get us meat from the forest?",
         "love, go get the bread from the kitchen chest?",
         "Miriam, get some milk",
     ],
@@ -114,7 +113,7 @@ LOHREL = {
     # Work, gathering
     "CHOP": [
         "Nadia, the nights are getting cold, cut us some wood?",
-        "*Next morning* we're out of logs, can you cut some trees?",
+        "*Early morning* we're out of logs, can you cut some trees?",
         "dude, cut down that oak for me?",
         "love, we need planks for the new room, can you chop some logs?",
         "that birch, fell it for me please",
@@ -129,6 +128,8 @@ LOHREL = {
         "Miriam, cut down the tree blocking the path and keep the wood",
         "we're out of firewood again... could you chop some more?",
         "love, this one right here, cut it down for me?",
+        "Maret, go get wood from the forest?",
+        "Kagura, would you fetch firewood from the grove?",
     ],
     "FISH": [
         "Nadia, wanna go fishing at the lake?",
@@ -171,6 +172,8 @@ LOHREL = {
         "*The forge is empty* could you mine us some ore?",
         "love, mine a few stacks of stone, please",
         "hey, dig for ore while I build the rails",
+        "would you go to the mines and bring back coal?",
+        "Evangelia, go get some cobblestone from the quarry?",
     ],
     "HARVEST": [
         "Nadia, the wheat is ready, can you harvest it?",
@@ -182,7 +185,7 @@ LOHREL = {
         "the farm needs work, can you collect the crops?",
         "*Morning* the wheat field is golden, harvest it?",
         "Evangelia, pick the beets for me?",
-        "can you harvest and replant the wheat?",
+        "can you harvest the wheat field?",
         "Maret, gather the pumpkins from the field",
         "my friend, help me with the harvest?",
         "Sora, the carrots are ready, pull them up?",
@@ -213,6 +216,8 @@ LOHREL = {
         "love, go hunt a sheep for mutton?",
         "we need meat for the trip, go hunting please",
         "hey, hunt a few animals while I fish",
+        "Sora, get us meat from the forest?",
+        "Kagura, bring back some game from the forest?",
     ],
     # Work, items
     "FETCH_ITEM": [
@@ -235,11 +240,7 @@ LOHREL = {
         "*Busy building* fetch me more stone from the storage?",
         "can you bring the potions from the chest by the bed?",
         "hey, fetch my shield, it's in the big chest",
-        "would you go to the mines and bring back coal?",
-        "Evangelia, go get some cobblestone from the quarry?",
         "can you gather some logs before it rains?",
-        "Maret, go get wood from the forest?",
-        "Kagura, would you fetch firewood from the grove?",
         "Hilary, would you mind gathering some wood? the fireplace is empty",
     ],
     "STORE_ITEM": [
@@ -732,7 +733,7 @@ LOHREL = {
         "*At the gate* stand guard here tonight",
         "Hilary, watch over the farm",
         "dude, guard the door",
-        "love, keep watch over the village",
+        "love, guard the village",
         "Kagura, protect the temple",
         "can you guard the camp?",
         "*Raiders nearby* defend the house",
@@ -1066,9 +1067,6 @@ LOHREL = {
 
 # Nothing asked: his own plans, what he says while a task is going, reactions and thanks.
 LOHREL_TALK = [
-    # Handing her a tool, or asking for animals, is not asking her to chop, mine or hunt
-    # (LABELS.md rule 7).
-    "Kagura, bring back some game from the forest?",
     # A hint, not a request (LABELS.md rule 9), moved from a skill in the 2026-09-25 review.
     "Sora, I need food before we go to the mines",
     "*I head to the river to wash the dirt off*",
@@ -1085,7 +1083,7 @@ LOHREL_TALK = [
     "nice swing! that tree is going down fast",
     "the fire is warm... this is nice",
     "*We walk in silence*",
-    "*Days later*",
+    "*A few days later*",
     "*The rain stops*",
     "thanks for the meal, it was great",
     "good job today!",

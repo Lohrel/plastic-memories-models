@@ -146,7 +146,7 @@ def check_play_set_leaks(labelled_lines, play_rows, scenes, folded):
         for match in SCENE_RE.finditer(line):
             scene = match.group(1).strip().lower()
             if scene in play_scenes:
-                warnings.append(
+                errors.append(
                     f"play-set scene in training [{label}]: {line!r} (from {play_scenes[scene]!r})"
                 )
 
