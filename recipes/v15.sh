@@ -1,36 +1,36 @@
-# v15 (planned, not trained yet; English-only per 2026-11-28 target, ADR 028 keeps the gate).
-# - fails fast on validate_data.py and all unit tests before spending GPU time
+# v15 (2026-12-26): English-only native ModernBERT (Ettin 17m gate, 32m router, 68m skills).
+# - fails fast on validate_data.py, unit tests, and Ettin token budgets before spending GPU time
 # - English-only (--locales en --no-translate): skips NLLB translation and non-English MASSIVE
-# - gate v9 and router v5 train first; hard negatives are then mined by router v5 (same wording!)
+# - native unpruned Ettin (7L / 10L / 19L, 50k EN vocab, zero pruning, zero SVD compression)
+# - gate and router keep GeGLU Wo + scorer in fp32 (--keep-fp32 Wo,scorer) to avoid dynamic int8 outliers
 # - 70% of skill examples shaped as the mod shows them, with mined hard negatives for talk and requests
-# - export_student.py gets each stage's exact --head-length so export eval matches training/mod
 set -e
 cd ~/Projects/plastic-memories/models/train
 PY=../.venv/bin/python
 echo "== validate $(date)"
 HF_HUB_OFFLINE=1 $PY validate_data.py
 for t in test_*.py; do HF_HUB_OFFLINE=1 $PY "$t"; done
+HF_HUB_OFFLINE=1 $PY test_budget.py --encoder jhu-clsp/ettin-encoder-17m --gate-head 192 --route-head 304
 echo "== base pool (English-only, for gate and router) $(date)"
 $PY build_data.py --locales en --no-translate --massive-per-locale 8000 --out ../data/pool-v15-base.jsonl
-echo "== gate v9 $(date)"
-$PY build_gate_data.py --pool ../data/pool-v15-base.jsonl --out ../data/coarse-pool.jsonl
-$PY split.py ../data/coarse-pool.jsonl ../data/coarse-train.jsonl ../data/coarse-eval.jsonl 0
-$PY train_small.py --encoder jhu-clsp/mmBERT-small --layers 6 --factorise 128 --pool ../data/coarse-train.jsonl --eval ../data/coarse-eval.jsonl --length 256 --head-length 176 --out ../checkpoints/coarse-v9
-$PY export_student.py --checkpoint ../checkpoints/coarse-v9/model.pt --out ../checkpoints/coarse-v9 --length 256 --head-length 176 --slots 5 --eval ../data/coarse-eval.jsonl
-echo "== router v5 $(date)"
-$PY build_route_data.py --pool ../data/pool-v15-base.jsonl --out ../data/route-pool.jsonl
-$PY split.py ../data/route-pool.jsonl ../data/route-train.jsonl ../data/route-eval.jsonl 0
-$PY train_small.py --encoder jhu-clsp/mmBERT-small --layers 6 --factorise 128 --pool ../data/route-train.jsonl --eval ../data/route-eval.jsonl --length 352 --head-length 272 --out ../checkpoints/route-v5
-$PY export_student.py --checkpoint ../checkpoints/route-v5/model.pt --out ../checkpoints/route-v5 --length 352 --head-length 272 --slots 16 --eval ../data/route-eval.jsonl
-echo "== mine hard negatives with router v5 $(date)"
-$PY mine_negatives.py --route ../checkpoints/route-v5/model-int8.onnx --out ../data/tempts-v15.json
+echo "== gate v15 (Ettin-17m, 7L native) $(date)"
+$PY build_gate_data.py --pool ../data/pool-v15-base.jsonl --out ../data/v15-coarse-pool.jsonl
+$PY split.py ../data/v15-coarse-pool.jsonl ../data/v15-coarse-train.jsonl ../data/v15-coarse-eval.jsonl 0
+$PY train_small.py --encoder jhu-clsp/ettin-encoder-17m --layers 0 --factorise 0 --epochs 3 --pool ../data/v15-coarse-train.jsonl --eval ../data/v15-coarse-eval.jsonl --length 256 --head-length 192 --out ../checkpoints/v15-ettin17-gate
+$PY export_student.py --checkpoint ../checkpoints/v15-ettin17-gate/model.pt --out ../checkpoints/v15-ettin17-gate --length 256 --head-length 192 --slots 5 --keep-fp32 Wo,scorer --force-quant --eval ../data/v15-coarse-eval.jsonl
+echo "== router v15 (Ettin-32m, 10L native) $(date)"
+$PY build_route_data.py --pool ../data/pool-v15-base.jsonl --out ../data/v15-route-pool.jsonl
+$PY split.py ../data/v15-route-pool.jsonl ../data/v15-route-train.jsonl ../data/v15-route-eval.jsonl 0
+$PY train_small.py --encoder jhu-clsp/ettin-encoder-32m --layers 0 --factorise 0 --epochs 3 --pool ../data/v15-route-train.jsonl --eval ../data/v15-route-eval.jsonl --length 384 --head-length 304 --out ../checkpoints/v15-ettin32-route
+$PY export_student.py --checkpoint ../checkpoints/v15-ettin32-route/model.pt --out ../checkpoints/v15-ettin32-route --length 384 --head-length 304 --slots 16 --keep-fp32 Wo,scorer --force-quant --eval ../data/v15-route-eval.jsonl
+echo "== mine hard negatives with router v15 $(date)"
+$PY mine_negatives.py --route ../checkpoints/v15-ettin32-route/model-int8.onnx --out ../data/tempts-v15-ettin.json
 echo "== skills pool (with v15 hard negatives) $(date)"
-$PY build_data.py --locales en --no-translate --massive-per-locale 8000 --tempts ../data/tempts-v15.json --out ../data/pool-v15.jsonl
-$PY split.py ../data/pool-v15.jsonl ../data/train.jsonl ../data/eval.jsonl 10
-echo "== skills v15 $(date)"
-$PY train_small.py --encoder jhu-clsp/mmBERT-small --layers 12 --factorise 128 --length 320 --head-length 220 --out ../checkpoints/clean-56m-v15
-$PY export_student.py --checkpoint ../checkpoints/clean-56m-v15/model.pt --out ../checkpoints/clean-56m-v15 --length 320 --head-length 220 --slots 16
+$PY build_data.py --locales en --no-translate --massive-per-locale 8000 --tempts ../data/tempts-v15-ettin.json --out ../data/pool-v15-ettin.jsonl
+$PY split.py ../data/pool-v15-ettin.jsonl ../data/v15-ettin-train.jsonl ../data/v15-ettin-eval.jsonl 10
+echo "== skills v15 (Ettin-68m, 19L native) $(date)"
+$PY train_small.py --encoder jhu-clsp/ettin-encoder-68m --layers 0 --factorise 0 --epochs 3 --pool ../data/v15-ettin-train.jsonl --eval ../data/v15-ettin-eval.jsonl --length 320 --head-length 220 --out ../checkpoints/v15-ettin68-skills
+$PY export_student.py --checkpoint ../checkpoints/v15-ettin68-skills/model.pt --out ../checkpoints/v15-ettin68-skills --length 320 --head-length 220 --slots 16 --eval ../data/v15-ettin-eval.jsonl
 echo "== benchmark $(date)"
-cp ../data/eval.jsonl ../data/eval-v15.jsonl
-$PY benchmark.py --name v15 --gate ../checkpoints/coarse-v9 --route ../checkpoints/route-v5 --skills ../checkpoints/clean-56m-v15 --eval ../data/eval-v15.jsonl
+$PY benchmark.py --name v15 --gate ../checkpoints/v15-ettin17-gate --route ../checkpoints/v15-ettin32-route --skills ../checkpoints/v15-ettin68-skills --eval ../data/v15-ettin-eval.jsonl
 echo "== done $(date)"

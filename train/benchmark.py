@@ -13,15 +13,15 @@ import argparse
 import collections
 import json
 import random
+import time
 from pathlib import Path
 
 import onnxruntime
-from transformers import AutoTokenizer
 
 import taxonomy
 from build_route_data import ROUTES
 from catalogue import SKILLS
-from evaluate_cascade import ROUTE, STAGE3, Hybrid, probabilities
+from evaluate_cascade import ROUTE, STAGE1, STAGE3, Hybrid, load_stage_shape, load_tokenizer, probabilities
 
 try:
     from evaluate_cascade import FOLDED
@@ -58,7 +58,7 @@ def play_set(cascade, rows):
     return buckets, wrong
 
 
-def held_out(skills, route, tokenizer, eval_path):
+def held_out(skills, route, tokenizer, eval_path, route_shape=ROUTE, stage3=STAGE3):
     rows = [row for row in map(json.loads, open(eval_path)) if row["label"] in taxonomy.GROUP_OF]
     random.Random(0).shuffle(rows)
     rows = rows[:HELD_OUT_SAMPLE]
@@ -68,20 +68,20 @@ def held_out(skills, route, tokenizer, eval_path):
         label, group = row["label"], taxonomy.GROUP_OF[row["label"]]
         options = {skill: SKILLS[skill][0] for skill in taxonomy.skills_in(group)}
         options["NONE"] = SKILLS["NONE"][0]
-        read = max(probabilities(skills, tokenizer, row["text"], options, STAGE3).items(), key=lambda item: item[1])[0]
+        read = max(probabilities(skills, tokenizer, row["text"], options, stage3).items(), key=lambda item: item[1])[0]
         skill_right += read == label
         if read != label:
             skill_confusions[f"{label} -> {read}"] += 1
-        routed = max(probabilities(route, tokenizer, row["text"], ROUTES, ROUTE).items(), key=lambda item: item[1])[0]
+        routed = max(probabilities(route, tokenizer, row["text"], ROUTES, route_shape).items(), key=lambda item: item[1])[0]
         route_right += routed == group
         if routed != group:
             route_confusions[f"{group} -> {routed}"] += 1
     return len(rows), skill_right, skill_confusions, route_right, route_confusions
 
 
-def held_out_lines(session, tokenizer, eval_path):
+def held_out_lines(session, tokenizer, eval_path, route_shape=ROUTE, stage3=STAGE3):
     total, skill_right, skill_confusions, route_right, route_confusions = held_out(
-        session["skills"], session["route"], tokenizer, eval_path)
+        session["skills"], session["route"], tokenizer, eval_path, route_shape=route_shape, stage3=stage3)
     return ["", f"## Held-out training lines ({total}, this pool's split)", "",
             f"- skills model within the right group: {skill_right / total:.3f}",
             "- its top confusions: " + ", ".join(f"{pair} ({count})" for pair, count in skill_confusions.most_common(12)),
@@ -95,18 +95,37 @@ def main():
     parser.add_argument("--gate", required=True)
     parser.add_argument("--route", required=True)
     parser.add_argument("--skills", required=True)
+    parser.add_argument("--tokenizer", help="tokenizer name or folder (defaults to skills' folder or mmBERT-small)")
+    parser.add_argument("--threads", type=int, default=4, help="CPU threads for ONNX Runtime")
     parser.add_argument("--set", default="../data/play-eval.jsonl")
     parser.add_argument("--eval", default="../data/eval.jsonl",
                         help="this pool's held-out split; 'none' when the models' own split is gone")
     args = parser.parse_args()
-    tokenizer = AutoTokenizer.from_pretrained("jhu-clsp/mmBERT-small")
-    session = {name: onnxruntime.InferenceSession(str(Path(folder) / "model-int8.onnx"))
+    tokenizer = load_tokenizer(args.tokenizer, args.skills, args.route, args.gate)
+    opts = onnxruntime.SessionOptions()
+    opts.intra_op_num_threads = args.threads
+    session = {name: onnxruntime.InferenceSession(str(Path(folder) / "model-int8.onnx"), opts,
+                                                  providers=["CPUExecutionProvider"])
                for name, folder in (("gate", args.gate), ("route", args.route), ("skills", args.skills))}
-    cascade = Hybrid(session["gate"], session["route"], session["skills"], tokenizer, 0.6, False, second_opinion=True)
+    stage1 = load_stage_shape(session["gate"], args.gate, STAGE1)
+    route_shape = load_stage_shape(session["route"], args.route, ROUTE)
+    stage3 = load_stage_shape(session["skills"], args.skills, STAGE3)
+    cascade = Hybrid(session["gate"], session["route"], session["skills"], tokenizer, 0.6, False,
+                     second_opinion=True, stage1=stage1, route_shape=route_shape, stage3=stage3)
     rows = [row for row in map(json.loads, open(args.set)) if not row["arguable"]]
+    started = time.perf_counter()
     buckets, wrong = play_set(cascade, rows)
+    ms_per_turn = (time.perf_counter() - started) / max(1, len(rows)) * 1000
+    sizes = {name: (Path(folder) / "model-int8.onnx").stat().st_size / 1e6
+             for name, folder in (("gate", args.gate), ("route", args.route), ("skills", args.skills))}
+    tok_file = Path(args.skills) / "tokenizer.json"
+    tok_mb = tok_file.stat().st_size / 1e6 if tok_file.exists() else 0.0
+    total_mb = sum(sizes.values()) + tok_mb
     lines = [f"# Benchmark {args.name}", "",
-             f"Models: gate `{args.gate}`, router `{args.route}`, skills `{args.skills}`.", "",
+             f"Models: gate `{args.gate}` ({sizes['gate']:.1f} MB), router `{args.route}` ({sizes['route']:.1f} MB), "
+             f"skills `{args.skills}` ({sizes['skills']:.1f} MB)"
+             + (f", tokenizer {tok_mb:.1f} MB (total {total_mb:.1f} MB)." if tok_mb else f" (models {total_mb:.1f} MB)."),
+             f"Latency (play set avg, {args.threads} CPU threads): **{ms_per_turn:.1f} ms/turn**.", "",
              "## Play set", "", "| bucket | right | share |", "| --- | --- | --- |"]
     for bucket, (right, total) in sorted(buckets.items()):
         lines.append(f"| {bucket} | {right}/{total} | {right / total:.3f} |")
@@ -119,7 +138,7 @@ def main():
     if args.eval == "none":
         lines += ["", "## Held-out training lines", "", "Not measured: this pool's held-out split no longer exists."]
     else:
-        lines += held_out_lines(session, tokenizer, args.eval)
+        lines += held_out_lines(session, tokenizer, args.eval, route_shape=route_shape, stage3=stage3)
     out = Path("../benchmarks") / f"{args.name}.md"
     out.parent.mkdir(exist_ok=True)
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")

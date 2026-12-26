@@ -9,12 +9,14 @@
 # unpacked into .minecraft/config/plastic_memories/, and packs/bundle/, for the mod's
 #   ./gradlew bundledJar -PdecisionModelBundle=<...>/packs/bundle
 # natives/<platform>/ must hold that platform's libraries (ONNX Runtime's from its jar, the
-# tokenizer's from publish.djl.ai) and natives/tokenizer.json mmBERT-small's tokenizer.
+# tokenizer's from publish.djl.ai). Uses <skills dir>/tokenizer.json when present, else natives/tokenizer.json.
 set -e
 skills="$1"; coarse="$2"; out="$3"; route="$4"
 [ -f "$skills/model-int8.onnx" ] && [ -f "$coarse/model-int8.onnx" ] || { echo "usage: $0 <skills dir> <coarse dir> <out dir>"; exit 1; }
 here="$(cd "$(dirname "$0")" && pwd)"
-[ -f "$here/natives/tokenizer.json" ] || { echo "missing $here/natives/tokenizer.json"; exit 1; }
+tok_src="$skills/tokenizer.json"
+[ -f "$tok_src" ] || tok_src="$here/natives/tokenizer.json"
+[ -f "$tok_src" ] || { echo "missing tokenizer.json in $skills or $here/natives/"; exit 1; }
 platforms="linux-x64 windows-x64"
 mkdir -p "$out"
 out="$(cd "$out" && pwd)"
@@ -29,7 +31,7 @@ if [ -n "$route" ]; then
     [ -f "$route/model-int8.onnx" ] || { echo "missing $route/model-int8.onnx"; exit 1; }
     cp "$route/model-int8.onnx" "$bundle/route.onnx"
 fi
-cp "$here/natives/tokenizer.json" "$bundle/tokenizer.json"
+cp "$tok_src" "$bundle/tokenizer.json"
 for platform in $platforms; do
     mkdir -p "$bundle/native/$platform"
     cp "$here/natives/$platform/"* "$bundle/native/$platform/"

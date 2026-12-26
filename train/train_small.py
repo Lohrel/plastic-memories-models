@@ -4,9 +4,10 @@ The embedding table is 98M of mmBERT-small's 140M parameters, spent on 256k toke
 language works. Factorising it (ALBERT's trick) keeps all those tokens but stores them in `rank`
 dimensions and projects up, which is the only way to get small without dropping languages.
 """
-import argparse, json, time
+import argparse, json, os, time
 import torch, torch.nn as nn, torch.nn.functional as F
 from torch.utils.data import DataLoader
+from transformers import AutoTokenizer
 
 import train
 from train import Examples
@@ -56,13 +57,12 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     device = "cuda"
-    import laya
     if args.length:
         # Two short options need nothing like the budget fifteen do, and a shorter sequence is a
         # faster model. Examples reads these when it builds each row.
         train.MAX_LEN = args.length
         train.HEAD_MAX_LEN = args.head_length or args.length // 2
-    tokenizer = laya.load("convaiinnovations/laya-multilingual").tok
+    tokenizer = AutoTokenizer.from_pretrained(args.encoder)
     pad = tokenizer.pad_token_id or 0
     train_loader = DataLoader(Examples(args.pool, tokenizer), args.batch, shuffle=True,
                               num_workers=4, collate_fn=lambda b: collate(b, pad))
@@ -112,9 +112,9 @@ if __name__ == "__main__":
     named = [list(row["options"])[min(g, len(row["options"]) - 1)] for row, g in zip(eval_rows, guesses)]
     report(f"{args.encoder} layers={args.layers or 'all'} factorise={args.factorise} ({total/1e6:.0f}M)", eval_rows, named, 0.0)
 
-    import os
     os.makedirs(args.out, exist_ok=True)
     torch.save({"state_dict": model.state_dict(), "encoder": args.encoder, "factorise": args.factorise,
-                "layers": args.layers},
+                "layers": args.layers, "length": train.MAX_LEN, "head_length": train.HEAD_MAX_LEN},
                args.out + "/model.pt")
+    tokenizer.save_pretrained(args.out)
     print("saved", args.out, flush=True)

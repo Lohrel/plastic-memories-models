@@ -8,6 +8,9 @@ same size. "Held-out" is the built pool's held-out phrasings.
 
 | date | pipeline | lines | all | lohrel | zeh | talk | request | unseen | notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 | **v15 (Ettin 17m/32m/68m, EN-only, `Wo+scorer` fp32)** | 200 | **0.965** | **0.965** | 0.966 | 0.956 | **0.972** | **0.963** | **winner**: native ModernBERT (7L/10L/19L, 50k EN vocab, zero pruning/SVD); 139.8 MB total (incl. 3.6 MB tok), 68.6 ms/turn (4t), MASSIVE 0.955; benchmarks/v15.md |
+| 2026-12-26 | v15 Ettin 32m/32m/68m (`Wo+scorer` fp32 on router) | 200 | 0.965 | 0.959 | **1.000** | 0.956 | 0.972 | 0.963 | 151.4 MB total, 76.3 ms/turn (4t); 29/29 on Zeh; benchmarks/v15-ettin-32-32-68.md |
+| 2026-12-26 | v15 mmBERT-small baseline (6L/6L/12L, SVD 128, EN-only, 5 ep) | 200 | 0.915 | 0.918 | 0.897 | 0.956 | 0.881 | 0.909 | 182.5 MB total (incl. 34.4 MB tok), 50.5 ms/turn (4t), MASSIVE 0.936; benchmarks/v15-mmbert-baseline.md |
 | 2026-11-26 | A: v14 hybrid, DeepSeek V4.1 Flash chooses when gate and router disagree (26 lines) | 179 | 0.966 | 0.980 | 0.893 | 0.952 | 0.978 | 0.964 | ADR 028 (accepted, this trigger); fixed SIT x2, FOLLOW, EAT, KISS; broke one of Zeh's lines ("this fish sucks" -> COOK); benchmarks/abstain-and-llm-escalation.md |
 | 2026-11-26 | B: router + skills (no gate), DeepSeek when they disagree (26 lines) | 179 | 0.950 | 0.967 | 0.857 | 0.929 | 0.978 | 0.946 | with the least sure 20% too (44 lines, cut picked on the play set): 0.966 |
 | 2026-11-26 | DeepSeek V4.1 Flash alone, the line only | 179 | 0.922 | 0.954 | 0.750 | 0.893 | 0.957 | 0.923 | over-acts on hints and scenes (COOK, BATH, SHARE_MEAL) |
@@ -54,11 +57,18 @@ Findings worth keeping:
   only the step it is best at.
 - Weakest languages as of the single model: German 0.892, Russian 0.750 (single machine
   translations of the English seeds); more phrasings per language is the next gain there.
+- Native English ModernBERT (Ettin 17m/32m/68m, 50k vocab, no pruning, no SVD) beats pruned
+  multilingual mmBERT-small on the same frozen EN v15 data by +5.0% on real play (193/200 vs
+  183/200) while shrinking the total bundle by 42.7 MB (139.8 MB vs 182.5 MB; tokenizer drops from
+  34.4 MB to 3.6 MB). Naive dynamic int8 (`QUInt8`) loses 5–6% on Ettin's narrow GeGLU `Wo`
+  projections due to activation outliers; excluding only `Wo` and `scorer` (`--keep-fp32 Wo,scorer`)
+  recovers 100% of fp32 accuracy (+11–15 MB).
 
 ## Model versions
 
 | folder | stage | recipe | what changed |
 | --- | --- | --- | --- |
+| v15-ettin17-gate, v15-ettin32-route, v15-ettin68-skills | gate, router, skills | recipes/v15.sh | English-only native Ettin (7L/10L/19L, 50k vocab, `--keep-fp32 Wo,scorer` on gate/router); who-acts wording & actor pairs; WAVE/BOW/SHOW_MOOD folded into NONE, SHARE_MEAL into EAT; rule 7 cleanup; mined hard negatives; 70% mod-shaped; reviewed recordings + shower/seat/self-care contrasts |
 | coarse-v8, route-v4, clean-56m-v14 | gate, router, skills | recipes/v14-gate-v8-route-v4.sh | +20 lines for each of the 47 skills and 39 "nothing asked" lines, written after all 162 of the user's own chat lines (dialogues_lohrel.py) |
 | clean-56m-v13, route-v3 | skills, router | recipes/v13-route-v3.sh | +10 CHOP lines ("cut it down" at a tree), +10 FOLLOW lines (following the player home) |
 | coarse-v7, route-v2, group-v3, clean-56m-v12 | all | recipes/v12-gate-v7-route-v2-group-v3.sh | +30% hand-written lines (dialogues_more.py); 47 skills in 12 groups |
