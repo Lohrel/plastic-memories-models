@@ -17,6 +17,9 @@ parser.add_argument("--head-length", type=int, default=0,
                     help="head budget for option descriptions; defaults to 220 for length 320, else length // 2")
 parser.add_argument("--slots", type=int, default=16,
                     help="option slots the exported shape carries; the mod sends exactly this many")
+parser.add_argument("--keep-fp32", default="",
+                    help="comma-separated ONNX node name substrings to keep in fp32 (e.g. 'Wo,scorer' for GeGLU outliers)")
+parser.add_argument("--force-quant", action="store_true", help="overwrite existing model-int8.onnx")
 parser.add_argument("--eval", default="../data/eval.jsonl")
 args = parser.parse_args()
 blob = torch.load(args.checkpoint, map_location="cpu", weights_only=False)
@@ -64,12 +67,18 @@ if not os.path.exists(onnx_path):
                       ["input_ids", "attention_mask", "marker_pos", "marker_mask"]), onnx_path,
                       input_names=["input_ids", "attention_mask", "marker_pos", "marker_mask"],
                       output_names=["logits"], opset_version=17, dynamo=False)
-if not os.path.exists(int8_path):
-    quantize_dynamic(onnx_path, int8_path, weight_type=QuantType.QUInt8)
+keep_fp32 = [part.strip() for part in args.keep_fp32.split(",") if part.strip()]
+if args.force_quant or not os.path.exists(int8_path):
+    exclude = []
+    if keep_fp32:
+        import onnx
+        graph = onnx.load(onnx_path)
+        exclude = [node.name for node in graph.graph.node if any(key in node.name for key in keep_fp32)]
+    quantize_dynamic(onnx_path, int8_path, weight_type=QuantType.QUInt8, nodes_to_exclude=exclude or None)
 if not (Path(args.out) / "tokenizer.json").exists():
     tokenizer.save_pretrained(args.out)
 meta = {"encoder": blob["encoder"], "layers": blob.get("layers", 0), "factorise": blob.get("factorise", 0),
-        "length": args.length, "head_length": head_length, "slots": args.slots}
+        "length": args.length, "head_length": head_length, "slots": args.slots, "keep_fp32": keep_fp32}
 (Path(args.out) / "meta.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
 print("SIZE fp32", round(os.path.getsize(onnx_path)/1e6), "MB | int8", round(os.path.getsize(int8_path)/1e6), "MB")
 
